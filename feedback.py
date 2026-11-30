@@ -303,6 +303,37 @@ def previous_missed_entries():
     return recs, decided
 
 
+SPLIT_TOLERANCE = 0.25       # list-day close off by more than this from Yahoo's: a split or bonus rebased the history
+
+
+def listing_closes():
+    """Each pick's close on its list date, as the scan saw it, keyed by (list_date, symbol)."""
+    try:
+        f = pd.read_csv(FEATURES, dtype={"list_date": str}, usecols=["list_date", "symbol", "close"])
+    except Exception:
+        return {}
+    return {(str(r.list_date), r.symbol): float(r.close) for r in f.itertuples() if pd.notna(r.close)}
+
+
+def on_listing_basis(p, prices, closes):
+    """Yahoo rebases a stock's whole history after a split or bonus (TECHM from 30 Nov 2026 reads at half its
+    listed price), while the pick's zone and targets stay in the prices it was listed at. Scale the history
+    back to the listing day's close so the replay compares like with like."""
+    ref = closes.get((str(p["list_date"]), p["symbol"]))
+    if not ref:
+        return prices
+    d = prices.copy()
+    d.index = d.index.tz_localize(None) if getattr(d.index, "tz", None) is not None else d.index
+    on_day = d[d.index <= pd.Timestamp(p["list_date"])]
+    if on_day.empty or not on_day["Close"].iloc[-1]:
+        return prices
+    factor = ref / float(on_day["Close"].iloc[-1])
+    if abs(factor - 1) <= SPLIT_TOLERANCE:
+        return prices
+    d[[c for c in ["Open", "High", "Low", "Close", "Adj Close"] if c in d.columns]] *= factor
+    return d
+
+
 def missed_entries(df):
     """Per pick: how close the price came to the zone, what a better buy price was, and what the
     fixed what-if entry rules would have done. Plus a table of each rule over all support picks."""
@@ -311,12 +342,14 @@ def missed_entries(df):
     if sd is None or not frames:
         return None
     prev_recs, frozen = previous_missed_entries()
+    closes = listing_closes()
     per, rows = [], {name: [] for name in ["As listed"] + list(WHATIFS)}
     base_cols = ["list_date", "symbol", "entry_style", "entry_low", "entry_high", "t1", "t2"]
     for _, p in picks.iterrows():
         prices = frames.get(p["symbol"] + ".NS")
         if prices is None or prices.empty:
             continue
+        prices = on_listing_basis(p, prices, closes)
         win, full = entry_window(p, prices, sd.ENTRY_WINDOW)
         base = {c: p[c] for c in base_cols}
         key = (str(p["list_date"]), p["symbol"])

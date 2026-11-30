@@ -382,10 +382,14 @@ def missed_entries(df):
             after = full[(full.index >= win.index[0]) &
                          (full.index <= win.index[0] + pd.Timedelta(days=sd.TIME_EXIT_DAYS))]
             rec["high_30d_vs_zone_top_pct"] = r2((float(after["High"].max()) / hi - 1) * 100)
+        # last run's results only stand if they were read off the same price basis (TECHM's 30 Nov run read
+        # halved prices: its "Not bought" was wrong and must be replayed, not kept)
+        prev_low = (prev_recs.get(key) or {}).get("window_low")
+        same_basis = not prev_low or abs(float(prev_low) / win_low - 1) <= SPLIT_TOLERANCE
         rec["whatif"] = {}
         for name, rule in WHATIFS.items():
             res = sd.replay_pick(rule(base), prices)
-            if key + (name,) in frozen:              # decided on an earlier run: keep that result
+            if key + (name,) in frozen and same_basis:   # decided on an earlier run: keep that result
                 res = {**res, **frozen[key + (name,)]}
             rec["whatif"][name] = {k: res.get(k) for k in WHATIF_KEYS}
             if p["entry_style"] != "Breakout":

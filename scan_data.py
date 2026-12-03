@@ -96,6 +96,17 @@ CLOSED = ("Full win (T2)", "Partial win (T1)", "Failed")
 RESULT_COLS = ["status", "fill_date", "fill_price", "t1_date", "t2_date", "close_date", "exit_price", "return_pct",
                "current_pct", "max_dip_pct", "max_rise_pct", "days_held", "last_event", "last_event_date"]
 FILL_REVISIONS_FILE = os.path.join("data", "fill_revisions.csv")   # runs where Yahoo's prices gave another fill
+# Corporate actions. A pick's zone and targets stay in the prices it was listed at, but Yahoo rebases a stock's
+# whole history after a split or bonus (TECHM from 30 Nov 2026 read at half its listed price, so its 20 Nov pick
+# showed a window low of Rs 878.50 against a Rs 1,686.60-1,737.20 zone). Every replay first puts the prices back
+# on the listing basis, using the close the scan saw on the list date (kept in LIST_CLOSES_FILE).
+LIST_CLOSES_FILE = os.path.join("data", "list_closes.csv")   # list_date, symbol, the scan's close on that day
+SPLIT_TOLERANCE = 0.25               # Yahoo's list-day close this far off the recorded one: history was rebased
+# price ratios (new / old) of usual splits, bonuses and consolidations: 1:1 bonus = 1/2, 2:1 bonus = 1/3,
+# 1:2 bonus = 2/3, 5-for-1 split = 1/5 ...; an overnight gap matching one of these is a corporate action
+SPLIT_RATIOS = (1 / 2, 1 / 3, 2 / 3, 1 / 4, 2 / 5, 1 / 5, 1 / 10, 2, 3, 4, 5, 10)
+SPLIT_GAP = (0.7, 1.6)               # only overnight gaps beyond these (down / up) are checked against SPLIT_RATIOS
+SPLIT_SNAP = 0.04                    # how close (relative) a gap must be to one of SPLIT_RATIOS
 MIN_SECTOR_STOCKS = 3                # need at least 3 stocks to judge a sector
 SECTOR_CACHE = os.path.join("data", "sector_map.csv")
 MAX_SECTOR_LOOKUPS = 150             # NSE quote lookups per run (the cache means later runs need only a few)
@@ -1074,13 +1085,96 @@ def _naive(df):
     return df
 
 
-def replay_pick(p, df):
+def _snap_ratio(r):
+    """The usual split/bonus ratio that r is within SPLIT_SNAP of, or None."""
+    for k in SPLIT_RATIOS:
+        if abs(r / k - 1) <= SPLIT_SNAP:
+            return k
+    return None
+
+
+def load_list_closes():
+    """{(list_date, symbol): the scan's close on the list date} from LIST_CLOSES_FILE."""
+    if not os.path.exists(LIST_CLOSES_FILE):
+        return {}
+    c = pd.read_csv(LIST_CLOSES_FILE, dtype={"list_date": str})
+    return {(r.list_date, r.symbol): float(r.list_close) for r in c.itertuples() if pd.notna(r.list_close)}
+
+
+def record_list_closes(table, data_date, symbols):
+    """Keep the scan's close on data_date for the stocks logged that day (picks and near misses), so later
+    replays can tell when Yahoo has rebased the history after a split or bonus. A re-run replaces its rows."""
+    if not data_date or table.empty or "close" not in table:
+        return
+    rows = table[table["symbol"].isin(set(symbols))][["symbol", "close"]].dropna()
+    new = pd.DataFrame({"list_date": data_date, "symbol": rows["symbol"], "list_close": rows["close"]})
+    if os.path.exists(LIST_CLOSES_FILE):
+        old = pd.read_csv(LIST_CLOSES_FILE, dtype={"list_date": str})
+        old = old[[(d, s) not in set(zip(new["list_date"], new["symbol"]))
+                   for d, s in zip(old["list_date"], old["symbol"])]]
+        new = pd.concat([old, new], ignore_index=True)
+    new = new.drop_duplicates(["list_date", "symbol"], keep="last")
+    new.sort_values(["list_date", "symbol"], ascending=[False, True]).to_csv(LIST_CLOSES_FILE, index=False,
+                                                                           encoding="utf-8")
+
+
+def listing_basis(df, list_date, list_close=None, zone_top=None, symbol=""):
+    """Prices put back on the basis a pick was listed at, so its zone, targets and recorded fill compare like
+    with like after a split or bonus.
+    1. Yahoo back-adjusts the whole history once it knows of the action: its close on the list date then
+       differs from the close the scan recorded (list_close), and every price is scaled by the ratio. Without a
+       recorded close, the zone top stands in: a listed zone sits within a few % of the close (0.76-1.04 of it
+       on every pick and near miss to 3 Dec 2026), so a zone 2x the close means the history was halved.
+    2. Before Yahoo adjusts, the history has a raw overnight gap at the ex-date: a gap after the list date that
+       matches a usual split/bonus ratio is undone from that day on.
+    Volume is scaled the other way. Each change is printed."""
+    if df is None or df.empty:
+        return df
+    d = _naive(df).copy()
+    px = [c for c in ["Open", "High", "Low", "Close", "Adj Close"] if c in d.columns]
+    upto = d[d.index <= pd.Timestamp(list_date)]
+    yclose = float(upto["Close"].iloc[-1]) if len(upto) else None
+    factor = None
+    if yclose:
+        if list_close is not None and pd.notna(list_close) and float(list_close) > 0:
+            f = float(list_close) / yclose
+            if abs(f - 1) > SPLIT_TOLERANCE:
+                factor = f
+        elif zone_top is not None and pd.notna(zone_top) and 0 < float(zone_top) < 1e9:
+            r = float(zone_top) / yclose
+            if not 0.6 <= r <= 1.6:
+                factor = _snap_ratio(r)
+    if factor:
+        d[px] = d[px] * factor
+        if "Volume" in d:
+            d["Volume"] = d["Volume"] / factor
+        print(f"{symbol} ({list_date}): Yahoo's history rebased (split/bonus); prices x{factor:.4f} to the listing basis")
+    gaps = (d["Open"] / d["Close"].shift(1)).to_numpy()
+    after = d.index > pd.Timestamp(list_date)
+    for i in np.flatnonzero(after & ((gaps <= SPLIT_GAP[0]) | (gaps >= SPLIT_GAP[1]))):
+        r = float(d["Open"].iloc[i] / d["Close"].iloc[i - 1])          # re-read: an earlier gap may have rescaled
+        if SPLIT_GAP[0] < r < SPLIT_GAP[1] or not np.isfinite(r) or r <= 0:
+            continue
+        k = _snap_ratio(r)
+        if k is None:
+            continue
+        rows = d.index[i:]
+        d.loc[rows, px] = d.loc[rows, px] / k
+        if "Volume" in d:
+            d.loc[rows, "Volume"] = d.loc[rows, "Volume"] * k
+        print(f"{symbol} ({list_date}): raw split/bonus gap on {d.index[i].date()} (x{r:.3f}); "
+              f"prices from then on x{1 / k:.4f} to the listing basis")
+    return d
+
+
+def replay_pick(p, df, list_close=None):
     """Replay one pick against the prices after its list date.
     Entry: within ENTRY_WINDOW sessions. Breakout = stop-limit (skip a day that opens above entry_high);
     buy zone = limit order, filled when the day trades inside the zone. Targets checked from the day after
     the fill (plus the fill day's close). T2 = full win; T1 only by day 30 = partial win (half sold at T1,
-    half at the day-30 close, return is the blend of both); neither = failed."""
-    df = _naive(df)
+    half at the day-30 close, return is the blend of both); neither = failed.
+    Prices are first put on the listing basis (listing_basis), so a split or bonus can't move the result."""
+    df = listing_basis(df, p["list_date"], list_close, p.get("entry_high"), p.get("symbol", ""))
     out = {"status": "Waiting for entry", "fill_date": None, "fill_price": None, "t1_date": None,
            "t2_date": None, "close_date": None, "exit_price": None, "return_pct": None,
            "current_pct": None, "max_dip_pct": None, "max_rise_pct": None, "days_held": None,
@@ -1245,11 +1339,13 @@ def _replay_all(log, frames, kind=None):
     if missing:
         frames.update(download(missing, period="6mo", min_rows=1))
     closed = _load_closed(kind) if kind else {}
+    closes = load_list_closes()
     rows = []
     for _, p in log.iterrows():
         df = frames.get(p["symbol"] + ".NS")
-        res = replay_pick(p, df) if df is not None else {"status": "Price data unavailable",
-                                                         **{k: p[k] for k in PICK_FROZEN if k in p}}
+        ref = closes.get((p["list_date"], p["symbol"]))
+        res = replay_pick(p, df, ref) if df is not None else {"status": "Price data unavailable",
+                                                              **{k: p[k] for k in PICK_FROZEN if k in p}}
         kept = closed.get((p["list_date"], p["symbol"]))
         if kept is not None and df is not None and str(_naive(df).index[-1].date()) >= kept["close_date"]:
             last = _naive(df).index[-1]
@@ -1323,6 +1419,7 @@ def update_near_misses(table, frames, data_date, listed):
                 "score": rows["score"],
             }))
         log = pd.concat([log] + today, ignore_index=True)
+        record_list_closes(table, data_date, pd.concat(today)["symbol"] if today else [])
     full = _replay_all(log, frames, "near_miss") if not log.empty else pd.DataFrame()
     if not SCAN_END:
         _save_closed(full, "near_miss", full.attrs.get("closed", {}))
@@ -1356,6 +1453,7 @@ def update_track_record(table, frames, data_date):
             "sector": top["sector"], "sector_tag": top["sector_tag"],
         })
         log = pd.concat([log, today], ignore_index=True)
+        record_list_closes(table, data_date, today["symbol"])
 
     full = _replay_all(log, frames, "picks") if not log.empty else pd.DataFrame()
     if not SCAN_END:

@@ -275,6 +275,65 @@ def entry_window(p, df, n):
     return d[d.index > pd.Timestamp(p["list_date"])].iloc[:n], d
 
 
+# A what-if that has reached one of these is decided: later runs keep it as it is, the same way closed trades
+# in the picks log are frozen, so a gap in Yahoo's history can't turn a decided result back into "waiting".
+WHATIF_DECIDED = ("Full win (T2)", "Partial win (T1)", "Failed", "Not bought")
+MAX_WINDOW_GAP_DAYS = 7      # first price after the list date later than this: the history has a hole, don't replay
+
+
+WHATIF_KEYS = ["status", "fill_date", "fill_price", "t1_date", "max_dip_pct", "max_rise_pct", "return_pct",
+               "current_pct"]
+LISTED_KEYS = ["status", "fill_date", "fill_price", "t1_date", "max_dip_pct", "max_rise_pct", "return_pct"]
+
+
+def previous_missed_entries():
+    """From the last feedback.json: each pick's record keyed by (list_date, symbol), and its decided
+    what-if results keyed by (list_date, symbol, rule)."""
+    try:
+        prev = json.load(open(OUT, encoding="utf-8")).get("missed_entries") or {}
+    except Exception:
+        return {}, {}
+    recs, decided = {}, {}
+    for rec in prev.get("picks") or []:
+        key = (str(rec.get("list_date")), rec.get("symbol"))
+        recs[key] = rec
+        for name, res in (rec.get("whatif") or {}).items():
+            if (res or {}).get("status") in WHATIF_DECIDED:
+                decided[key + (name,)] = res
+    return recs, decided
+
+
+SPLIT_TOLERANCE = 0.25       # list-day close off by more than this from Yahoo's: a split or bonus rebased the history
+
+
+def listing_closes():
+    """Each pick's close on its list date, as the scan saw it, keyed by (list_date, symbol)."""
+    try:
+        f = pd.read_csv(FEATURES, dtype={"list_date": str}, usecols=["list_date", "symbol", "close"])
+    except Exception:
+        return {}
+    return {(str(r.list_date), r.symbol): float(r.close) for r in f.itertuples() if pd.notna(r.close)}
+
+
+def on_listing_basis(p, prices, closes):
+    """Yahoo rebases a stock's whole history after a split or bonus (TECHM from 30 Nov 2026 reads at half its
+    listed price), while the pick's zone and targets stay in the prices it was listed at. Scale the history
+    back to the listing day's close so the replay compares like with like."""
+    ref = closes.get((str(p["list_date"]), p["symbol"]))
+    if not ref:
+        return prices
+    d = prices.copy()
+    d.index = d.index.tz_localize(None) if getattr(d.index, "tz", None) is not None else d.index
+    on_day = d[d.index <= pd.Timestamp(p["list_date"])]
+    if on_day.empty or not on_day["Close"].iloc[-1]:
+        return prices
+    factor = ref / float(on_day["Close"].iloc[-1])
+    if abs(factor - 1) <= SPLIT_TOLERANCE:
+        return prices
+    d[[c for c in ["Open", "High", "Low", "Close", "Adj Close"] if c in d.columns]] *= factor
+    return d
+
+
 def missed_entries(df):
     """Per pick: how close the price came to the zone, what a better buy price was, and what the
     fixed what-if entry rules would have done. Plus a table of each rule over all support picks."""
@@ -282,16 +341,31 @@ def missed_entries(df):
     sd, frames = load_prices(sorted(picks["symbol"].unique()))
     if sd is None or not frames:
         return None
+    prev_recs, frozen = previous_missed_entries()
+    closes = listing_closes()
     per, rows = [], {name: [] for name in ["As listed"] + list(WHATIFS)}
     base_cols = ["list_date", "symbol", "entry_style", "entry_low", "entry_high", "t1", "t2"]
     for _, p in picks.iterrows():
         prices = frames.get(p["symbol"] + ".NS")
         if prices is None or prices.empty:
             continue
+        prices = on_listing_basis(p, prices, closes)
         win, full = entry_window(p, prices, sd.ENTRY_WINDOW)
-        if win.empty:
-            continue
         base = {c: p[c] for c in base_cols}
+        key = (str(p["list_date"]), p["symbol"])
+        if win.empty or (win.index[0] - pd.Timestamp(p["list_date"])).days > MAX_WINDOW_GAP_DAYS:
+            # the downloaded history has a hole after the list date: replaying it would give a wrong
+            # entry, so keep last run's record for this pick (or leave the pick out if there is none)
+            old = prev_recs.get(key)
+            if old is None:
+                continue
+            if p["entry_style"] != "Breakout":
+                for name in WHATIFS:
+                    if old.get("whatif", {}).get(name):
+                        rows[name].append({**base, **old["whatif"][name]})
+                rows["As listed"].append({**base, **{k: p.get(k) for k in LISTED_KEYS}})
+            per.append(old)
+            continue
         hi, lo = float(p["entry_high"]), float(p["entry_low"])
         win_low = float(win["Low"].min())
         rec = {"list_date": p["list_date"], "symbol": p["symbol"], "entry_style": p["entry_style"],
@@ -308,11 +382,16 @@ def missed_entries(df):
             after = full[(full.index >= win.index[0]) &
                          (full.index <= win.index[0] + pd.Timedelta(days=sd.TIME_EXIT_DAYS))]
             rec["high_30d_vs_zone_top_pct"] = r2((float(after["High"].max()) / hi - 1) * 100)
+        # last run's results only stand if they were read off the same price basis (TECHM's 30 Nov run read
+        # halved prices: its "Not bought" was wrong and must be replayed, not kept)
+        prev_low = (prev_recs.get(key) or {}).get("window_low")
+        same_basis = not prev_low or abs(float(prev_low) / win_low - 1) <= SPLIT_TOLERANCE
         rec["whatif"] = {}
         for name, rule in WHATIFS.items():
             res = sd.replay_pick(rule(base), prices)
-            rec["whatif"][name] = {k: res.get(k) for k in ["status", "fill_date", "fill_price", "t1_date",
-                                                         "max_dip_pct", "return_pct", "current_pct"]}
+            if key + (name,) in frozen and same_basis:   # decided on an earlier run: keep that result
+                res = {**res, **frozen[key + (name,)]}
+            rec["whatif"][name] = {k: res.get(k) for k in WHATIF_KEYS}
             if p["entry_style"] != "Breakout":
                 rows[name].append({**base, **res})
         if p["entry_style"] != "Breakout":

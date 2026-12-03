@@ -306,32 +306,15 @@ def previous_missed_entries():
 SPLIT_TOLERANCE = 0.25       # list-day close off by more than this from Yahoo's: a split or bonus rebased the history
 
 
-def listing_closes():
-    """Each pick's close on its list date, as the scan saw it, keyed by (list_date, symbol)."""
+def listing_closes(sd):
+    """Each pick's close on its list date, as the scan saw it, keyed by (list_date, symbol): the scan's own
+    record (data/list_closes.csv), with the listing-day features as a fallback."""
     try:
         f = pd.read_csv(FEATURES, dtype={"list_date": str}, usecols=["list_date", "symbol", "close"])
+        out = {(str(r.list_date), r.symbol): float(r.close) for r in f.itertuples() if pd.notna(r.close)}
     except Exception:
-        return {}
-    return {(str(r.list_date), r.symbol): float(r.close) for r in f.itertuples() if pd.notna(r.close)}
-
-
-def on_listing_basis(p, prices, closes):
-    """Yahoo rebases a stock's whole history after a split or bonus (TECHM from 30 Nov 2026 reads at half its
-    listed price), while the pick's zone and targets stay in the prices it was listed at. Scale the history
-    back to the listing day's close so the replay compares like with like."""
-    ref = closes.get((str(p["list_date"]), p["symbol"]))
-    if not ref:
-        return prices
-    d = prices.copy()
-    d.index = d.index.tz_localize(None) if getattr(d.index, "tz", None) is not None else d.index
-    on_day = d[d.index <= pd.Timestamp(p["list_date"])]
-    if on_day.empty or not on_day["Close"].iloc[-1]:
-        return prices
-    factor = ref / float(on_day["Close"].iloc[-1])
-    if abs(factor - 1) <= SPLIT_TOLERANCE:
-        return prices
-    d[[c for c in ["Open", "High", "Low", "Close", "Adj Close"] if c in d.columns]] *= factor
-    return d
+        out = {}
+    return {**out, **sd.load_list_closes()}
 
 
 def missed_entries(df):
@@ -342,17 +325,20 @@ def missed_entries(df):
     if sd is None or not frames:
         return None
     prev_recs, frozen = previous_missed_entries()
-    closes = listing_closes()
+    closes = listing_closes(sd)
     per, rows = [], {name: [] for name in ["As listed"] + list(WHATIFS)}
     base_cols = ["list_date", "symbol", "entry_style", "entry_low", "entry_high", "t1", "t2"]
     for _, p in picks.iterrows():
         prices = frames.get(p["symbol"] + ".NS")
         if prices is None or prices.empty:
             continue
-        prices = on_listing_basis(p, prices, closes)
+        key = (str(p["list_date"]), p["symbol"])
+        ref = closes.get(key)
+        # Yahoo rebases a stock's history after a split or bonus, while the zone and targets stay in the listed
+        # prices: put the history back on the listing basis first (the same step the tracker's replay takes)
+        prices = sd.listing_basis(prices, p["list_date"], ref, p["entry_high"], p["symbol"])
         win, full = entry_window(p, prices, sd.ENTRY_WINDOW)
         base = {c: p[c] for c in base_cols}
-        key = (str(p["list_date"]), p["symbol"])
         if win.empty or (win.index[0] - pd.Timestamp(p["list_date"])).days > MAX_WINDOW_GAP_DAYS:
             # the downloaded history has a hole after the list date: replaying it would give a wrong
             # entry, so keep last run's record for this pick (or leave the pick out if there is none)
@@ -388,14 +374,14 @@ def missed_entries(df):
         same_basis = not prev_low or abs(float(prev_low) / win_low - 1) <= SPLIT_TOLERANCE
         rec["whatif"] = {}
         for name, rule in WHATIFS.items():
-            res = sd.replay_pick(rule(base), prices)
+            res = sd.replay_pick(rule(base), prices, ref)
             if key + (name,) in frozen and same_basis:   # decided on an earlier run: keep that result
                 res = {**res, **frozen[key + (name,)]}
             rec["whatif"][name] = {k: res.get(k) for k in WHATIF_KEYS}
             if p["entry_style"] != "Breakout":
                 rows[name].append({**base, **res})
         if p["entry_style"] != "Breakout":
-            rows["As listed"].append(sd.replay_pick(base, prices) | base)
+            rows["As listed"].append(sd.replay_pick(base, prices, ref) | base)
         per.append(rec)
 
     table = []

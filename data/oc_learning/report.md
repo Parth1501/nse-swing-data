@@ -1,5 +1,5 @@
 # Nifty option chain pattern log
-Updated 2026-12-03 15:56 IST. Learns only from live snapshots since 14 Oct 2026. Analysis only, not trading advice.
+Updated 2026-12-04 09:55 IST. Learns only from live snapshots since 14 Oct 2026. Analysis only, not trading advice.
 
 ## Data
 - 850 snapshots over 34 trading days

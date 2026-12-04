@@ -250,6 +250,8 @@ def completed_trades(df):
 # A fixed, small set of other entry rules, replayed on every support-style pick with the tracker's own
 # replay (same 3-session entry window, same T1/T2 price levels, same 30-day exit). Only the buy price
 # changes. The set is decided here once, not tuned to the data, so the review cannot curve-fit.
+# "As listed" replays the pick's real rule: picks listed from scan_data.NEAR_ZONE_FROM are bought up to 2% above
+# the zone top, so for them it matches "Zone up to 2% above top". The what-ifs are replayed without that rule.
 WHATIFS = {
     "Zone bottom only": lambda p: {**p, "entry_high": p["entry_low"]},
     "Zone up to 2% above top": lambda p: {**p, "entry_high": round(p["entry_high"] * 1.02, 2)},
@@ -374,7 +376,7 @@ def missed_entries(df):
         same_basis = not prev_low or abs(float(prev_low) / win_low - 1) <= SPLIT_TOLERANCE
         rec["whatif"] = {}
         for name, rule in WHATIFS.items():
-            res = sd.replay_pick(rule(base), prices, ref)
+            res = sd.replay_pick(rule(base), prices, ref, near_zone=False)   # each rule sets its own buy price
             if key + (name,) in frozen and same_basis:   # decided on an earlier run: keep that result
                 res = {**res, **frozen[key + (name,)]}
             rec["whatif"][name] = {k: res.get(k) for k in WHATIF_KEYS}

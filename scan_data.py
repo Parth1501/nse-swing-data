@@ -82,6 +82,13 @@ SHORT_HISTORY_FLAG = 120
 PICKS_FILE = os.path.join("data", "picks_log.csv")
 TOP_N = 10                           # the daily list = top 10 eligible
 ENTRY_WINDOW = 3                     # a pick can be bought within the first 3 sessions after the list date
+# Near-zone entry (evening trade review, 4 Dec 2026; first made 25 Nov, withdrawn 2 Dec, restored when the fill
+# gap cleared the bar of 15 points two reviews in a row: fills 93.8% vs 77.9%, T1 rate 84.5% vs 78.1%).
+# A support pick counts as bought when price comes within NEAR_ZONE_PCT above the zone top during the entry
+# window; it no longer has to dip into the zone. The zone, T1/T2 (+3%/+6% from the zone top) and the 30-day
+# exit are unchanged. Only picks listed on or after NEAR_ZONE_FROM: past and closed trades keep their old rule.
+NEAR_ZONE_PCT = 2.0
+NEAR_ZONE_FROM = "2026-12-05"
 NEAR_MISS_FILE = os.path.join("data", "near_miss_log.csv")   # stocks that just missed the list, replayed the same way
 NEAR_MISS = {"rank 11-20": 10, "room under 6%": 10, "past T1": 5, "retest": 15}   # how many of each kind are kept per day
 # Entry styles kept off the daily list but still scored, ranked and replayed in the near-miss log.
@@ -1167,10 +1174,17 @@ def listing_basis(df, list_date, list_close=None, zone_top=None, symbol=""):
     return d
 
 
-def replay_pick(p, df, list_close=None):
+def near_zone_entry(p):
+    """True if the pick is bought up to NEAR_ZONE_PCT above its zone top (support picks from NEAR_ZONE_FROM)."""
+    return p.get("entry_style") != "Breakout" and str(p.get("list_date")) >= NEAR_ZONE_FROM
+
+
+def replay_pick(p, df, list_close=None, near_zone=None):
     """Replay one pick against the prices after its list date.
     Entry: within ENTRY_WINDOW sessions. Breakout = stop-limit (skip a day that opens above entry_high);
-    buy zone = limit order, filled when the day trades inside the zone. Targets checked from the day after
+    buy zone = limit order, filled when the day trades inside the zone. With the near-zone rule (near_zone;
+    None = by list date, see near_zone_entry) the limit sits NEAR_ZONE_PCT above the zone top, so a day that
+    comes within 2% of the zone fills at the open or that limit, whichever is lower. Targets checked from the day after
     the fill (plus the fill day's close). T2 = full win; T1 only by day 30 = partial win (half sold at T1,
     half at the day-30 close, return is the blend of both); neither = failed.
     Prices are first put on the listing basis (listing_basis), so a split or bonus can't move the result."""
@@ -1183,6 +1197,8 @@ def replay_pick(p, df, list_close=None):
     if after.empty:
         return out
     lo, hi = float(p["entry_low"]), float(p["entry_high"])
+    if p["entry_style"] != "Breakout" and (near_zone_entry(p) if near_zone is None else near_zone):
+        hi = hi * (1 + NEAR_ZONE_PCT / 100)        # buy limit: zone top + 2%; targets stay off the zone top
     fill_i, fill = None, None
     for i in range(min(ENTRY_WINDOW, len(after))):
         r = after.iloc[i]

@@ -1,0 +1,33 @@
+{
+ "kind": "trade_review",
+ "id": "2026-12-07-trade_review",
+ "title": "Trade review 07 Dec: 2 results, 5 lessons",
+ "summary": "0 T2, 1 T1 (KPITTECH +4.20%), 0 failed; PARAGMILK a missed winner. 6 new picks under the 2% entry rule; 104 closed total +155.8%.",
+ "body_md": "**Trade review, Mon 7 Dec:** KPITTECH hit T1, 1 missed winner (PARAGMILK), and 6 new picks, the first listed under the 2% entry rule.\n\nNo trades closed today, so all 104 closed trades still total +155.8% (average +1.5%). Nifty rose 0.87% to 25,921.20. 14 trades are running, 8 of them below their buy price, and the average of all 118 bought trades is +1.3%. Six new picks were listed (SYMBIOTEC, TORNTPOWER, ENGINERSIN, COCHINSHIP, HINDCOPPER, ANANTRAJ), the first since the 2% entry change went into scan_data.py on 4 Dec. The next 30-day exit is INDIANB on Fri 18 Dec.\n\n**Today's results**\n- **KPITTECH** (Candle at support, listed 30 Nov): T1 hit, still open. ₹525.82 to ₹541.59 in 6 days, worst dip −3.77%; now +4.20%, with T2 at ₹557.36. It traded 3.46% cheaper inside the entry window (₹508.25), and a zone-bottom buy at ₹510.50 on 3 Dec would now be +7.33%. F&O, bullish engulfing, lagging sector, 0.64x volume.\n- **PARAGMILK** (Pullback, listed 2 Dec): not bought, a missed winner. Its lowest in the entry window was ₹334.00, 2.29% above the zone top (₹326.51), so even the new 2% rule just missed it. A next-day-open buy at ₹334.70 on 3 Dec would have reached T2 the same day (+3.41%); it has since traded 20.6% above the zone top. It had risen 43.3% in the month before listing.\n\n**Under water**\n- LLOYDSENGG: worst −6.74%, now −2.23%; 14 days\n- PREMIERENE: worst −5.38%, now −2.14%; 14 days\n- REDINGTON: worst −5.22%, now 0.11%; 7 days\n\n**Completed wins (latest 10 of 80)**\n\n| Stock | Bought | Sold | Days | Return |\n|---|---|---|---|---|\n| GESHIP (partial) | ₹1,610.00 on 3 Nov | ₹1,663.20 on 3 Dec | 30 | +3.30% |\n| PERSISTENT (partial) | ₹6,087.30 on 3 Nov | ₹6,208.96 on 3 Dec | 30 | +2.00% |\n| LOTUSDEV | ₹220.00 on 27 Nov | ₹233.90 on 2 Dec | 5 | +6.32% |\n| BHARATFORG | ₹1,730.50 on 26 Nov | ₹1,834.33 on 30 Nov | 4 | +6.00% |\n| LUPIN | ₹1,958.03 on 5 Nov | ₹2,075.51 on 30 Nov | 25 | +6.00% |\n| ESCORTS (partial) | ₹2,626.60 on 28 Oct | ₹2,640.85 on 27 Nov | 30 | +0.54% |\n| GRANULES | ₹800.80 on 9 Nov | ₹853.84 on 25 Nov | 16 | +6.62% |\n| ONGC (partial) | ₹225.09 on 26 Oct | ₹226.92 on 25 Nov | 30 | +0.81% |\n| PNGSREVA (partial) | ₹644.75 on 23 Oct | ₹611.36 on 23 Nov | 31 | −5.18% |\n| ASTRAL (partial) | ₹1,372.89 on 23 Oct | ₹1,333.33 on 23 Nov | 31 | −2.88% |\n\nNo trades closed today. Plus 70 earlier. These 80 wins (59 at T2, 21 partial) made +377.1%; with the 24 failures (−221.3%) all 104 closed trades total +155.8%. 9 of the 21 partial wins lost money. T1 booked, rest still open (7): KPITTECH ₹525.82 to ₹541.59 in 6 days (today), CGPOWER (1 Dec), RECLTD (30 Nov), NLCINDIA and IRCTC (27 Nov), UNIONBANK and INDIANB (20 Nov). 3 of these 7 are below their buy price (NLCINDIA −2.4%, INDIANB −0.7%, IRCTC −0.5%).\n\n**Missed and better entries**\n- Missed winners 25 of 39: PARAGMILK is new; it stayed 2.3% above the zone, just outside the 2% rule. 29 of the 39 never bought came within 2% of the zone.\n- Zone up to 2% higher, now live in the scan: fills 93.2% vs 77.4% as listed, 15.8 points (bar 15), a third review over the bar. T1 rate 84.6% vs 78.3%. Applied in scan_data.py on 4 Dec, so today's six picks are the first bought this way.\n- Next day's open: worst dip −6.1% vs −7.2% as listed (the bar is 2 points). Its 122 closed trades made +221.4%.\n\n**Entry rules**\n\n| Rule | Trades | Running | T1 hit | T2 hit | Success | Worst dip |\n|---|---|---|---|---|---|---|\n| As listed | 113 (77%) | 14 | 83 | 57 | 50% | −7.21% |\n| Zone bottom only | 61 (42%) | 5 | 39 | 29 | 48% | −8.05% |\n| Zone up to 2% above top | 136 (93%) | 16 | 110 | 77 | 57% | −6.83% |\n| Next day's open | 127 (87%) | 16 | 102 | 75 | 59% | −6.12% |\n\n**Lessons**\n- Retests fill almost always, but they lose money (now off the list): all 31 closed, net −79.4% with 15 of the 24 failures. Retest near misses since 4 Nov: 13 at T1, 8 at T2 out of 32, still far below real picks. (holding)\n- Stocks that ran up before listing fail most: 17 of the 20 real failures rose 5% or more in the month before listing; those 40 trades net −120.4%, the other 78 made +276.2%. (holding)\n- Candle-at-support picks are the best group: 45 of 54 reached T1, 33 reached T2; +189.1% from 42 closed trades, worst dip −4.0%. (holding)\n- F&O stocks do far better than cash stocks: 30 of 48 at T2 (63%), dip −3.4%, vs 21 of 59 (36%), dip −11.2%. (holding)\n- (missed) Support picks that never dip into the zone are often winners: 25 of 39. The 2% rule now in the scan is the fix; PARAGMILK shows it will not catch them all. (holding, acted on)\n\n**Early sign:** trigger volume under 1.5x reaches T2 less often (43 of 95, 45%) than 1.5–2.5x (11 of 15, 73%).\n\n**Proposed change:** No change tonight. The 2% entry change made on 4 Dec went into scan_data.py the same evening, so I am letting it run on real picks first; it still clears the bar (15.8 points). The next candidate, next day's open, dips 1.1 points less and needs 2.\n\n**Bug check:** nothing found. 118 bought = 59 at T2 + 21 partial + 24 failed + 14 running; T1 hit 87 ≥ T2 hit 59; no dates out of order; no duplicates; no fill revisions today, and no closed price, date or return changed since Friday.\n\nSimulated from daily prices. A pattern needs 8 decided trades before it counts. A change is made only when the evidence clears that bar; reply undo to reverse one.\n",
+ "symbols": [
+  "KPITTECH",
+  "PARAGMILK",
+  "SYMBIOTEC",
+  "TORNTPOWER",
+  "ENGINERSIN",
+  "COCHINSHIP",
+  "HINDCOPPER",
+  "ANANTRAJ",
+  "LLOYDSENGG",
+  "PREMIERENE",
+  "REDINGTON",
+  "GESHIP",
+  "PERSISTENT",
+  "LOTUSDEV",
+  "BHARATFORG",
+  "LUPIN",
+  "ESCORTS",
+  "GRANULES",
+  "ONGC",
+  "PNGSREVA",
+  "ASTRAL",
+  "INDIANB"
+ ],
+ "created_at": "2026-12-07T19:31:58+05:30",
+ "notify": true
+}

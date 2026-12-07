@@ -1,14 +1,14 @@
 {
-  "generated_at_ist": "2026-12-04 18:49",
-  "data_date": "2026-12-04",
+  "generated_at_ist": "2026-12-07 18:50",
+  "data_date": "2026-12-07",
   "method": "price action + volume only; no indicators; no stop-loss; support trades only (no breakouts), support read from weekly candles",
   "universe_source": "F&O: NSE fo_mktlots.csv; Nifty Midcap 150: https://nsearchives.nseindia.com/content/indices/ind_niftymidcap150list.csv; others: NSE sec_list.csv filtered to 20-day avg traded value >= Rs 50 cr",
   "fno_count": 218,
   "midcap150_count": 150,
   "midcap150_non_fno_count": 57,
-  "liquid_non_fno_count": 226,
-  "universe_count": 484,
-  "stocks_analysed": 477,
+  "liquid_non_fno_count": 218,
+  "universe_count": 476,
+  "stocks_analysed": 469,
   "etfs_left_out": 17,
   "stocks_failed_download": [
     "BLSPOLY",
@@ -20,20 +20,20 @@
     "ZETWERK"
   ],
   "note_failed": "Listed fewer than 40 sessions ago or no Yahoo data",
-  "eligible_count": 0,
+  "eligible_count": 6,
   "pattern_counts": {
-    "pat_A_uptrend": 66,
-    "pat_C_pullback": 13,
-    "pat_D_retest": 54,
-    "pat_E_candle": 19,
-    "pat_F_room": 132,
-    "pat_G_rel_strength": 114,
-    "pat_W_weekly_reversal": 2,
-    "vol_ok": 8,
-    "smc_sweep": 7,
-    "smc_order_block": 65,
-    "smc_fvg": 24,
-    "smc_choch": 28
+    "pat_A_uptrend": 73,
+    "pat_C_pullback": 18,
+    "pat_D_retest": 62,
+    "pat_E_candle": 33,
+    "pat_F_room": 128,
+    "pat_G_rel_strength": 112,
+    "pat_W_weekly_reversal": 4,
+    "vol_ok": 15,
+    "smc_sweep": 11,
+    "smc_order_block": 63,
+    "smc_fvg": 21,
+    "smc_choch": 20
   },
   "score_points": {
     "D": 3,
@@ -55,15 +55,15 @@
   ],
   "time_exit_days": 30,
   "nifty": {
-    "date": "2026-12-04",
-    "close": 25698.9,
-    "ret_1m": 7.93,
-    "ret_3m": 6.83,
-    "uptrend_structure": false,
-    "last_swing_peak": 23175.25,
+    "date": "2026-12-07",
+    "close": 25921.2,
+    "ret_1m": 8.18,
+    "ret_3m": 8.39,
+    "uptrend_structure": true,
+    "last_swing_peak": 26150.55,
     "last_swing_trough": 22372.0,
     "above_last_trough": true,
-    "pct_below_high52": 2.62
+    "pct_below_high52": 1.74
   },
   "fno_ban": {
     "status": "ok",
@@ -77,7 +77,7 @@
   "asm_gsm": {
     "asm": {
       "status": "ok",
-      "count": 165
+      "count": 156
     },
     "gsm": {
       "status": "ok",
@@ -95,12 +95,12 @@
   "price_source": "Yahoo Finance via yfinance (unofficial)",
   "track_record": {
     "since": "2026-09-29",
-    "picks": 157,
+    "picks": 163,
     "bought": 118,
-    "not_bought": 38,
-    "waiting_for_entry": 1,
+    "not_bought": 39,
+    "waiting_for_entry": 6,
     "running": 14,
-    "running_t1_hit": 6,
+    "running_t1_hit": 7,
     "full_wins_t2": 59,
     "partial_wins_t1": 21,
     "failed": 24,
@@ -110,200 +110,200 @@
     "avg_return_closed_pct": 1.5,
     "avg_max_dip_closed_pct": -7.71,
     "avg_max_rise_closed_pct": 10.1,
-    "new_events_today": 0,
+    "new_events_today": 8,
     "fill_revisions_today": 0,
     "file": "data/picks_log.csv",
     "near_misses": {
-      "logged": 476,
+      "logged": 494,
       "file": "data/near_miss_log.csv"
     }
   },
   "sector_source": "https://nsearchives.nseindia.com/content/indices/ind_niftytotalmarket_list.csv; stocks outside it: NSE stock quote page (cached in data/sector_map.csv)",
   "sector_lookup": {
-    "outside_index_list": 53,
+    "outside_index_list": 52,
     "from_cache": 0,
     "looked_up": 5,
     "found": 0,
     "not_found": [],
     "errors": 5,
     "stopped_early": true,
-    "left_for_next_run": 48
+    "left_for_next_run": 47
   },
   "sectors": [
     {
       "sector": "Textiles",
-      "stocks": 7,
-      "median_1m": 12.17,
-      "median_3m": 29.32,
-      "vs_nifty_1m": 4.24,
-      "vs_nifty_3m": 22.49,
-      "tag": "Leading"
+      "stocks": 6,
+      "median_1m": 7.09,
+      "median_3m": 19.15,
+      "vs_nifty_1m": -1.09,
+      "vs_nifty_3m": 10.76,
+      "tag": "Weakening"
     },
     {
       "sector": "Media Entertainment & Publication",
-      "stocks": 5,
-      "median_1m": 9.62,
-      "median_3m": 24.69,
-      "vs_nifty_1m": 1.69,
-      "vs_nifty_3m": 17.86,
-      "tag": "Leading"
-    },
-    {
-      "sector": "Realty",
-      "stocks": 9,
-      "median_1m": 12.69,
-      "median_3m": 4.2,
-      "vs_nifty_1m": 4.76,
-      "vs_nifty_3m": -2.63,
-      "tag": "Improving"
+      "stocks": 4,
+      "median_1m": 4.54,
+      "median_3m": 11.6,
+      "vs_nifty_1m": -3.64,
+      "vs_nifty_3m": 3.2,
+      "tag": "Weakening"
     },
     {
       "sector": "Services",
-      "stocks": 15,
-      "median_1m": 9.58,
-      "median_3m": 5.78,
-      "vs_nifty_1m": 1.65,
-      "vs_nifty_3m": -1.05,
+      "stocks": 13,
+      "median_1m": 8.54,
+      "median_3m": 4.95,
+      "vs_nifty_1m": 0.36,
+      "vs_nifty_3m": -3.44,
       "tag": "Improving"
     },
     {
       "sector": "Healthcare",
-      "stocks": 39,
-      "median_1m": 8.85,
-      "median_3m": 4.55,
-      "vs_nifty_1m": 0.92,
-      "vs_nifty_3m": -2.28,
-      "tag": "Improving"
+      "stocks": 38,
+      "median_1m": 7.74,
+      "median_3m": 5.45,
+      "vs_nifty_1m": -0.44,
+      "vs_nifty_3m": -2.95,
+      "tag": "Lagging"
+    },
+    {
+      "sector": "Information Technology",
+      "stocks": 24,
+      "median_1m": 7.42,
+      "median_3m": 4.75,
+      "vs_nifty_1m": -0.77,
+      "vs_nifty_3m": -3.64,
+      "tag": "Lagging"
+    },
+    {
+      "sector": "Consumer Services",
+      "stocks": 21,
+      "median_1m": 4.34,
+      "median_3m": 7.58,
+      "vs_nifty_1m": -3.84,
+      "vs_nifty_3m": -0.81,
+      "tag": "Lagging"
+    },
+    {
+      "sector": "Realty",
+      "stocks": 9,
+      "median_1m": 6.97,
+      "median_3m": 2.36,
+      "vs_nifty_1m": -1.21,
+      "vs_nifty_3m": -6.03,
+      "tag": "Lagging"
     },
     {
       "sector": "Fast Moving Consumer Goods",
       "stocks": 21,
-      "median_1m": 6.38,
-      "median_3m": 4.24,
-      "vs_nifty_1m": -1.55,
-      "vs_nifty_3m": -2.59,
+      "median_1m": 4.97,
+      "median_3m": 3.93,
+      "vs_nifty_1m": -3.21,
+      "vs_nifty_3m": -4.46,
       "tag": "Lagging"
     },
     {
       "sector": "Chemicals",
       "stocks": 16,
-      "median_1m": 8.08,
-      "median_3m": 0.96,
-      "vs_nifty_1m": 0.15,
-      "vs_nifty_3m": -5.87,
-      "tag": "Improving"
-    },
-    {
-      "sector": "Consumer Services",
-      "stocks": 22,
-      "median_1m": 6.44,
-      "median_3m": 1.43,
-      "vs_nifty_1m": -1.49,
-      "vs_nifty_3m": -5.4,
+      "median_1m": 5.89,
+      "median_3m": 2.21,
+      "vs_nifty_1m": -2.29,
+      "vs_nifty_3m": -6.19,
       "tag": "Lagging"
     },
     {
       "sector": "Automobile and Auto Components",
       "stocks": 28,
-      "median_1m": 5.74,
-      "median_3m": -0.15,
-      "vs_nifty_1m": -2.19,
-      "vs_nifty_3m": -6.99,
+      "median_1m": 4.22,
+      "median_3m": 2.21,
+      "vs_nifty_1m": -3.96,
+      "vs_nifty_3m": -6.18,
+      "tag": "Lagging"
+    },
+    {
+      "sector": "Financial Services",
+      "stocks": 86,
+      "median_1m": 6.18,
+      "median_3m": -0.68,
+      "vs_nifty_1m": -2.0,
+      "vs_nifty_3m": -9.07,
       "tag": "Lagging"
     },
     {
       "sector": "Consumer Durables",
       "stocks": 16,
-      "median_1m": 4.63,
-      "median_3m": -0.56,
-      "vs_nifty_1m": -3.3,
-      "vs_nifty_3m": -7.4,
-      "tag": "Lagging"
-    },
-    {
-      "sector": "Financial Services",
-      "stocks": 88,
-      "median_1m": 5.64,
-      "median_3m": -2.02,
-      "vs_nifty_1m": -2.28,
-      "vs_nifty_3m": -8.85,
-      "tag": "Lagging"
-    },
-    {
-      "sector": "Information Technology",
-      "stocks": 23,
-      "median_1m": 1.88,
-      "median_3m": 1.32,
-      "vs_nifty_1m": -6.05,
-      "vs_nifty_3m": -5.51,
+      "median_1m": 4.37,
+      "median_3m": 0.3,
+      "vs_nifty_1m": -3.82,
+      "vs_nifty_3m": -8.09,
       "tag": "Lagging"
     },
     {
       "sector": "Construction Materials",
       "stocks": 7,
-      "median_1m": 1.44,
-      "median_3m": 1.11,
-      "vs_nifty_1m": -6.49,
-      "vs_nifty_3m": -5.72,
-      "tag": "Lagging"
-    },
-    {
-      "sector": "Telecommunication",
-      "stocks": 8,
-      "median_1m": -1.69,
-      "median_3m": -1.38,
-      "vs_nifty_1m": -9.62,
-      "vs_nifty_3m": -8.21,
+      "median_1m": 0.76,
+      "median_3m": 1.35,
+      "vs_nifty_1m": -7.42,
+      "vs_nifty_3m": -7.04,
       "tag": "Lagging"
     },
     {
       "sector": "Capital Goods",
       "stocks": 68,
-      "median_1m": 5.71,
-      "median_3m": -9.3,
-      "vs_nifty_1m": -2.22,
-      "vs_nifty_3m": -16.13,
+      "median_1m": 3.13,
+      "median_3m": -7.99,
+      "vs_nifty_1m": -5.05,
+      "vs_nifty_3m": -16.38,
+      "tag": "Lagging"
+    },
+    {
+      "sector": "Telecommunication",
+      "stocks": 9,
+      "median_1m": -3.44,
+      "median_3m": -1.7,
+      "vs_nifty_1m": -11.62,
+      "vs_nifty_3m": -10.09,
       "tag": "Lagging"
     },
     {
       "sector": "Oil Gas & Consumable Fuels",
       "stocks": 13,
-      "median_1m": -0.6,
-      "median_3m": -3.51,
-      "vs_nifty_1m": -8.53,
-      "vs_nifty_3m": -10.34,
+      "median_1m": -2.29,
+      "median_3m": -4.85,
+      "vs_nifty_1m": -10.47,
+      "vs_nifty_3m": -13.24,
       "tag": "Lagging"
     },
     {
       "sector": "Power",
       "stocks": 13,
-      "median_1m": -1.21,
-      "median_3m": -3.6,
-      "vs_nifty_1m": -9.14,
-      "vs_nifty_3m": -10.43,
+      "median_1m": -2.59,
+      "median_3m": -4.79,
+      "vs_nifty_1m": -10.77,
+      "vs_nifty_3m": -13.18,
       "tag": "Lagging"
     },
     {
       "sector": "Construction",
-      "stocks": 9,
-      "median_1m": 3.39,
-      "median_3m": -10.79,
-      "vs_nifty_1m": -4.54,
-      "vs_nifty_3m": -17.62,
+      "stocks": 8,
+      "median_1m": 1.6,
+      "median_3m": -9.13,
+      "vs_nifty_1m": -6.58,
+      "vs_nifty_3m": -17.52,
       "tag": "Lagging"
     },
     {
       "sector": "Metals & Mining",
       "stocks": 15,
-      "median_1m": -1.24,
-      "median_3m": -10.54,
-      "vs_nifty_1m": -9.17,
-      "vs_nifty_3m": -17.37,
+      "median_1m": -3.52,
+      "median_3m": -9.12,
+      "vs_nifty_1m": -11.7,
+      "vs_nifty_3m": -17.51,
       "tag": "Lagging"
     }
   ],
   "charts": {
-    "count": 8,
+    "count": 14,
     "base_url": "https://raw.githubusercontent.com/Parth1501/nse-swing-data/main/",
     "note": "latest.csv column 'chart' = path under base_url; 1-year candles + last 3 months zoomed"
   }

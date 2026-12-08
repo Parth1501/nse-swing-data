@@ -135,11 +135,17 @@ def get_subscription(endpoint: str) -> dict | None:
     return rows[0] if rows else None
 
 
+# Kinds that existed before "ipo_review" was added. A device that picked all of them
+# subscribed to "everything" at the time, so it also gets kinds added later.
+_ORIGINAL_KINDS = {"morning_list", "trade_review", "value_pick", "option_trade", "oc_read",
+                   "trade_event", "alert", "note"}
+
+
 def subscriptions_for_kind(kind: str) -> list[dict]:
     out = []
     for s in query("SELECT * FROM subscriptions"):
         kinds = json.loads(s["kinds"] or "[]")
-        if not kinds or kind in kinds:
+        if not kinds or kind in kinds or (kind not in _ORIGINAL_KINDS and _ORIGINAL_KINDS <= set(kinds)):
             out.append(s)
     return out
 

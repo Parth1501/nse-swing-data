@@ -110,7 +110,7 @@ button.chip.on { background: var(--accent); color: #fff; border-color: var(--acc
 
 /* feed */
 .item-kind { font-size: 13px; font-weight: 650; text-transform: uppercase; letter-spacing: .05em; }
-.k-morning_list { color: #4c9aff; } .k-trade_review { color: #b083f0; } .k-value_pick { color: #e3b341; }
+.k-morning_list { color: #4c9aff; } .k-trade_review { color: #b083f0; } .k-value_pick { color: #e3b341; } .k-ipo_review { color: #3fb950; }
 .k-oc_read { color: #39c5cf; } .k-trade_event { color: var(--up); } .k-alert { color: var(--down); } .k-note { color: var(--muted); }
 .item-title { font-weight: 700; font-size: 18px; margin: 4px 0 4px; }
 .item-sum { color: var(--muted); font-size: 15.5px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }

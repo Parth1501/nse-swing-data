@@ -72,7 +72,8 @@ python feed.py add --kind morning_list --title "Morning list · 6 Nov" \
 git add data/feed && git commit -m "Feed: morning list 6 Nov" && git push
 ```
 
-Kinds: `morning_list`, `trade_review`, `value_pick`, `oc_read`, `alert`, `note`.
+Kinds: `morning_list`, `trade_review`, `value_pick`, `ipo_review`, `oc_read`, `alert`, `note`.
+`ipo_review` is the daily IPO review (11:00 IST, only on days an IPO opens): one item per day, id `<date>-ipo_review`.
 `--summary` is the notification text (keep it to one or two lines); `--body-file` is the full
 Markdown shown in the app. The server picks it up within a minute.
 

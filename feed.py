@@ -6,7 +6,7 @@ minute and sends a notification to every installed phone.
     python feed.py add --kind morning_list --title "Morning list 6 Nov" \
         --summary "2 picks: TATAINVEST, NMDC. Global mildly positive." --body-file /tmp/morning.md
 
-Kinds: morning_list, trade_review, value_pick, oc_read, alert, note.
+Kinds: morning_list, trade_review, value_pick, ipo_review, oc_read, alert, note.
 
 Option trades get their own section in the app. Post the entry, any updates and the exit with the
 same --trade-id, and the app shows one card per trade with its levels, live P&L and history:
@@ -38,7 +38,7 @@ import sys
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
-KINDS = ["morning_list", "trade_review", "value_pick", "oc_read", "alert", "note"]
+KINDS = ["morning_list", "trade_review", "value_pick", "ipo_review", "oc_read", "alert", "note"]
 TRADE_EVENTS = ["open", "update", "exit"]
 IST = timezone(timedelta(hours=5, minutes=30))
 ROOT = os.path.dirname(os.path.abspath(__file__))

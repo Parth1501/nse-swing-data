@@ -15,6 +15,8 @@ the same analysis code works on both. Upstox gives no exchange timestamp, so "ns
 snapshot time rounded to the minute; change in OI is OI minus Upstox's prev_oi (yesterday's).
 
 CHAIN_INDEX=banknifty (or midcpselect) reads that index instead into data/<index>_chain/.
+CHAIN_INDEX=nifty is the fallback for when NSE refuses option_chain.py: it writes the same pending
+file that option_chain.py would, so .github/save_option_chain.sh saves it to data/option_chain/.
 
 `python sensex_chain.py --probe` prints the expiry list and one sample strike, for checking the
 mapping.
@@ -37,6 +39,7 @@ INDEXES = {
     "sensex": ("BSE_INDEX|SENSEX", "sensex_chain"),
     "banknifty": ("NSE_INDEX|Nifty Bank", "banknifty_chain"),
     "midcpselect": ("NSE_INDEX|NIFTY MID SELECT", "midcpselect_chain"),
+    "nifty": ("NSE_INDEX|Nifty 50", "option_chain"),   # only when NSE refuses option_chain.py
 }
 INDEX = os.environ.get("CHAIN_INDEX", "sensex").strip().lower() or "sensex"
 SENSEX, _dir = INDEXES[INDEX]
@@ -88,7 +91,7 @@ def pick_expiries(dates):
         last_of_month[d[:7]] = d
     monthlies = set(last_of_month.values())
     monthly = next(d for d in sorted(monthlies) if d > ds[0])
-    first = "monthly" if INDEX != "sensex" and ds[0] in monthlies else "weekly"  # Sensex keeps its old labels
+    first = "monthly" if INDEX not in ("sensex", "nifty") and ds[0] in monthlies else "weekly"  # Sensex and Nifty keep their labels
     return [(ds[0], first), (monthly, "monthly")]
 
 
@@ -106,6 +109,12 @@ def leg(side):
     return {"ltp": md.get("ltp", ""), "oi": oi if oi is not None else "", "iv": gk.get("iv", ""),
             "volume": md.get("volume", ""),
             "chg_oi": (oi - prev) if isinstance(oi, (int, float)) and isinstance(prev, (int, float)) else ""}
+
+
+def strike(v):
+    """Strike as a float; whole numbers for Nifty, matching the strikes NSE gives option_chain.py."""
+    v = float(v)
+    return int(v) if INDEX == "nifty" and v.is_integer() else v
 
 
 def probe():
@@ -133,7 +142,7 @@ def fetch():
             types[expiry] = kind
             for s in sorted(strikes, key=lambda r: float(r["strike_price"])):
                 row = {"snapshot_ist": f"{now:%Y-%m-%d %H:%M:%S}", "nse_time": stamp, "spot": spot,
-                       "expiry": expiry, "expiry_type": kind, "strike": float(s["strike_price"])}
+                       "expiry": expiry, "expiry_type": kind, "strike": strike(s["strike_price"])}
                 for side, key in (("ce", "call_options"), ("pe", "put_options")):
                     for name, v in leg(s.get(key)).items():
                         row[f"{side}_{name}"] = v

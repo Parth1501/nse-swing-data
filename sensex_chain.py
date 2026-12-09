@@ -17,6 +17,8 @@ snapshot time rounded to the minute; change in OI is OI minus Upstox's prev_oi (
 CHAIN_INDEX=banknifty (or midcpselect) reads that index instead into data/<index>_chain/.
 CHAIN_INDEX=nifty is the fallback for when NSE refuses option_chain.py: it writes the same pending
 file that option_chain.py would, so .github/save_option_chain.sh saves it to data/option_chain/.
+Its OI and volume are converted from shares to contracts to match NSE's; its IV is Upstox's own
+and can differ from NSE's by about a point.
 
 `python sensex_chain.py --probe` prints the expiry list and one sample strike, for checking the
 mapping.
@@ -76,8 +78,14 @@ def get(headers, path, params, tries=3):
     raise RuntimeError(f"Upstox did not answer: {path}")
 
 
+LOTS = {}  # expiry -> lot size, from the contract list
+
+
 def expiries(headers):
     rows = get(headers, "/option/contract", {"instrument_key": SENSEX}).get("data", [])
+    for r in rows:
+        if r.get("expiry") and r.get("lot_size"):
+            LOTS[r["expiry"]] = r["lot_size"]
     return sorted({r["expiry"] for r in rows if r.get("expiry")})
 
 
@@ -111,6 +119,16 @@ def leg(side):
             "chg_oi": (oi - prev) if isinstance(oi, (int, float)) and isinstance(prev, (int, float)) else ""}
 
 
+def in_lots(values, lot):
+    """Nifty only: Upstox counts OI and volume in shares, NSE (option_chain.py) in contracts."""
+    if INDEX != "nifty" or not lot:
+        return values
+    for k in ("oi", "chg_oi", "volume"):
+        if isinstance(values[k], (int, float)):
+            values[k] = round(values[k] / lot)
+    return values
+
+
 def strike(v):
     """Strike as a float; whole numbers for Nifty, matching the strikes NSE gives option_chain.py."""
     v = float(v)
@@ -125,7 +143,7 @@ def probe():
     print("expiries:", dates[:8])
     picks = pick_expiries(dates)
     spot, rows = chain(h, picks[0][0])
-    print("spot:", spot, "strikes:", len(rows))
+    print("spot:", spot, "strikes:", len(rows), "lot size:", LOTS.get(picks[0][0]))
     if rows:
         print("sample strike", json.dumps(rows[len(rows) // 2])[:1500])
 
@@ -144,7 +162,7 @@ def fetch():
                 row = {"snapshot_ist": f"{now:%Y-%m-%d %H:%M:%S}", "nse_time": stamp, "spot": spot,
                        "expiry": expiry, "expiry_type": kind, "strike": strike(s["strike_price"])}
                 for side, key in (("ce", "call_options"), ("pe", "put_options")):
-                    for name, v in leg(s.get(key)).items():
+                    for name, v in in_lots(leg(s.get(key)), LOTS.get(expiry)).items():
                         row[f"{side}_{name}"] = v
                 rows.append(row)
             print(f"{expiry} ({kind}): {len(strikes)} strikes, spot {spot}")

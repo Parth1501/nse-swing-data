@@ -1,5 +1,5 @@
 # Sensex option chain pattern log
-Updated 2026-12-08 15:56 IST. Learns only from live snapshots since 14 Oct 2026. Analysis only, not trading advice.
+Updated 2026-12-09 09:56 IST. Learns only from live snapshots since 14 Oct 2026. Analysis only, not trading advice.
 
 ## Data
 - 169 snapshots over 13 trading days

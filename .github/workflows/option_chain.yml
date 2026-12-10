@@ -12,7 +12,7 @@ on:
         required: false
         default: "no"
       probe_index:
-        description: "With sensex_probe=yes: which Upstox index to probe (sensex, banknifty, midcpselect)"
+        description: "With sensex_probe=yes: which Upstox index to probe (sensex, banknifty, midcpselect, nifty)"
         required: false
         default: "sensex"
 
@@ -41,15 +41,17 @@ jobs:
         run: python sensex_chain.py --probe
       - name: Snapshot now
         if: inputs.sensex_probe != 'yes'
-        run: python option_chain.py && bash .github/save_option_chain.sh
+        env:
+          UPSTOX_ACCESS_TOKEN: ${{ secrets.UPSTOX_ACCESS_TOKEN }}
+        run: bash .github/nifty_snapshot.sh
       - name: Sensex snapshot now
-        if: inputs.sensex_probe != 'yes'
+        if: ${{ !cancelled() && inputs.sensex_probe != 'yes' }}
         continue-on-error: true      # a Sensex problem never blocks the Nifty snapshots
         env:
           UPSTOX_ACCESS_TOKEN: ${{ secrets.UPSTOX_ACCESS_TOKEN }}
         run: python sensex_chain.py && bash .github/save_sensex_chain.sh
       - name: Bank Nifty snapshot (saved only) now
-        if: inputs.sensex_probe != 'yes'
+        if: ${{ !cancelled() && inputs.sensex_probe != 'yes' }}
         continue-on-error: true      # never blocks Nifty or Sensex
         env:
           UPSTOX_ACCESS_TOKEN: ${{ secrets.UPSTOX_ACCESS_TOKEN }}
@@ -58,16 +60,18 @@ jobs:
             CHAIN_INDEX=$ix python sensex_chain.py && bash .github/save_index_chain.sh $ix || echo "$ix snapshot failed"
           done
       - name: Snapshot 30 minutes later
-        if: inputs.second_snapshot != 'no' && inputs.sensex_probe != 'yes'
-        run: sleep 1800 && python option_chain.py && bash .github/save_option_chain.sh
+        if: ${{ !cancelled() && inputs.second_snapshot != 'no' && inputs.sensex_probe != 'yes' }}
+        env:
+          UPSTOX_ACCESS_TOKEN: ${{ secrets.UPSTOX_ACCESS_TOKEN }}
+        run: sleep 1800 && bash .github/nifty_snapshot.sh
       - name: Sensex snapshot 30 minutes later
-        if: inputs.second_snapshot != 'no' && inputs.sensex_probe != 'yes'
+        if: ${{ !cancelled() && inputs.second_snapshot != 'no' && inputs.sensex_probe != 'yes' }}
         continue-on-error: true
         env:
           UPSTOX_ACCESS_TOKEN: ${{ secrets.UPSTOX_ACCESS_TOKEN }}
         run: python sensex_chain.py && bash .github/save_sensex_chain.sh
       - name: Bank Nifty snapshot (saved only) 30 minutes later
-        if: inputs.second_snapshot != 'no' && inputs.sensex_probe != 'yes'
+        if: ${{ !cancelled() && inputs.second_snapshot != 'no' && inputs.sensex_probe != 'yes' }}
         continue-on-error: true      # never blocks Nifty or Sensex
         env:
           UPSTOX_ACCESS_TOKEN: ${{ secrets.UPSTOX_ACCESS_TOKEN }}

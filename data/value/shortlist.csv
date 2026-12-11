@@ -1,16 +1,16 @@
 symbol,company,industry,data_ok,mcap_cr,years_of_data,lender_rules,roce_pct,roe_pct,sales_cagr_pct,profit_cagr_pct,debt_equity,cfo_to_profit_3y,pe,own_median_pe,insider_pct,close,high_52w,pct_below_high52,ret_1y_pct,price_3x,low_insider,industry_median_pe,failed_rules,n_failed,passed,score,near_miss
-FORCEMOT,Force Motors Ltd.,Automobile and Auto Components,True,30232.93,4,False,33.8,28.89,21.71,108.52,0.0,1.61,24.95,17.99,63.24,22945.0,25776.0,10.98,33.03,False,False,45.65,,0,True,87.2,False
-BLS,BLS International Services Ltd.,Consumer Services,True,9598.5,4,False,26.09,27.88,25.52,50.67,0.17,1.38,13.98,33.13,70.63,233.22,332.75,29.91,-27.39,False,False,52.31,,0,True,84.0,False
-EMMVEE,Emmvee Photovoltaic Power Ltd.,Capital Goods,True,18482.15,4,False,34.49,29.27,102.68,394.6,0.1,0.72,17.09,,80.03,,,,,False,False,41.91,,0,True,82.5,False
-HBLENGINE,HBL Engineering Ltd.,Capital Goods,True,20271.27,4,False,46.39,36.8,34.22,102.15,0.03,0.91,24.88,35.78,8.07,731.3,969.4,24.56,-16.66,False,True,41.91,,0,True,80.5,False
-KPITTECH,KPIT Technologies Ltd.,Information Technology,True,13921.7,4,False,21.27,18.0,24.25,18.71,0.24,1.73,21.84,54.25,44.65,511.4,1269.8,59.73,-58.04,False,False,35.96,,0,True,75.0,False
-RAILTEL,Railtel Corporation Of India Ltd.,Telecommunication,True,7727.23,4,False,18.72,15.31,29.81,22.53,0.03,1.26,22.31,27.6,72.84,240.77,378.25,36.35,-30.4,False,False,50.13,,0,True,73.1,False
-KPIL,Kalpataru Projects International Ltd.,Construction,True,22427.56,4,False,19.94,13.37,18.4,33.13,0.46,1.54,21.56,24.56,34.72,1313.3,1458.4,9.95,7.21,False,True,23.89,,0,True,71.7,False
-INDIAMART,Indiamart Intermesh Ltd.,Consumer Services,True,9277.52,4,False,19.97,19.78,16.77,18.7,0.01,1.38,19.54,36.4,58.05,1542.7,2330.8,33.81,-33.59,False,False,52.31,,0,True,69.4,False
-HINDCOPPER,Hindustan Copper Ltd.,Metals & Mining,True,39178.98,4,False,34.51,27.48,22.54,45.95,0.03,1.41,42.65,46.82,60.14,405.15,760.05,46.69,24.36,False,False,19.5,,0,True,68.6,False
-KARURVYSYA,Karur Vysya Bank Ltd.,Financial Services,True,31658.35,4,True,,17.79,18.73,31.42,0.19,1.14,12.61,8.93,1.08,327.5,393.5,16.77,30.31,False,True,23.37,,0,True,68.5,False
-RRKABEL,R R Kabel Ltd.,Capital Goods,True,18769.86,4,False,26.51,19.12,20.08,37.37,0.13,1.02,38.13,34.41,69.99,1659.5,2928.4,43.33,19.72,False,False,41.91,,0,True,68.5,False
-ENDURANCE,Endurance Technologies Ltd.,Automobile and Auto Components,True,35586.29,4,False,16.3,13.91,18.23,25.67,0.19,1.8,37.39,34.76,75.0,2529.9,3029.5,16.49,-5.53,False,False,45.65,,0,True,68.0,False
-IKS,Inventurus Knowledge Solutions Ltd.,Information Technology,True,26685.18,4,False,29.56,25.77,45.76,33.21,0.27,0.76,36.98,41.83,73.19,1590.7,1937.8,17.91,-5.35,False,False,35.96,,0,True,67.8,False
-OLECTRA,Olectra Greentech Ltd.,Automobile and Auto Components,True,8102.19,4,False,19.36,14.46,28.42,39.35,0.31,0.99,45.65,73.24,50.27,987.1,1537.8,35.81,-22.31,False,False,45.65,,0,True,66.2,False
-DOMS,DOMS Industries Ltd.,Fast Moving Consumer Goods,True,13704.03,4,False,23.37,18.87,24.16,33.93,0.12,1.06,59.54,62.05,64.44,2258.1,2673.9,15.55,-10.46,False,False,38.01,,0,True,63.3,False
+FORCEMOT,Force Motors Ltd.,Automobile and Auto Components,True,32439.96,4,False,33.8,28.89,21.71,108.52,0.0,1.61,26.77,17.99,63.24,24620.0,25776.0,4.48,40.14,False,False,45.5,,0,True,87.0,False
+BLS,BLS International Services Ltd.,Consumer Services,True,9752.84,4,False,26.09,27.88,25.52,50.67,0.17,1.38,14.2,33.13,70.63,236.97,332.75,28.78,-28.53,False,False,53.84,,0,True,84.0,False
+EMMVEE,Emmvee Photovoltaic Power Ltd.,Capital Goods,True,18056.36,4,False,34.49,29.27,102.68,394.6,0.1,0.72,16.69,,80.03,260.8,365.35,28.62,18.62,False,False,41.28,,0,True,82.5,False
+HBLENGINE,HBL Engineering Ltd.,Capital Goods,True,20659.34,4,False,46.39,36.8,34.22,102.15,0.03,0.91,25.35,35.78,8.07,745.3,969.4,23.12,-8.01,False,True,41.28,,0,True,80.3,False
+KPITTECH,KPIT Technologies Ltd.,Information Technology,True,15203.89,4,False,21.27,18.0,24.25,18.71,0.24,1.73,23.86,54.25,44.64,558.5,1269.8,56.02,-56.02,False,False,36.5,,0,True,74.7,False
+RAILTEL,Railtel Corporation Of India Ltd.,Telecommunication,True,7797.84,4,False,18.72,15.31,29.81,22.53,0.03,1.26,22.52,27.6,72.84,242.97,378.25,35.76,-26.48,False,False,49.38,,0,True,73.0,False
+KPIL,Kalpataru Projects International Ltd.,Construction,True,22258.49,4,False,19.94,13.37,18.4,33.13,0.46,1.54,21.4,24.56,34.72,1303.4,1458.4,10.63,9.92,False,True,22.98,,0,True,71.2,False
+INDIAMART,Indiamart Intermesh Ltd.,Consumer Services,True,9102.52,4,False,19.97,19.78,16.77,18.7,0.01,1.38,19.18,36.4,58.05,1513.6,2312.4,34.54,-33.97,False,False,53.84,,0,True,69.6,False
+HINDCOPPER,Hindustan Copper Ltd.,Metals & Mining,True,38444.04,4,False,34.51,27.48,22.54,45.95,0.03,1.41,41.85,46.82,60.14,397.55,760.05,47.69,8.69,False,False,19.21,,0,True,68.8,False
+KARURVYSYA,Karur Vysya Bank Ltd.,Financial Services,True,31489.19,4,True,,17.79,18.73,31.42,0.19,1.14,12.54,8.93,1.08,325.75,393.5,17.22,31.87,False,True,24.11,,0,True,68.7,False
+RRKABEL,R R Kabel Ltd.,Capital Goods,True,18539.12,4,False,26.51,19.12,20.08,37.37,0.13,1.02,37.66,34.41,69.38,1639.1,2928.4,44.03,17.49,False,False,41.28,,0,True,68.6,False
+IKS,Inventurus Knowledge Solutions Ltd.,Information Technology,True,26334.57,4,False,29.56,25.77,45.76,33.21,0.27,0.76,36.5,41.83,73.19,1569.8,1937.8,18.99,-5.86,False,False,36.5,,0,True,68.5,False
+ENDURANCE,Endurance Technologies Ltd.,Automobile and Auto Components,True,38792.0,4,False,16.3,13.91,18.23,25.67,0.19,1.8,40.76,34.76,75.0,2757.8,3029.5,8.97,4.01,False,False,45.5,,0,True,66.8,False
+OLECTRA,Olectra Greentech Ltd.,Automobile and Auto Components,True,8285.64,4,False,19.36,14.46,28.42,39.35,0.31,0.99,46.68,73.24,50.27,1009.45,1537.8,34.36,-18.55,False,False,45.5,,0,True,65.5,False
+DOMS,DOMS Industries Ltd.,Fast Moving Consumer Goods,True,14076.66,4,False,23.37,18.87,24.16,33.93,0.12,1.06,61.15,62.05,64.44,2319.5,2673.9,13.25,-11.86,False,False,37.56,,0,True,63.0,False

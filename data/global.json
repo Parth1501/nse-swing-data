@@ -1,5 +1,5 @@
 {
- "generated_at_ist": "2026-12-11 07:39",
+ "generated_at_ist": "2026-12-11 18:45",
  "items": [
   {
    "name": "S&P 500",
@@ -15,7 +15,7 @@
    "prev_close": 7258.07,
    "prev_date": "2026-12-09",
    "check_url": "https://www.cnbc.com/quotes/.SPX",
-   "check_date": "2026-12-10T16:26:47.000-0500"
+   "check_date": "2026-12-10"
   },
   {
    "name": "Nasdaq Composite",
@@ -31,72 +31,72 @@
    "prev_close": 24063.38,
    "prev_date": "2026-12-09",
    "check_url": "https://www.cnbc.com/quotes/.IXIC",
-   "check_date": "2026-12-10T17:15:59.000-0500"
+   "check_date": "2026-12-10"
   },
   {
    "name": "Nikkei 225",
-   "value": 57796.58,
+   "value": 57564.61,
    "for_date": "2026-12-11",
-   "change_pct": -2.63,
+   "change_pct": -3.76,
    "source": "Yahoo Finance ^N225",
    "source_url": "https://finance.yahoo.com/quote/^N225",
    "check_source": "CNBC .N225",
-   "check_value": 57792.6,
+   "check_value": 57564.61,
    "agree": true,
    "errors": [],
-   "prev_close": 59354.99,
-   "prev_date": "2026-12-09",
+   "prev_close": 59814.04,
+   "prev_date": "2026-12-10",
    "check_url": "https://www.cnbc.com/quotes/.N225",
-   "check_date": "2026-12-11T10:54:15.000+0900"
+   "check_date": "2026-12-11T15:45:03.000+0900"
   },
   {
    "name": "Hang Seng",
-   "value": 21943.23,
+   "value": 22227.41,
    "for_date": "2026-12-11",
-   "change_pct": -2.23,
+   "change_pct": -0.88,
    "source": "Yahoo Finance ^HSI",
    "source_url": "https://finance.yahoo.com/quote/^HSI",
    "check_source": "CNBC .HSI",
-   "check_value": 21943.29,
+   "check_value": 22227.41,
    "agree": true,
    "errors": [],
-   "prev_close": 22443.29,
-   "prev_date": "2026-12-09",
+   "prev_close": 22424.43,
+   "prev_date": "2026-12-10",
    "check_url": "https://www.cnbc.com/quotes/.HSI",
-   "check_date": "2026-12-11T09:54:20.000+0800"
+   "check_date": "2026-12-11T16:08:58.000+0800"
   },
   {
    "name": "Brent crude (front-month future, $/bbl)",
-   "value": 89.07,
-   "for_date": "2026-12-10",
-   "change_pct": -0.7,
+   "value": 84.05,
+   "for_date": "2026-12-11",
+   "change_pct": -6.8,
    "source": "Yahoo Finance BZ=F",
    "source_url": "https://finance.yahoo.com/quote/BZ=F",
    "check_source": "CNBC @LCO.1",
-   "check_value": 89.03,
-   "agree": true,
+   "check_value": 85.74,
+   "agree": false,
    "errors": [],
-   "prev_close": 89.7,
-   "prev_date": "2026-12-09",
-   "change_1m_pct": -2.65,
+   "prev_close": 90.18,
+   "prev_date": "2026-12-10",
+   "change_1m_pct": -9.39,
    "check_url": "https://www.cnbc.com/quotes/@LCO.1",
-   "check_date": "2026-12-11T02:59:19.000+0100"
+   "check_date": "2026-12-11T14:05:53.000+0100"
   },
   {
    "name": "USD/INR",
-   "value": 92.657,
+   "value": 92.42,
    "for_date": "2026-12-11",
-   "change_pct": 0.17,
+   "change_pct": -0.08,
    "source": "Yahoo Finance INR=X",
    "source_url": "https://finance.yahoo.com/quote/INR=X",
    "check_source": "CNBC INR=",
-   "check_value": 92.6672,
+   "check_value": 92.42,
    "agree": true,
    "errors": [],
    "prev_close": 92.4976,
    "prev_date": "2026-12-10",
    "check_url": "https://www.cnbc.com/quotes/INR=",
-   "check_date": "2026-12-10T09:50:00.000-0500"
+   "check_date": "2026-12-11T05:01:00.000-0500"
   },
   {
    "name": "US 10-yr yield (%)",
@@ -120,31 +120,31 @@
   "source_url": "https://www.nseindia.com/reports/fii-dii",
   "all_exchanges": {
    "DII": {
-    "net_cr": 3944.39,
-    "buy_cr": 18962.28,
-    "sell_cr": 15017.89,
-    "date": "2026-12-10"
+    "net_cr": 1272.32,
+    "buy_cr": 15314.1,
+    "sell_cr": 14041.78,
+    "date": "2026-12-11"
    },
    "FII/FPI": {
-    "net_cr": 4985.56,
-    "buy_cr": 19896.43,
-    "sell_cr": 14910.87,
-    "date": "2026-12-10"
+    "net_cr": -444.45,
+    "buy_cr": 13120.61,
+    "sell_cr": 13565.06,
+    "date": "2026-12-11"
    },
    "api_url": "https://www.nseindia.com/api/fiidiiTradeReact"
   },
   "nse_only": {
    "DII": {
-    "net_cr": 2792.08,
-    "buy_cr": 15938.14,
-    "sell_cr": 13146.06,
-    "date": "2026-12-10"
+    "net_cr": -228.78,
+    "buy_cr": 12439.69,
+    "sell_cr": 12668.47,
+    "date": "2026-12-11"
    },
    "FII/FPI": {
-    "net_cr": 3707.73,
-    "buy_cr": 17394.48,
-    "sell_cr": 13686.75,
-    "date": "2026-12-10"
+    "net_cr": 1347.37,
+    "buy_cr": 12385.68,
+    "sell_cr": 11038.31,
+    "date": "2026-12-11"
    },
    "api_url": "https://www.nseindia.com/api/fiidiiTradeNse"
   }

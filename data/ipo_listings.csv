@@ -1,0 +1,4 @@
+listing_date,name,exchange,trading_symbol,instrument_key,open,high,low,close,volume,source,fetched_at
+2026-12-14,Shreyas Fabtech,NSE,SFABTECH,NSE_EQ|INE0QB701013,79.95,83.0,76.0,81.45,2946000,upstox day candle,2026-12-15 12:52
+2026-12-14,Cloud Interiors,BSE,CLOUD,BSE_EQ|INE2P8501025,63.0,63.0,59.85,59.85,1600000,upstox day candle,2026-12-15 12:52
+2026-12-14,Yogiraj Powertech,NSE,YOGIRAJ,NSE_EQ|INE22RC01013,81.0,81.0,76.95,76.95,427200,upstox day candle,2026-12-15 12:52

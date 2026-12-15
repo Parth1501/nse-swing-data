@@ -1,0 +1,48 @@
+name: IPO listing prices
+
+on:
+  workflow_dispatch:           # started by the evening trade review (or by hand) on IPO listing days
+    inputs:
+      ipos:
+        description: "Name:EXCHANGE pairs, comma separated, e.g. Shreyas Fabtech:NSE,Cloud Interiors:BSE"
+        required: true
+      date:
+        description: "Listing date YYYY-MM-DD (blank = today)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ipo-prices
+  cancel-in-progress: false
+
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Read listing-day prices and save them
+        env:
+          UPSTOX_ACCESS_TOKEN: ${{ secrets.UPSTOX_ACCESS_TOKEN }}
+          IPO_LIST: ${{ inputs.ipos }}
+          IPO_DATE: ${{ inputs.date }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4; do
+            git fetch -q origin "$GITHUB_REF_NAME" && git reset -q --hard "origin/$GITHUB_REF_NAME" || { sleep $((i * 5)); continue; }
+            python ipo_prices.py
+            git add data/ipo_listings.csv
+            git diff --cached --quiet && exit 0
+            git commit -q -m "IPO listing prices $(TZ=Asia/Kolkata date +%F-%H%M)"
+            git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep $((i * 5))
+          done
+          exit 1

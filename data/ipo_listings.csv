@@ -10,3 +10,5 @@ listing_date,name,exchange,trading_symbol,instrument_key,open,high,low,close,vol
 2026-12-16,Veritas Finance,NSE,VERITASFIN,NSE_EQ|INE448U01011,325.0,348.0,308.75,311.0,5820737,upstox 30-minute candles,2026-12-16 19:28
 2026-12-16,Aditya Creative,NSE,ACOL,NSE_EQ|INE1V0J01013,105.9,106.0,100.65,105.85,1538400,upstox 30-minute candles,2026-12-16 19:28
 2026-12-16,Sobo Films,BSE,SOBO,BSE_EQ|INE1NXX01015,79.0,79.0,79.0,79.0,348800,upstox 30-minute candles,2026-12-16 19:29
+2026-12-17,Lalbaba Engineering,NSE,LALBABA,NSE_EQ|INE1EEP01028,530.05,559.0,521.0,537.6,27827390,upstox 30-minute candles,2026-12-17 19:29
+2026-12-17,Social Worth,NSE,FIBE,NSE_EQ|INE563X01029,177.95,195.0,176.59,194.0,56480632,upstox 30-minute candles,2026-12-17 19:29

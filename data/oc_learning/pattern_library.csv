@@ -1,8 +1,8 @@
 group,layer,expiry_type,pattern,seen,with_outcome,up_share,up_low,up_high,avg_move,median_move,worst_down,best_up,expiries_seen,held_walls_share,held_low,median_move_vs_implied,lean,last_seen
 pattern,day,monthly,PCR down · call writing · walls same · near call wall,1,1,1.0,0.2065,1.0,0.0374,0.0374,0.0374,0.0374,0,,,,too few (1/10),2026-12-11 15:44:57
-pattern,day,monthly,PCR down · put and call writing · walls same · mid walls,1,0,,,,,,,,0,,,,too few (0/10),2026-12-18 14:44:49
+pattern,day,monthly,PCR down · put and call writing · walls same · mid walls,1,0,,,,,,,,0,,,,too few (0/10),2026-12-18 15:44:38
 pattern,day,monthly,PCR down · put and call writing · walls same · near call wall,2,2,0.5,0.0945,0.9055,0.7297,0.7297,-0.1192,1.5787,1,0.0,0.0,3.0751,too few (2/10),2026-12-14 15:44:39
-pattern,day,monthly,PCR down · put and call writing · walls same · near put wall,2,2,0.5,0.0945,0.9055,-0.6418,-0.6418,-1.7478,0.4641,0,,,,too few (2/10),2026-12-17 15:45:00
+pattern,day,monthly,PCR down · put and call writing · walls same · near put wall,2,2,0.5,0.0945,0.9055,-0.7408,-0.7408,-1.7478,0.2662,0,,,,too few (2/10),2026-12-17 15:45:00
 pattern,day,monthly,PCR down · put and call writing · walls up · near call wall,2,2,1.0,0.3424,1.0,0.343,0.343,0.0571,0.6289,1,0.0,0.0,2.5412,too few (2/10),2026-11-06 15:40:00
 pattern,day,monthly,PCR down · put and call writing · walls up · near put wall,3,3,0.6667,0.2077,0.9385,0.2967,0.3808,-0.6129,1.1221,1,1.0,0.2065,0.092,too few (3/10),2026-11-19 15:40:00
 pattern,day,monthly,PCR down · put writing · walls same · mid walls,2,2,1.0,0.3424,1.0,0.4499,0.4499,0.2527,0.647,1,1.0,0.2065,0.6084,too few (2/10),2026-11-25 15:40:00
@@ -37,23 +37,24 @@ pattern,day,weekly,PCR down · put and call writing · walls up · mid walls,1,1
 pattern,day,weekly,PCR down · put and call writing · walls up · near put wall,1,1,1.0,0.2065,1.0,0.3808,0.3808,0.3808,0.3808,1,1.0,0.2065,0.5736,too few (1/10),2026-11-16 15:40:00
 pattern,day,weekly,PCR flat · put and call writing · walls down · mid walls,1,1,1.0,0.2065,1.0,1.1351,1.1351,1.1351,1.1351,1,1.0,0.2065,0.3734,too few (1/10),2026-11-18 15:40:00
 pattern,day,weekly,PCR flat · put and call writing · walls same · near call wall,2,2,0.5,0.0945,0.9055,0.5269,0.5269,-0.6281,1.6818,1,0.0,0.0,3.2775,too few (2/10),2026-11-17 15:40:00
-pattern,day,weekly,PCR flat · put and call writing · walls same · near put wall,2,2,1.0,0.3424,1.0,0.7637,0.7637,0.4641,1.0632,1,1.0,0.2065,0.8334,too few (2/10),2026-12-17 15:45:00
+pattern,day,weekly,PCR flat · put and call writing · walls same · near put wall,2,2,1.0,0.3424,1.0,0.6647,0.6647,0.2662,1.0632,1,1.0,0.2065,0.8334,too few (2/10),2026-12-17 15:45:00
 pattern,day,weekly,PCR flat · put writing · walls same · near call wall,1,1,1.0,0.2065,1.0,2.0123,2.0123,2.0123,2.0123,1,0.0,0.0,1.5551,too few (1/10),2026-11-05 15:40:00
 pattern,day,weekly,PCR flat · unwinding · walls same · mid walls,1,1,0.0,0.0,0.7935,-0.2237,-0.2237,-0.2237,-0.2237,0,,,,too few (1/10),2026-10-27 15:40:00
 pattern,day,weekly,PCR up · put and call writing · walls down · mid walls,1,1,0.0,0.0,0.7935,-0.6129,-0.6129,-0.6129,-0.6129,1,1.0,0.2065,0.2397,too few (1/10),2026-11-12 15:40:00
 pattern,day,weekly,PCR up · put and call writing · walls down · near call wall,1,1,0.0,0.0,0.7935,-1.0713,-1.0713,-1.0713,-1.0713,1,0.0,0.0,0.0246,too few (1/10),2026-11-26 15:40:00
-pattern,day,weekly,PCR up · put and call writing · walls same · mid walls,3,2,1.0,0.3424,1.0,0.5455,0.5455,0.5073,0.5838,2,0.5,0.0945,2.0056,too few (2/10),2026-12-18 14:44:38
+pattern,day,weekly,PCR up · put and call writing · walls same · mid walls,2,2,1.0,0.3424,1.0,0.5455,0.5455,0.5073,0.5838,2,0.5,0.0945,2.0056,too few (2/10),2026-11-13 15:40:00
 pattern,day,weekly,PCR up · put and call writing · walls same · near call wall,1,1,1.0,0.2065,1.0,0.0546,0.0546,0.0546,0.0546,1,1.0,0.2065,0.0804,too few (1/10),2026-12-07 15:44:59
 pattern,day,weekly,PCR up · put and call writing · walls same · near put wall,1,1,0.0,0.0,0.7935,-0.9031,-0.9031,-0.9031,-0.9031,0,,,,too few (1/10),2026-12-15 15:44:59
 pattern,day,weekly,PCR up · put and call writing · walls up · mid walls,1,1,0.0,0.0,0.7935,-0.3863,-0.3863,-0.3863,-0.3863,1,1.0,0.2065,0.2028,too few (1/10),2026-10-22 15:40:00
 pattern,day,weekly,PCR up · put and call writing · walls up · near put wall,1,1,1.0,0.2065,1.0,0.8401,0.8401,0.8401,0.8401,0,,,,too few (1/10),2026-11-09 15:40:00
+pattern,day,weekly,PCR up · put writing · walls down · near call wall,1,0,,,,,,,,0,,,,too few (0/10),2026-12-18 15:45:00
 pattern,day,weekly,PCR up · put writing · walls same · mid walls,1,1,0.0,0.0,0.7935,-0.0152,-0.0152,-0.0152,-0.0152,1,1.0,0.2065,0.0178,too few (1/10),2026-10-26 15:40:00
 pattern,day,weekly,PCR up · put writing · walls same · near call wall,1,1,1.0,0.2065,1.0,0.6289,0.6289,0.6289,0.6289,0,,,,too few (1/10),2026-11-03 15:40:00
 pattern,day,weekly,PCR up · put writing · walls up · mid walls,4,4,1.0,0.5101,1.0,0.4659,0.3521,0.0374,1.1221,4,1.0,0.5101,0.272,too few (4/10),2026-12-11 15:45:00
 pattern,day,weekly,PCR up · put writing · walls up · near put wall,1,1,0.0,0.0,0.7935,-0.9839,-0.9839,-0.9839,-0.9839,1,1.0,0.2065,1.1332,too few (1/10),2026-11-30 15:40:00
 pattern,intraday,monthly,PCR down · call writing · walls down · mid walls,2,1,1.0,0.2065,1.0,0.0296,0.0296,0.0296,0.0296,1,0.0,0.0,0.2877,too few (1/10),2026-10-15 15:40:00
 pattern,intraday,monthly,PCR down · call writing · walls down · near call wall,1,1,0.0,0.0,0.7935,-0.1983,-0.1983,-0.1983,-0.1983,1,1.0,0.2065,0.302,too few (1/10),2026-11-13 09:45:38
-pattern,intraday,monthly,PCR down · call writing · walls same · mid walls,16,15,0.4,0.1982,0.6425,-0.006,-0.0268,-0.5074,0.8211,2,0.5,0.0945,1.6208,no clear direction,2026-12-18 12:44:58
+pattern,intraday,monthly,PCR down · call writing · walls same · mid walls,16,15,0.3333,0.1518,0.5829,-0.0192,-0.0524,-0.5074,0.8211,2,0.5,0.0945,1.6208,no clear direction,2026-12-18 12:44:58
 pattern,intraday,monthly,PCR down · call writing · walls same · near call wall,9,7,0.7143,0.3589,0.9178,0.2246,0.306,-0.7779,1.1836,2,0.5,0.0945,2.113,too few (7/10),2026-12-11 14:14:49
 pattern,intraday,monthly,PCR down · call writing · walls same · near put wall,2,1,0.0,0.0,0.7935,-0.066,-0.066,-0.066,-0.066,1,1.0,0.2065,0.1435,too few (1/10),2026-11-23 15:14:43
 pattern,intraday,monthly,PCR down · call writing · walls up · mid walls,1,0,,,,,,,,1,1.0,0.2065,0.4065,too few (0/10),2026-10-19 15:40:00
@@ -62,10 +63,10 @@ pattern,intraday,monthly,PCR down · put and call writing · walls down · near 
 pattern,intraday,monthly,PCR down · put and call writing · walls down · near put wall,1,1,1.0,0.2065,1.0,0.0674,0.0674,0.0674,0.0674,0,,,,too few (1/10),2026-12-02 09:46:09
 pattern,intraday,monthly,PCR down · put and call writing · walls same · mid walls,10,10,0.8,0.4902,0.9433,0.2822,0.1361,-0.2136,1.1288,2,0.5,0.0945,2.0769,no clear direction,2026-11-19 09:45:07
 pattern,intraday,monthly,PCR down · put and call writing · walls same · near call wall,8,6,0.6667,0.3,0.9032,0.2435,0.1931,-0.1415,0.9134,1,0.0,0.0,3.1173,too few (6/10),2026-11-06 13:45:38
-pattern,intraday,monthly,PCR down · put and call writing · walls same · near put wall,5,5,0.8,0.3755,0.9638,0.273,0.265,-0.0681,0.5874,1,1.0,0.2065,0.1624,too few (5/10),2026-12-18 10:15:18
+pattern,intraday,monthly,PCR down · put and call writing · walls same · near put wall,5,5,0.8,0.3755,0.9638,0.2333,0.265,-0.0681,0.5874,1,1.0,0.2065,0.1624,too few (5/10),2026-12-18 10:15:18
 pattern,intraday,monthly,PCR down · put and call writing · walls up · mid walls,1,1,0.0,0.0,0.7935,-0.186,-0.186,-0.186,-0.186,1,1.0,0.2065,0.0054,too few (1/10),2026-11-12 09:44:48
 pattern,intraday,monthly,PCR down · put and call writing · walls up · near put wall,1,1,1.0,0.2065,1.0,1.1423,1.1423,1.1423,1.1423,0,,,,too few (1/10),2026-11-20 09:45:09
-pattern,intraday,monthly,PCR down · put writing · walls same · mid walls,5,4,0.75,0.3006,0.9544,0.168,0.1082,-0.0483,0.5038,2,0.5,0.0945,1.9044,too few (4/10),2026-12-18 14:44:49
+pattern,intraday,monthly,PCR down · put writing · walls same · mid walls,5,5,0.6,0.2307,0.8824,0.095,0.0085,-0.1971,0.5038,2,0.5,0.0945,1.9044,too few (5/10),2026-12-18 14:44:49
 pattern,intraday,monthly,PCR down · put writing · walls same · near call wall,2,1,1.0,0.2065,1.0,0.3453,0.3453,0.3453,0.3453,1,0.0,0.0,3.0583,too few (1/10),2026-12-07 15:44:59
 pattern,intraday,monthly,PCR down · put writing · walls up · mid walls,1,1,1.0,0.2065,1.0,0.9017,0.9017,0.9017,0.9017,0,,,,too few (1/10),2026-11-19 10:14:54
 pattern,intraday,monthly,PCR down · quiet OI · walls same · mid walls,19,16,0.8125,0.5699,0.9341,0.3067,0.276,-0.5733,0.8601,1,0.0,0.0,3.3212,up,2026-12-16 10:44:38
@@ -73,7 +74,7 @@ pattern,intraday,monthly,PCR down · quiet OI · walls same · near call wall,12
 pattern,intraday,monthly,PCR down · quiet OI · walls same · near put wall,8,7,0.5714,0.2505,0.8418,0.0273,0.016,-0.3711,0.5691,1,0.0,0.0,3.3102,too few (7/10),2026-12-17 14:14:49
 pattern,intraday,monthly,PCR down · quiet OI · walls up · mid walls,2,1,1.0,0.2065,1.0,0.1448,0.1448,0.1448,0.1448,1,0.0,0.0,3.3356,too few (1/10),2026-11-30 15:40:00
 pattern,intraday,monthly,PCR down · quiet OI · walls up · near put wall,2,2,1.0,0.3424,1.0,0.2485,0.2485,0.1784,0.3186,1,0.0,0.0,3.3945,too few (2/10),2026-12-03 13:15:18
-pattern,intraday,monthly,PCR down · unwinding · walls same · mid walls,4,4,1.0,0.5101,1.0,0.3301,0.3606,0.0555,0.5436,2,0.5,0.0945,1.8976,too few (4/10),2026-12-18 11:14:58
+pattern,intraday,monthly,PCR down · unwinding · walls same · mid walls,4,4,0.75,0.3006,0.9544,0.2808,0.3606,-0.1417,0.5436,2,0.5,0.0945,1.8976,too few (4/10),2026-12-18 11:14:58
 pattern,intraday,monthly,PCR down · unwinding · walls same · near call wall,3,1,1.0,0.2065,1.0,0.3321,0.3321,0.3321,0.3321,1,0.0,0.0,2.3824,too few (1/10),2026-12-09 15:45:00
 pattern,intraday,monthly,PCR down · unwinding · walls same · near put wall,6,6,1.0,0.6097,1.0,0.2167,0.1546,0.0615,0.588,1,1.0,0.2065,0.1845,too few (6/10),2026-12-17 12:14:28
 pattern,intraday,monthly,PCR down · unwinding · walls up · near call wall,1,1,1.0,0.2065,1.0,1.211,1.211,1.211,1.211,0,,,,too few (1/10),2026-11-30 09:45:39
@@ -95,17 +96,17 @@ pattern,intraday,monthly,PCR flat · put writing · walls same · near put wall,
 pattern,intraday,monthly,PCR flat · put writing · walls up · mid walls,1,1,0.0,0.0,0.7935,-0.2267,-0.2267,-0.2267,-0.2267,1,1.0,0.2065,0.6865,too few (1/10),2026-10-15 13:45:39
 pattern,intraday,monthly,PCR flat · quiet OI · walls down · mid walls,1,0,,,,,,,,0,,,,too few (0/10),2026-11-18 15:40:00
 pattern,intraday,monthly,PCR flat · quiet OI · walls down · near call wall,4,4,1.0,0.5101,1.0,0.5315,0.4465,0.0221,1.2108,1,1.0,0.2065,0.4573,too few (4/10),2026-11-30 13:46:09
-pattern,intraday,monthly,PCR flat · quiet OI · walls same · mid walls,69,67,0.6716,0.5526,0.7721,0.2294,0.1487,-0.4412,1.3839,2,0.5,0.0945,1.6755,up,2026-12-18 14:14:18
+pattern,intraday,monthly,PCR flat · quiet OI · walls same · mid walls,69,67,0.6119,0.4922,0.7195,0.2147,0.1177,-0.4412,1.3839,2,0.5,0.0945,1.6755,no clear direction,2026-12-18 14:14:18
 pattern,intraday,monthly,PCR flat · quiet OI · walls same · near call wall,57,55,0.7273,0.5977,0.8272,0.202,0.2542,-0.9674,1.6762,1,0.0,0.0,3.1258,up,2026-12-15 14:44:58
 pattern,intraday,monthly,PCR flat · quiet OI · walls same · near put wall,42,38,0.7368,0.5799,0.8503,0.154,0.1028,-0.2824,1.0947,1,0.0,0.0,3.387,up,2026-12-17 15:45:00
 pattern,intraday,monthly,PCR flat · quiet OI · walls up · mid walls,3,3,0.6667,0.2077,0.9385,0.1228,0.1591,-0.3066,0.5159,1,0.0,0.0,3.0921,too few (3/10),2026-12-08 10:14:50
 pattern,intraday,monthly,PCR flat · quiet OI · walls up · near call wall,2,2,1.0,0.3424,1.0,0.8346,0.8346,0.6892,0.98,0,,,,too few (2/10),2026-11-30 15:15:29
 pattern,intraday,monthly,PCR flat · quiet OI · walls up · near put wall,5,4,0.0,0.0,0.4899,-0.2292,-0.1304,-0.6087,-0.0471,1,1.0,0.2065,0.3586,too few (4/10),2026-12-08 14:45:08
-pattern,intraday,monthly,PCR flat · unwinding · walls same · mid walls,6,5,0.4,0.1176,0.7693,0.1455,-0.0083,-0.1513,0.7588,2,0.5,0.0945,1.8471,too few (5/10),2026-10-29 15:40:00
+pattern,intraday,monthly,PCR flat · unwinding · walls same · mid walls,7,6,0.3333,0.0968,0.7,0.0729,-0.0129,-0.2901,0.7588,2,0.5,0.0945,1.8471,too few (6/10),2026-12-18 15:14:48
 pattern,intraday,monthly,PCR flat · unwinding · walls same · near call wall,3,2,1.0,0.3424,1.0,1.0128,1.0128,0.1687,1.8568,1,0.0,0.0,1.2136,too few (2/10),2026-12-15 15:44:59
-pattern,intraday,monthly,PCR flat · unwinding · walls same · near put wall,3,3,1.0,0.4385,1.0,0.4189,0.2338,0.1727,0.8503,1,1.0,0.2065,0.1954,too few (3/10),2026-12-18 09:44:38
+pattern,intraday,monthly,PCR flat · unwinding · walls same · near put wall,3,3,1.0,0.4385,1.0,0.3527,0.2338,0.1727,0.6516,1,1.0,0.2065,0.1954,too few (3/10),2026-12-18 09:44:38
 pattern,intraday,monthly,PCR up · call writing · walls down · near call wall,1,1,0.0,0.0,0.7935,-0.6078,-0.6078,-0.6078,-0.6078,1,0.0,0.0,3.066,too few (1/10),2026-10-21 10:15:01
-pattern,intraday,monthly,PCR up · call writing · walls same · mid walls,5,4,0.5,0.15,0.85,0.1213,0.0914,-0.1905,0.4927,2,1.0,0.3424,0.3181,too few (4/10),2026-12-14 12:14:49
+pattern,intraday,monthly,PCR up · call writing · walls same · mid walls,6,4,0.5,0.15,0.85,0.1213,0.0914,-0.1905,0.4927,2,1.0,0.3424,0.3181,too few (4/10),2026-12-18 15:44:38
 pattern,intraday,monthly,PCR up · call writing · walls same · near call wall,4,4,0.25,0.0456,0.6994,-0.2611,-0.4128,-0.5055,0.2866,2,0.5,0.0945,1.9425,too few (4/10),2026-11-27 11:45:09
 pattern,intraday,monthly,PCR up · call writing · walls same · near put wall,3,3,1.0,0.4385,1.0,0.3009,0.24,0.1823,0.4803,1,1.0,0.2065,0.5122,too few (3/10),2026-12-03 12:16:38
 pattern,intraday,monthly,PCR up · call writing · walls up · mid walls,1,1,1.0,0.2065,1.0,0.7774,0.7774,0.7774,0.7774,1,1.0,0.2065,0.5267,too few (1/10),2026-10-16 09:44:49
@@ -119,7 +120,7 @@ pattern,intraday,monthly,PCR up · put writing · walls same · near call wall,1
 pattern,intraday,monthly,PCR up · put writing · walls same · near put wall,3,3,0.6667,0.2077,0.9385,-0.0871,0.3138,-1.2233,0.6481,1,0.0,0.0,2.9378,too few (3/10),2026-11-25 13:15:02
 pattern,intraday,monthly,PCR up · put writing · walls up · near call wall,1,1,1.0,0.2065,1.0,0.5932,0.5932,0.5932,0.5932,1,0.0,0.0,1.6899,too few (1/10),2026-11-05 09:44:49
 pattern,intraday,monthly,PCR up · quiet OI · walls down · near call wall,1,1,0.0,0.0,0.7935,-0.1571,-0.1571,-0.1571,-0.1571,0,,,,too few (1/10),2026-12-08 14:15:09
-pattern,intraday,monthly,PCR up · quiet OI · walls same · mid walls,20,20,0.65,0.4329,0.8188,0.1736,0.1633,-0.3916,0.9073,2,0.5,0.0945,1.6961,no clear direction,2026-12-18 12:14:28
+pattern,intraday,monthly,PCR up · quiet OI · walls same · mid walls,20,20,0.65,0.4329,0.8188,0.1637,0.1237,-0.3916,0.9073,2,0.5,0.0945,1.6961,no clear direction,2026-12-18 12:14:28
 pattern,intraday,monthly,PCR up · quiet OI · walls same · near call wall,11,11,0.8182,0.523,0.9486,0.2045,0.1785,-0.4923,0.6249,1,0.0,0.0,3.1889,up,2026-12-14 10:44:59
 pattern,intraday,monthly,PCR up · quiet OI · walls same · near put wall,9,8,0.75,0.4093,0.9285,0.0961,0.1247,-0.2885,0.4844,1,0.0,0.0,3.4288,too few (8/10),2026-12-17 13:14:38
 pattern,intraday,monthly,PCR up · unwinding · walls down · near call wall,1,1,1.0,0.2065,1.0,0.0089,0.0089,0.0089,0.0089,0,,,,too few (1/10),2026-12-15 09:45:39
@@ -144,14 +145,14 @@ pattern,intraday,weekly,PCR down · put and call writing · walls same · near p
 pattern,intraday,weekly,PCR down · put and call writing · walls up · mid walls,1,1,0.0,0.0,0.7935,-0.6202,-0.6202,-0.6202,-0.6202,0,,,,too few (1/10),2026-12-08 11:14:50
 pattern,intraday,weekly,PCR down · put and call writing · walls up · near call wall,1,1,1.0,0.2065,1.0,0.1094,0.1094,0.1094,0.1094,1,1.0,0.2065,1.0946,too few (1/10),2026-10-16 11:45:22
 pattern,intraday,weekly,PCR down · put and call writing · walls up · near put wall,8,8,0.75,0.4093,0.9285,0.113,0.2246,-0.9908,1.1731,4,0.5,0.15,0.4154,too few (8/10),2026-12-16 10:44:28
-pattern,intraday,weekly,PCR down · put writing · walls same · mid walls,3,3,0.6667,0.2077,0.9385,0.0531,0.1084,-0.0832,0.134,2,1.0,0.3424,0.4284,too few (3/10),2026-12-18 12:44:58
+pattern,intraday,weekly,PCR down · put writing · walls same · mid walls,3,3,0.3333,0.0615,0.7923,-0.0104,-0.0565,-0.0832,0.1084,2,1.0,0.3424,0.4284,too few (3/10),2026-12-18 12:44:58
 pattern,intraday,weekly,PCR down · put writing · walls same · near put wall,3,3,1.0,0.4385,1.0,0.1645,0.2058,0.04,0.2477,2,0.5,0.0945,2.0431,too few (3/10),2026-12-17 10:44:58
 pattern,intraday,weekly,PCR down · put writing · walls up · near put wall,1,1,1.0,0.2065,1.0,0.1831,0.1831,0.1831,0.1831,1,0.0,0.0,0.9764,too few (1/10),2026-10-16 10:14:39
 pattern,intraday,weekly,PCR down · quiet OI · walls same · mid walls,2,2,1.0,0.3424,1.0,0.3292,0.3292,0.169,0.4894,2,1.0,0.3424,0.4515,too few (2/10),2026-12-02 12:46:09
 pattern,intraday,weekly,PCR down · quiet OI · walls up · mid walls,1,1,1.0,0.2065,1.0,0.1812,0.1812,0.1812,0.1812,1,1.0,0.2065,0.3561,too few (1/10),2026-11-12 13:45:58
 pattern,intraday,weekly,PCR down · unwinding · walls down · mid walls,1,1,0.0,0.0,0.7935,-0.066,-0.066,-0.066,-0.066,0,,,,too few (1/10),2026-11-23 15:15:13
 pattern,intraday,weekly,PCR down · unwinding · walls down · near call wall,5,3,0.6667,0.2077,0.9385,0.406,0.0057,-0.011,1.2233,3,0.6667,0.2077,1.0266,too few (3/10),2026-12-08 15:14:23
-pattern,intraday,weekly,PCR down · unwinding · walls same · mid walls,19,14,0.6429,0.3876,0.8366,0.0907,0.0774,-0.4041,0.8958,7,0.7143,0.3589,0.4675,no clear direction,2026-12-18 14:44:38
+pattern,intraday,weekly,PCR down · unwinding · walls same · mid walls,19,15,0.6,0.3575,0.8018,0.0719,0.0595,-0.4041,0.8958,7,0.7143,0.3589,0.4675,no clear direction,2026-12-18 14:44:38
 pattern,intraday,weekly,PCR down · unwinding · walls same · near call wall,17,14,0.7143,0.4535,0.8828,0.3348,0.1663,-0.0724,1.5228,7,0.4286,0.1582,0.2235,no clear direction,2026-12-14 15:45:00
 pattern,intraday,weekly,PCR down · unwinding · walls same · near put wall,14,12,0.6667,0.3906,0.8619,0.1295,0.055,-0.2866,0.5994,6,0.5,0.1876,0.9684,no clear direction,2026-12-17 15:14:58
 pattern,intraday,weekly,PCR down · unwinding · walls up · mid walls,5,0,,,,,,,,5,1.0,0.5655,0.2884,too few (0/10),2026-12-02 15:40:00
@@ -160,14 +161,14 @@ pattern,intraday,weekly,PCR down · unwinding · walls up · near put wall,6,4,0
 pattern,intraday,weekly,PCR flat · call writing · walls down · mid walls,5,5,0.8,0.3755,0.9638,0.1477,0.1509,-0.2547,0.4795,3,0.6667,0.2077,0.7101,too few (5/10),2026-12-03 12:16:17
 pattern,intraday,weekly,PCR flat · call writing · walls down · near call wall,1,1,1.0,0.2065,1.0,0.2447,0.2447,0.2447,0.2447,1,1.0,0.2065,0.9112,too few (1/10),2026-10-16 11:14:39
 pattern,intraday,weekly,PCR flat · call writing · walls down · near put wall,1,1,1.0,0.2065,1.0,0.0205,0.0205,0.0205,0.0205,0,,,,too few (1/10),2026-12-16 14:14:49
-pattern,intraday,weekly,PCR flat · call writing · walls same · mid walls,4,4,1.0,0.5101,1.0,0.3533,0.3543,0.1424,0.5622,2,0.5,0.0945,2.1021,too few (4/10),2026-12-18 13:14:49
+pattern,intraday,weekly,PCR flat · call writing · walls same · mid walls,4,4,0.75,0.3006,0.9544,0.3057,0.3543,-0.0482,0.5622,2,0.5,0.0945,2.1021,too few (4/10),2026-12-18 13:14:49
 pattern,intraday,weekly,PCR flat · call writing · walls same · near call wall,4,4,0.5,0.15,0.85,0.0311,0.0515,-0.3775,0.3987,2,0.5,0.0945,0.2102,too few (4/10),2026-12-10 14:14:29
-pattern,intraday,weekly,PCR flat · call writing · walls same · near put wall,5,5,0.8,0.3755,0.9638,0.3448,0.2002,-0.4017,1.0516,3,0.3333,0.0615,0.8248,too few (5/10),2026-12-18 12:14:59
+pattern,intraday,weekly,PCR flat · call writing · walls same · near put wall,5,5,0.8,0.3755,0.9638,0.3067,0.0876,-0.4017,1.0516,3,0.3333,0.0615,0.8248,too few (5/10),2026-12-18 12:14:59
 pattern,intraday,weekly,PCR flat · call writing · walls up · mid walls,1,1,1.0,0.2065,1.0,0.1371,0.1371,0.1371,0.1371,1,0.0,0.0,1.1532,too few (1/10),2026-10-16 13:15:22
 pattern,intraday,weekly,PCR flat · call writing · walls up · near put wall,3,3,0.6667,0.2077,0.9385,0.1926,0.1013,-0.5463,1.0227,3,0.3333,0.0615,0.4526,too few (3/10),2026-12-14 11:44:44
 pattern,intraday,weekly,PCR flat · put and call writing · walls down · mid walls,1,1,1.0,0.2065,1.0,0.1647,0.1647,0.1647,0.1647,1,1.0,0.2065,0.0577,too few (1/10),2026-12-14 10:44:32
 pattern,intraday,weekly,PCR flat · put and call writing · walls down · near call wall,2,2,0.5,0.0945,0.9055,0.0761,0.0761,-0.5704,0.7227,1,1.0,0.2065,0.1014,too few (2/10),2026-12-10 10:44:59
-pattern,intraday,weekly,PCR flat · put and call writing · walls down · near put wall,1,1,1.0,0.2065,1.0,0.8269,0.8269,0.8269,0.8269,0,,,,too few (1/10),2026-12-18 09:44:59
+pattern,intraday,weekly,PCR flat · put and call writing · walls down · near put wall,1,1,1.0,0.2065,1.0,0.635,0.635,0.635,0.635,0,,,,too few (1/10),2026-12-18 09:44:59
 pattern,intraday,weekly,PCR flat · put and call writing · walls same · mid walls,9,9,0.7778,0.4526,0.9368,0.211,0.1135,-0.1563,0.6223,4,0.5,0.15,0.7399,too few (9/10),2026-12-15 12:14:48
 pattern,intraday,weekly,PCR flat · put and call writing · walls same · near call wall,8,8,0.5,0.2152,0.7848,0.2265,0.19,-1.114,1.6859,4,0.25,0.0456,0.3794,too few (8/10),2026-12-16 13:14:58
 pattern,intraday,weekly,PCR flat · put and call writing · walls same · near put wall,11,11,0.3636,0.1517,0.6462,0.03,-0.0469,-0.8943,1.1656,4,0.5,0.15,0.4924,no clear direction,2026-12-15 09:45:25
@@ -178,17 +179,17 @@ pattern,intraday,weekly,PCR flat · put writing · walls same · mid walls,4,4,1
 pattern,intraday,weekly,PCR flat · put writing · walls same · near call wall,7,7,0.8571,0.4869,0.9743,0.1586,0.1297,-0.3386,0.5897,5,0.0,-0.0,0.5707,too few (7/10),2026-12-15 13:14:59
 pattern,intraday,weekly,PCR flat · put writing · walls same · near put wall,4,4,0.75,0.3006,0.9544,0.3152,0.2648,-0.1825,0.9136,2,0.5,0.0945,1.7758,too few (4/10),2026-12-17 12:14:18
 pattern,intraday,weekly,PCR flat · put writing · walls up · mid walls,1,1,0.0,0.0,0.7935,-0.0543,-0.0543,-0.0543,-0.0543,1,1.0,0.2065,0.4651,too few (1/10),2026-10-15 13:13:59
-pattern,intraday,weekly,PCR flat · put writing · walls up · near put wall,2,2,1.0,0.3424,1.0,0.5463,0.5463,0.5398,0.5528,1,1.0,0.2065,0.7952,too few (2/10),2026-12-18 10:15:18
+pattern,intraday,weekly,PCR flat · put writing · walls up · near put wall,2,2,1.0,0.3424,1.0,0.4506,0.4506,0.3485,0.5528,1,1.0,0.2065,0.7952,too few (2/10),2026-12-18 10:15:18
 pattern,intraday,weekly,PCR flat · quiet OI · walls down · near call wall,1,1,0.0,0.0,0.7935,-0.137,-0.137,-0.137,-0.137,1,0.0,0.0,2.9082,too few (1/10),2026-10-28 13:26:31
 pattern,intraday,weekly,PCR flat · quiet OI · walls same · mid walls,6,6,0.6667,0.3,0.9032,0.1173,0.1537,-0.3215,0.678,6,0.5,0.1876,0.6513,too few (6/10),2026-11-27 14:14:52
 pattern,intraday,weekly,PCR flat · quiet OI · walls same · near put wall,3,3,1.0,0.4385,1.0,0.3723,0.3562,0.0368,0.7238,2,0.5,0.0945,1.9239,too few (3/10),2026-12-17 14:45:01
 pattern,intraday,weekly,PCR flat · unwinding · walls down · mid walls,5,3,0.3333,0.0615,0.7923,-0.1234,-0.0679,-0.332,0.0297,3,0.6667,0.2077,0.389,too few (3/10),2026-12-11 15:45:00
 pattern,intraday,weekly,PCR flat · unwinding · walls down · near call wall,2,1,1.0,0.2065,1.0,0.2957,0.2957,0.2957,0.2957,2,0.5,0.0945,1.7595,too few (1/10),2026-12-14 15:14:29
 pattern,intraday,weekly,PCR flat · unwinding · walls down · near put wall,4,3,0.6667,0.2077,0.9385,0.0255,0.0061,-0.0531,0.1234,1,0.0,0.0,3.2666,too few (3/10),2026-12-15 15:14:19
-pattern,intraday,weekly,PCR flat · unwinding · walls same · mid walls,10,8,1.0,0.6756,1.0,0.25,0.1571,0.0101,0.6912,4,0.5,0.15,0.6868,too few (8/10),2026-12-18 13:44:59
+pattern,intraday,weekly,PCR flat · unwinding · walls same · mid walls,10,8,0.875,0.5291,0.9776,0.2262,0.1571,-0.1372,0.6912,4,0.5,0.15,0.6868,too few (8/10),2026-12-18 13:44:59
 pattern,intraday,weekly,PCR flat · unwinding · walls same · near call wall,5,3,0.6667,0.2077,0.9385,0.1578,0.0673,-0.0917,0.4976,3,1.0,0.4385,0.4951,too few (3/10),2026-12-10 15:14:39
 pattern,intraday,weekly,PCR flat · unwinding · walls same · near put wall,9,7,0.7143,0.3589,0.9178,0.1909,0.1271,-0.1149,0.8967,4,0.5,0.15,0.9273,too few (7/10),2026-12-15 15:44:59
-pattern,intraday,weekly,PCR flat · unwinding · walls up · mid walls,2,1,1.0,0.2065,1.0,0.1994,0.1994,0.1994,0.1994,2,1.0,0.3424,1.2533,too few (1/10),2026-11-12 14:45:52
+pattern,intraday,weekly,PCR flat · unwinding · walls up · mid walls,3,2,0.5,0.0945,0.9055,-0.0406,-0.0406,-0.2806,0.1994,2,1.0,0.3424,1.2533,too few (2/10),2026-12-18 15:14:29
 pattern,intraday,weekly,PCR flat · unwinding · walls up · near call wall,1,0,,,,,,,,0,,,,too few (0/10),2026-10-19 15:40:00
 pattern,intraday,weekly,PCR flat · unwinding · walls up · near put wall,5,4,1.0,0.5101,1.0,0.2551,0.1531,0.0519,0.6623,3,1.0,0.4385,0.936,too few (4/10),2026-12-16 15:45:00
 pattern,intraday,weekly,PCR up · call writing · walls down · mid walls,3,3,0.6667,0.2077,0.9385,0.1781,0.5083,-0.6143,0.6404,2,0.5,0.0945,0.5467,too few (3/10),2026-11-25 13:14:32
@@ -205,9 +206,9 @@ pattern,intraday,weekly,PCR up · put and call writing · walls up · near call 
 pattern,intraday,weekly,PCR up · put and call writing · walls up · near put wall,8,8,0.75,0.4093,0.9285,0.497,0.42,-1.0218,1.8175,6,0.3333,0.0968,0.3983,too few (8/10),2026-12-09 10:44:59
 pattern,intraday,weekly,PCR up · put writing · walls down · mid walls,4,4,1.0,0.5101,1.0,0.3807,0.3754,0.118,0.6539,3,0.6667,0.2077,0.2778,too few (4/10),2026-12-09 13:14:54
 pattern,intraday,weekly,PCR up · put writing · walls down · near call wall,5,5,0.8,0.3755,0.9638,0.5235,0.6371,-0.4238,1.5599,3,0.3333,0.0615,2.2553,too few (5/10),2026-12-16 11:14:55
-pattern,intraday,weekly,PCR up · put writing · walls same · mid walls,24,24,0.7083,0.5083,0.8509,0.1479,0.1535,-0.6813,0.885,7,0.7143,0.3589,0.5678,up,2026-12-18 14:14:49
+pattern,intraday,weekly,PCR up · put writing · walls same · mid walls,24,24,0.5833,0.3883,0.7553,0.1241,0.1535,-0.6813,0.885,7,0.7143,0.3589,0.5678,no clear direction,2026-12-18 14:14:49
 pattern,intraday,weekly,PCR up · put writing · walls same · near call wall,29,27,0.7778,0.5924,0.8939,0.2811,0.2802,-0.3649,0.9217,6,0.3333,0.0968,0.3332,up,2026-12-10 15:45:00
-pattern,intraday,weekly,PCR up · put writing · walls same · near put wall,23,23,0.6522,0.4489,0.8119,0.1379,0.163,-0.6087,1.2067,8,0.625,0.3057,0.3191,no clear direction,2026-12-18 10:44:59
+pattern,intraday,weekly,PCR up · put writing · walls same · near put wall,23,23,0.6522,0.4489,0.8119,0.1296,0.1012,-0.6087,1.2067,8,0.625,0.3057,0.3191,no clear direction,2026-12-18 10:44:59
 pattern,intraday,weekly,PCR up · put writing · walls up · mid walls,11,11,0.5455,0.2801,0.7873,0.2022,0.1466,-0.4672,1.4035,4,0.5,0.15,0.7155,no clear direction,2026-12-15 12:44:59
 pattern,intraday,weekly,PCR up · put writing · walls up · near call wall,1,1,1.0,0.2065,1.0,0.2273,0.2273,0.2273,0.2273,0,,,,too few (1/10),2026-11-09 11:45:08
 pattern,intraday,weekly,PCR up · put writing · walls up · near put wall,13,13,0.6154,0.3552,0.8229,0.3202,0.1901,-0.1744,1.6543,6,0.3333,0.0968,0.9593,no clear direction,2026-12-17 11:14:58
@@ -216,7 +217,7 @@ pattern,intraday,weekly,PCR up · quiet OI · walls same · mid walls,1,1,1.0,0.
 pattern,intraday,weekly,PCR up · quiet OI · walls same · near call wall,1,1,1.0,0.2065,1.0,0.3697,0.3697,0.3697,0.3697,1,0.0,0.0,3.5492,too few (1/10),2026-11-04 14:14:55
 pattern,intraday,weekly,PCR up · quiet OI · walls same · near put wall,3,3,0.6667,0.2077,0.9385,-0.0847,0.1696,-0.8344,0.4108,1,1.0,0.2065,0.4052,too few (3/10),2026-12-17 13:14:58
 pattern,intraday,weekly,PCR up · unwinding · walls down · mid walls,6,3,1.0,0.4385,1.0,0.5362,0.5313,0.4702,0.607,3,0.6667,0.2077,0.9418,too few (3/10),2026-11-23 15:40:00
-pattern,intraday,weekly,PCR up · unwinding · walls down · near call wall,3,3,1.0,0.4385,1.0,0.0998,0.0714,0.0168,0.2113,1,0.0,0.0,0.3877,too few (3/10),2026-10-19 14:44:49
+pattern,intraday,weekly,PCR up · unwinding · walls down · near call wall,4,3,1.0,0.4385,1.0,0.0998,0.0714,0.0168,0.2113,1,0.0,0.0,0.3877,too few (3/10),2026-12-18 15:45:00
 pattern,intraday,weekly,PCR up · unwinding · walls down · near put wall,3,3,0.6667,0.2077,0.9385,-0.0343,0.1541,-0.4442,0.1873,1,0.0,0.0,3.4334,too few (3/10),2026-11-23 13:15:04
 pattern,intraday,weekly,PCR up · unwinding · walls same · mid walls,9,8,0.875,0.5291,0.9776,0.339,0.2565,-0.0483,1.0599,5,0.8,0.3755,0.3166,too few (8/10),2026-12-02 15:14:48
 pattern,intraday,weekly,PCR up · unwinding · walls same · near call wall,5,5,0.6,0.2307,0.8824,-0.0588,0.0053,-0.3711,0.2078,3,0.3333,0.0615,0.0532,too few (5/10),2026-12-09 15:14:42
@@ -226,14 +227,14 @@ pattern,intraday,weekly,PCR up · unwinding · walls up · near call wall,3,2,0.
 pattern,intraday,weekly,PCR up · unwinding · walls up · near put wall,1,0,,,,,,,,0,,,,too few (0/10),2026-11-09 15:40:00
 writers,day,monthly,call writers stronger · few weak writers,2,2,0.5,0.0945,0.9055,0.6585,0.6585,-0.339,1.6561,1,1.0,0.2065,0.2795,too few (2/10),2026-10-19 15:40:00
 writers,day,monthly,put writers stronger · weak calls,4,4,1.0,0.5101,1.0,0.8846,0.7345,0.0571,2.0123,1,0.0,0.0,2.5412,too few (4/10),2026-11-09 15:40:00
-writers,day,monthly,writers even · few weak writers,27,26,0.5385,0.3546,0.7124,0.1329,0.046,-1.7478,2.1219,1,0.0,0.0,3.1536,no clear direction,2026-12-18 14:44:49
+writers,day,monthly,writers even · few weak writers,27,26,0.5385,0.3546,0.7124,0.1329,0.046,-1.7478,2.1219,1,0.0,0.0,3.1536,no clear direction,2026-12-18 15:44:38
 writers,day,monthly,writers even · weak calls,8,8,0.625,0.3057,0.8632,0.3351,0.3796,-1.1112,2.4039,2,0.5,0.0945,1.8417,too few (8/10),2026-11-30 15:40:00
-writers,day,monthly,writers even · weak puts,3,3,0.6667,0.2077,0.9385,0.7638,0.4641,-0.0251,1.8525,0,,,,too few (3/10),2026-12-17 15:45:00
+writers,day,monthly,writers even · weak puts,3,3,0.6667,0.2077,0.9385,0.6978,0.2662,-0.0251,1.8525,0,,,,too few (3/10),2026-12-17 15:45:00
 writers,day,weekly,call writers stronger · few weak writers,6,6,0.6667,0.3,0.9032,0.7719,0.4811,-0.0838,2.1219,5,0.8,0.3755,0.6848,too few (6/10),2026-12-16 15:45:00
 writers,day,weekly,call writers stronger · weak puts,3,3,0.3333,0.0615,0.7923,0.3237,-0.339,-0.5423,1.8525,1,1.0,0.2065,0.1832,too few (3/10),2026-11-23 15:40:00
 writers,day,weekly,put writers stronger · few weak writers,3,3,1.0,0.4385,1.0,0.9454,0.647,0.5073,1.6818,2,0.5,0.0945,1.7963,too few (3/10),2026-10-30 15:40:00
 writers,day,weekly,put writers stronger · weak calls,9,9,0.6667,0.3542,0.8794,0.0487,0.0571,-1.7478,1.5787,6,1.0,0.6097,0.8686,too few (9/10),2026-12-07 15:44:59
-writers,day,weekly,writers even · few weak writers,15,14,0.6429,0.3876,0.8366,0.3029,0.3167,-1.0713,2.4039,8,0.75,0.4093,0.3066,no clear direction,2026-12-18 14:44:38
+writers,day,weekly,writers even · few weak writers,15,14,0.6429,0.3876,0.8366,0.2887,0.2594,-1.0713,2.4039,8,0.75,0.4093,0.3066,no clear direction,2026-12-18 15:45:00
 writers,day,weekly,writers even · weak calls,2,2,0.5,0.0945,0.9055,0.9986,0.9986,-0.0152,2.0123,2,0.5,0.0945,0.7864,too few (2/10),2026-11-05 15:40:00
 writers,day,weekly,writers even · weak on both sides,1,1,1.0,0.2065,1.0,0.108,0.108,0.108,0.108,0,,,,too few (1/10),2026-12-08 15:45:00
 writers,day,weekly,writers even · weak puts,5,5,0.2,0.0362,0.6245,-0.3878,-0.6281,-0.9031,0.6779,1,1.0,0.2065,0.5544,too few (5/10),2026-12-15 15:44:59
@@ -241,25 +242,25 @@ writers,intraday,monthly,call writers stronger · few weak writers,15,13,0.6154,
 writers,intraday,monthly,call writers stronger · weak puts,6,6,1.0,0.6097,1.0,0.6515,0.6599,0.2866,0.9073,1,0.0,0.0,3.1696,too few (6/10),2026-12-17 10:14:57
 writers,intraday,monthly,put writers stronger · few weak writers,7,7,0.2857,0.0822,0.6411,-0.5069,-0.6078,-1.325,0.2401,2,0.5,0.0945,1.8906,too few (7/10),2026-11-23 09:45:15
 writers,intraday,monthly,put writers stronger · weak calls,63,59,0.8475,0.7348,0.9176,0.5719,0.4741,-0.4246,2.0056,2,0.5,0.0945,1.9363,up,2026-11-17 12:15:19
-writers,intraday,monthly,writers even · few weak writers,362,335,0.6149,0.5618,0.6655,0.1232,0.0995,-1.0655,1.6977,2,0.5,0.0945,1.5325,up,2026-12-18 14:44:49
+writers,intraday,monthly,writers even · few weak writers,364,337,0.5935,0.5403,0.6446,0.1158,0.0914,-1.0655,1.6977,2,0.5,0.0945,1.5325,up,2026-12-18 15:44:38
 writers,intraday,monthly,writers even · weak calls,106,98,0.7143,0.6181,0.7943,0.1238,0.1772,-2.4422,0.9284,2,0.5,0.0945,1.833,up,2026-12-08 11:44:56
-writers,intraday,monthly,writers even · weak puts,46,43,0.907,0.784,0.9632,0.4059,0.3716,-0.2375,1.3156,2,0.5,0.0945,1.8652,up,2026-12-18 09:44:38
-writers,intraday,weekly,call writers stronger · few weak writers,117,111,0.6937,0.6027,0.7718,0.1236,0.1551,-0.7074,1.5743,9,0.4444,0.1888,0.5766,up,2026-12-18 09:44:59
+writers,intraday,monthly,writers even · weak puts,46,43,0.907,0.784,0.9632,0.3967,0.3713,-0.2375,1.3156,2,0.5,0.0945,1.8652,up,2026-12-18 09:44:38
+writers,intraday,weekly,call writers stronger · few weak writers,117,111,0.6937,0.6027,0.7718,0.1201,0.1551,-0.7074,1.5743,9,0.4444,0.1888,0.5766,up,2026-12-18 09:44:59
 writers,intraday,weekly,call writers stronger · weak calls,1,1,0.0,0.0,0.7935,-0.0679,-0.0679,-0.0679,-0.0679,0,,,,too few (1/10),2026-12-01 14:14:29
 writers,intraday,weekly,call writers stronger · weak on both sides,1,1,1.0,0.2065,1.0,0.0993,0.0993,0.0993,0.0993,0,,,,too few (1/10),2026-12-15 11:16:00
 writers,intraday,weekly,call writers stronger · weak puts,52,49,0.7959,0.6636,0.8852,0.329,0.3206,-0.332,1.3178,5,0.8,0.3755,0.5705,up,2026-12-17 09:15:04
 writers,intraday,weekly,put writers stronger · few weak writers,47,44,0.8182,0.6804,0.9049,0.3404,0.2117,-1.114,1.8175,6,0.3333,0.0968,0.3413,up,2026-12-11 14:14:29
 writers,intraday,weekly,put writers stronger · weak calls,88,79,0.7089,0.6009,0.7975,0.2619,0.2802,-2.4422,1.5599,7,0.5714,0.2505,0.8117,up,2026-12-14 09:14:03
 writers,intraday,weekly,put writers stronger · weak on both sides,1,1,0.0,0.0,0.7935,-0.2922,-0.2922,-0.2922,-0.2922,0,,,,too few (1/10),2026-11-17 12:45:22
-writers,intraday,weekly,writers even · few weak writers,212,197,0.6447,0.5757,0.7082,0.1413,0.1179,-1.3212,1.6859,9,0.4444,0.1888,0.6186,up,2026-12-18 14:44:38
-writers,intraday,weekly,writers even · weak calls,37,35,0.6,0.4357,0.7445,0.2016,0.1591,-1.0004,2.0056,3,0.3333,0.0615,2.226,no clear direction,2026-12-18 11:44:28
+writers,intraday,weekly,writers even · few weak writers,214,199,0.6131,0.5439,0.678,0.1298,0.0954,-1.3212,1.6859,9,0.4444,0.1888,0.6186,up,2026-12-18 15:45:00
+writers,intraday,weekly,writers even · weak calls,37,35,0.5714,0.4086,0.7202,0.1962,0.1591,-1.0004,2.0056,3,0.3333,0.0615,2.226,no clear direction,2026-12-18 11:44:28
 writers,intraday,weekly,writers even · weak on both sides,16,15,0.5333,0.3012,0.7519,0.0819,0.0287,-0.3699,0.9083,3,0.6667,0.2077,0.362,no clear direction,2026-12-15 14:44:54
 writers,intraday,weekly,writers even · weak puts,28,23,0.6087,0.4079,0.7784,0.1596,0.118,-0.8943,1.2414,1,1.0,0.2065,0.5844,no clear direction,2026-12-15 15:44:59
 pattern_trend,day,monthly,PCR down · call writing · walls same · near call wall · weekly sideways · 125m sideways,1,1,1.0,0.2065,1.0,0.0374,0.0374,0.0374,0.0374,0,,,,too few (1/10),2026-12-11 15:44:57
-pattern_trend,day,monthly,PCR down · put and call writing · walls same · mid walls · weekly sideways · 125m sideways,1,0,,,,,,,,0,,,,too few (0/10),2026-12-18 14:44:49
+pattern_trend,day,monthly,PCR down · put and call writing · walls same · mid walls · weekly sideways · 125m sideways,1,0,,,,,,,,0,,,,too few (0/10),2026-12-18 15:44:38
 pattern_trend,day,monthly,PCR down · put and call writing · walls same · near call wall · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,1.5787,1.5787,1.5787,1.5787,1,0.0,0.0,3.0751,too few (1/10),2026-11-02 15:40:00
 pattern_trend,day,monthly,PCR down · put and call writing · walls same · near call wall · weekly sideways · 125m sideways,1,1,0.0,0.0,0.7935,-0.1192,-0.1192,-0.1192,-0.1192,0,,,,too few (1/10),2026-12-14 15:44:39
-pattern_trend,day,monthly,PCR down · put and call writing · walls same · near put wall · weekly sideways · 125m down,1,1,1.0,0.2065,1.0,0.4641,0.4641,0.4641,0.4641,0,,,,too few (1/10),2026-12-17 15:45:00
+pattern_trend,day,monthly,PCR down · put and call writing · walls same · near put wall · weekly sideways · 125m down,1,1,1.0,0.2065,1.0,0.2662,0.2662,0.2662,0.2662,0,,,,too few (1/10),2026-12-17 15:45:00
 pattern_trend,day,monthly,PCR down · put and call writing · walls same · near put wall · weekly sideways · 125m up,1,1,0.0,0.0,0.7935,-1.7478,-1.7478,-1.7478,-1.7478,0,,,,too few (1/10),2026-11-20 15:40:00
 pattern_trend,day,monthly,PCR down · put and call writing · walls up · near call wall · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,0.6289,0.6289,0.6289,0.6289,1,0.0,0.0,2.5412,too few (1/10),2026-11-03 15:40:00
 pattern_trend,day,monthly,PCR down · put and call writing · walls up · near call wall · weekly sideways · 125m up,1,1,1.0,0.2065,1.0,0.0571,0.0571,0.0571,0.0571,1,0.0,0.0,0.4684,too few (1/10),2026-11-06 15:40:00
@@ -308,17 +309,18 @@ pattern_trend,day,weekly,PCR down · put and call writing · walls up · near pu
 pattern_trend,day,weekly,PCR flat · put and call writing · walls down · mid walls · weekly sideways · 125m sideways,1,1,1.0,0.2065,1.0,1.1351,1.1351,1.1351,1.1351,1,1.0,0.2065,0.3734,too few (1/10),2026-11-18 15:40:00
 pattern_trend,day,weekly,PCR flat · put and call writing · walls same · near call wall · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,1.6818,1.6818,1.6818,1.6818,1,0.0,0.0,3.2775,too few (1/10),2026-10-30 15:40:00
 pattern_trend,day,weekly,PCR flat · put and call writing · walls same · near call wall · weekly sideways · 125m up,1,1,0.0,0.0,0.7935,-0.6281,-0.6281,-0.6281,-0.6281,0,,,,too few (1/10),2026-11-17 15:40:00
-pattern_trend,day,weekly,PCR flat · put and call writing · walls same · near put wall · weekly sideways · 125m down,2,2,1.0,0.3424,1.0,0.7637,0.7637,0.4641,1.0632,1,1.0,0.2065,0.8334,too few (2/10),2026-12-17 15:45:00
+pattern_trend,day,weekly,PCR flat · put and call writing · walls same · near put wall · weekly sideways · 125m down,2,2,1.0,0.3424,1.0,0.6647,0.6647,0.2662,1.0632,1,1.0,0.2065,0.8334,too few (2/10),2026-12-17 15:45:00
 pattern_trend,day,weekly,PCR flat · put writing · walls same · near call wall · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,2.0123,2.0123,2.0123,2.0123,1,0.0,0.0,1.5551,too few (1/10),2026-11-05 15:40:00
 pattern_trend,day,weekly,PCR flat · unwinding · walls same · mid walls · weekly bearish · 125m up,1,1,0.0,0.0,0.7935,-0.2237,-0.2237,-0.2237,-0.2237,0,,,,too few (1/10),2026-10-27 15:40:00
 pattern_trend,day,weekly,PCR up · put and call writing · walls down · mid walls · weekly sideways · 125m up,1,1,0.0,0.0,0.7935,-0.6129,-0.6129,-0.6129,-0.6129,1,1.0,0.2065,0.2397,too few (1/10),2026-11-12 15:40:00
 pattern_trend,day,weekly,PCR up · put and call writing · walls down · near call wall · weekly sideways · 125m up,1,1,0.0,0.0,0.7935,-1.0713,-1.0713,-1.0713,-1.0713,1,0.0,0.0,0.0246,too few (1/10),2026-11-26 15:40:00
 pattern_trend,day,weekly,PCR up · put and call writing · walls same · mid walls · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,0.5073,0.5073,0.5073,0.5073,1,0.0,0.0,3.1251,too few (1/10),2026-10-29 15:40:00
-pattern_trend,day,weekly,PCR up · put and call writing · walls same · mid walls · weekly sideways · 125m sideways,2,1,1.0,0.2065,1.0,0.5838,0.5838,0.5838,0.5838,1,1.0,0.2065,0.8861,too few (1/10),2026-12-18 14:44:38
+pattern_trend,day,weekly,PCR up · put and call writing · walls same · mid walls · weekly sideways · 125m sideways,1,1,1.0,0.2065,1.0,0.5838,0.5838,0.5838,0.5838,1,1.0,0.2065,0.8861,too few (1/10),2026-11-13 15:40:00
 pattern_trend,day,weekly,PCR up · put and call writing · walls same · near call wall · weekly sideways · 125m up,1,1,1.0,0.2065,1.0,0.0546,0.0546,0.0546,0.0546,1,1.0,0.2065,0.0804,too few (1/10),2026-12-07 15:44:59
 pattern_trend,day,weekly,PCR up · put and call writing · walls same · near put wall · weekly sideways · 125m up,1,1,0.0,0.0,0.7935,-0.9031,-0.9031,-0.9031,-0.9031,0,,,,too few (1/10),2026-12-15 15:44:59
 pattern_trend,day,weekly,PCR up · put and call writing · walls up · mid walls · weekly bearish · 125m down,1,1,0.0,0.0,0.7935,-0.3863,-0.3863,-0.3863,-0.3863,1,1.0,0.2065,0.2028,too few (1/10),2026-10-22 15:40:00
 pattern_trend,day,weekly,PCR up · put and call writing · walls up · near put wall · weekly sideways · 125m up,1,1,1.0,0.2065,1.0,0.8401,0.8401,0.8401,0.8401,0,,,,too few (1/10),2026-11-09 15:40:00
+pattern_trend,day,weekly,PCR up · put writing · walls down · near call wall · weekly sideways · 125m sideways,1,0,,,,,,,,0,,,,too few (0/10),2026-12-18 15:45:00
 pattern_trend,day,weekly,PCR up · put writing · walls same · mid walls · weekly bearish · 125m sideways,1,1,0.0,0.0,0.7935,-0.0152,-0.0152,-0.0152,-0.0152,1,1.0,0.2065,0.0178,too few (1/10),2026-10-26 15:40:00
 pattern_trend,day,weekly,PCR up · put writing · walls same · near call wall · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,0.6289,0.6289,0.6289,0.6289,0,,,,too few (1/10),2026-11-03 15:40:00
 pattern_trend,day,weekly,PCR up · put writing · walls up · mid walls · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,0.647,0.647,0.647,0.647,1,1.0,0.2065,0.4675,too few (1/10),2026-10-15 15:40:00
@@ -329,7 +331,7 @@ pattern_trend,intraday,monthly,PCR down · call writing · walls down · mid wal
 pattern_trend,intraday,monthly,PCR down · call writing · walls down · near call wall · weekly sideways · 125m up,1,1,0.0,0.0,0.7935,-0.1983,-0.1983,-0.1983,-0.1983,1,1.0,0.2065,0.302,too few (1/10),2026-11-13 09:45:38
 pattern_trend,intraday,monthly,PCR down · call writing · walls same · mid walls · weekly bearish · 125m sideways,1,1,1.0,0.2065,1.0,0.087,0.087,0.087,0.087,1,1.0,0.2065,0.3361,too few (1/10),2026-10-19 14:15:22
 pattern_trend,intraday,monthly,PCR down · call writing · walls same · mid walls · weekly bearish · 125m up,4,4,0.5,0.15,0.85,0.0367,0.0637,-0.4679,0.4874,2,0.5,0.0945,1.6208,too few (4/10),2026-11-02 14:45:34
-pattern_trend,intraday,monthly,PCR down · call writing · walls same · mid walls · weekly sideways · 125m sideways,5,4,0.5,0.15,0.85,0.1433,-0.0012,-0.2454,0.8211,0,,,,too few (4/10),2026-12-18 12:44:58
+pattern_trend,intraday,monthly,PCR down · call writing · walls same · mid walls · weekly sideways · 125m sideways,5,4,0.25,0.0456,0.6994,0.094,-0.0998,-0.2454,0.8211,0,,,,too few (4/10),2026-12-18 12:44:58
 pattern_trend,intraday,monthly,PCR down · call writing · walls same · mid walls · weekly sideways · 125m up,6,6,0.1667,0.0301,0.5635,-0.1496,-0.081,-0.5074,0.1086,1,1.0,0.2065,0.122,too few (6/10),2026-12-16 10:14:28
 pattern_trend,intraday,monthly,PCR down · call writing · walls same · near call wall · weekly bearish · 125m down,1,1,1.0,0.2065,1.0,0.0245,0.0245,0.0245,0.0245,1,0.0,0.0,3.3238,too few (1/10),2026-10-22 13:15:09
 pattern_trend,intraday,monthly,PCR down · call writing · walls same · near call wall · weekly bearish · 125m up,6,5,0.8,0.3755,0.9638,0.3245,0.3329,-0.7779,1.1836,2,0.5,0.0945,1.7166,too few (5/10),2026-11-06 13:15:41
@@ -349,7 +351,7 @@ pattern_trend,intraday,monthly,PCR down · put and call writing · walls same ·
 pattern_trend,intraday,monthly,PCR down · put and call writing · walls same · near call wall · weekly bearish · 125m down,3,3,0.3333,0.0615,0.7923,-0.0285,-0.0178,-0.1415,0.0739,1,0.0,0.0,3.2814,too few (3/10),2026-10-22 14:45:23
 pattern_trend,intraday,monthly,PCR down · put and call writing · walls same · near call wall · weekly bearish · 125m sideways,2,2,1.0,0.3424,1.0,0.3164,0.3164,0.3122,0.3206,1,0.0,0.0,3.1173,too few (2/10),2026-10-21 15:15:12
 pattern_trend,intraday,monthly,PCR down · put and call writing · walls same · near call wall · weekly bearish · 125m up,3,1,1.0,0.2065,1.0,0.9134,0.9134,0.9134,0.9134,1,0.0,0.0,3.0751,too few (1/10),2026-11-06 13:45:38
-pattern_trend,intraday,monthly,PCR down · put and call writing · walls same · near put wall · weekly sideways · 125m down,2,2,1.0,0.3424,1.0,0.5661,0.5661,0.5449,0.5874,0,,,,too few (2/10),2026-12-18 10:15:18
+pattern_trend,intraday,monthly,PCR down · put and call writing · walls same · near put wall · weekly sideways · 125m down,2,2,1.0,0.3424,1.0,0.4671,0.4671,0.3467,0.5874,0,,,,too few (2/10),2026-12-18 10:15:18
 pattern_trend,intraday,monthly,PCR down · put and call writing · walls same · near put wall · weekly sideways · 125m sideways,1,1,0.0,0.0,0.7935,-0.0681,-0.0681,-0.0681,-0.0681,0,,,,too few (1/10),2026-11-25 10:45:13
 pattern_trend,intraday,monthly,PCR down · put and call writing · walls same · near put wall · weekly sideways · 125m up,2,2,1.0,0.3424,1.0,0.1503,0.1503,0.0356,0.265,1,1.0,0.2065,0.1624,too few (2/10),2026-11-20 13:45:03
 pattern_trend,intraday,monthly,PCR down · put and call writing · walls up · mid walls · weekly sideways · 125m up,1,1,0.0,0.0,0.7935,-0.186,-0.186,-0.186,-0.186,1,1.0,0.2065,0.0054,too few (1/10),2026-11-12 09:44:48
@@ -357,7 +359,7 @@ pattern_trend,intraday,monthly,PCR down · put and call writing · walls up · n
 pattern_trend,intraday,monthly,PCR down · put writing · walls same · mid walls · weekly bearish · 125m down,1,1,1.0,0.2065,1.0,0.208,0.208,0.208,0.208,1,0.0,0.0,3.2626,too few (1/10),2026-10-23 13:45:44
 pattern_trend,intraday,monthly,PCR down · put writing · walls same · mid walls · weekly bearish · 125m sideways,1,1,0.0,0.0,0.7935,-0.0483,-0.0483,-0.0483,-0.0483,1,0.0,0.0,3.3386,too few (1/10),2026-10-27 15:06:58
 pattern_trend,intraday,monthly,PCR down · put writing · walls same · mid walls · weekly bearish · 125m up,2,2,1.0,0.3424,1.0,0.2561,0.2561,0.0085,0.5038,2,0.5,0.0945,1.8238,too few (2/10),2026-11-02 09:45:39
-pattern_trend,intraday,monthly,PCR down · put writing · walls same · mid walls · weekly sideways · 125m sideways,1,0,,,,,,,,0,,,,too few (0/10),2026-12-18 14:44:49
+pattern_trend,intraday,monthly,PCR down · put writing · walls same · mid walls · weekly sideways · 125m sideways,1,1,0.0,0.0,0.7935,-0.1971,-0.1971,-0.1971,-0.1971,0,,,,too few (1/10),2026-12-18 14:44:49
 pattern_trend,intraday,monthly,PCR down · put writing · walls same · near call wall · weekly bearish · 125m down,1,1,1.0,0.2065,1.0,0.3453,0.3453,0.3453,0.3453,1,0.0,0.0,3.0583,too few (1/10),2026-10-26 10:15:08
 pattern_trend,intraday,monthly,PCR down · put writing · walls same · near call wall · weekly sideways · 125m up,1,0,,,,,,,,0,,,,too few (0/10),2026-12-07 15:44:59
 pattern_trend,intraday,monthly,PCR down · put writing · walls up · mid walls · weekly sideways · 125m sideways,1,1,1.0,0.2065,1.0,0.9017,0.9017,0.9017,0.9017,0,,,,too few (1/10),2026-11-19 10:14:54
@@ -380,7 +382,7 @@ pattern_trend,intraday,monthly,PCR down · quiet OI · walls up · mid walls · 
 pattern_trend,intraday,monthly,PCR down · quiet OI · walls up · near put wall · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,0.1784,0.1784,0.1784,0.1784,1,0.0,0.0,3.3945,too few (1/10),2026-10-30 11:14:39
 pattern_trend,intraday,monthly,PCR down · quiet OI · walls up · near put wall · weekly sideways · 125m down,1,1,1.0,0.2065,1.0,0.3186,0.3186,0.3186,0.3186,0,,,,too few (1/10),2026-12-03 13:15:18
 pattern_trend,intraday,monthly,PCR down · unwinding · walls same · mid walls · weekly bearish · 125m up,2,2,1.0,0.3424,1.0,0.3606,0.3606,0.3456,0.3756,2,0.5,0.0945,1.8976,too few (2/10),2026-10-29 10:43:59
-pattern_trend,intraday,monthly,PCR down · unwinding · walls same · mid walls · weekly sideways · 125m down,1,1,1.0,0.2065,1.0,0.0555,0.0555,0.0555,0.0555,0,,,,too few (1/10),2026-12-18 11:14:58
+pattern_trend,intraday,monthly,PCR down · unwinding · walls same · mid walls · weekly sideways · 125m down,1,1,0.0,0.0,0.7935,-0.1417,-0.1417,-0.1417,-0.1417,0,,,,too few (1/10),2026-12-18 11:14:58
 pattern_trend,intraday,monthly,PCR down · unwinding · walls same · mid walls · weekly sideways · 125m sideways,1,1,1.0,0.2065,1.0,0.5436,0.5436,0.5436,0.5436,0,,,,too few (1/10),2026-12-07 11:14:59
 pattern_trend,intraday,monthly,PCR down · unwinding · walls same · near call wall · weekly bearish · 125m up,1,0,,,,,,,,1,0.0,0.0,2.3824,too few (0/10),2026-11-04 15:40:00
 pattern_trend,intraday,monthly,PCR down · unwinding · walls same · near call wall · weekly sideways · 125m sideways,2,1,1.0,0.2065,1.0,0.3321,0.3321,0.3321,0.3321,0,,,,too few (1/10),2026-12-09 15:45:00
@@ -431,8 +433,8 @@ pattern_trend,intraday,monthly,PCR flat · quiet OI · walls down · near call w
 pattern_trend,intraday,monthly,PCR flat · quiet OI · walls same · mid walls · weekly bearish · 125m down,2,2,1.0,0.3424,1.0,0.4799,0.4799,0.2002,0.7597,1,0.0,0.0,3.2928,too few (2/10),2026-10-26 11:15:00
 pattern_trend,intraday,monthly,PCR flat · quiet OI · walls same · mid walls · weekly bearish · 125m sideways,11,11,0.2727,0.0975,0.5657,-0.0055,-0.0279,-0.4412,0.4285,2,0.5,0.0945,1.6028,no clear direction,2026-10-28 15:12:57
 pattern_trend,intraday,monthly,PCR flat · quiet OI · walls same · mid walls · weekly bearish · 125m up,21,20,0.95,0.7639,0.9911,0.3871,0.3991,-0.1123,0.9661,2,0.5,0.0945,1.987,up,2026-11-02 14:15:54
-pattern_trend,intraday,monthly,PCR flat · quiet OI · walls same · mid walls · weekly sideways · 125m down,2,2,1.0,0.3424,1.0,0.589,0.589,0.289,0.8889,0,,,,too few (2/10),2026-12-18 10:45:08
-pattern_trend,intraday,monthly,PCR flat · quiet OI · walls same · mid walls · weekly sideways · 125m sideways,19,19,0.7368,0.5121,0.8819,0.3419,0.0675,-0.4401,1.3839,0,,,,up,2026-12-18 14:14:18
+pattern_trend,intraday,monthly,PCR flat · quiet OI · walls same · mid walls · weekly sideways · 125m down,2,2,1.0,0.3424,1.0,0.4902,0.4902,0.0914,0.8889,0,,,,too few (2/10),2026-12-18 10:45:08
+pattern_trend,intraday,monthly,PCR flat · quiet OI · walls same · mid walls · weekly sideways · 125m sideways,19,19,0.5263,0.3171,0.7267,0.3004,0.0041,-0.4401,1.3839,0,,,,no clear direction,2026-12-18 14:14:18
 pattern_trend,intraday,monthly,PCR flat · quiet OI · walls same · mid walls · weekly sideways · 125m up,14,13,0.3846,0.1771,0.6448,-0.0726,-0.1858,-0.4144,0.7027,1,1.0,0.2065,0.0056,no clear direction,2026-12-16 11:14:35
 pattern_trend,intraday,monthly,PCR flat · quiet OI · walls same · near call wall · weekly bearish · 125m sideways,1,1,1.0,0.2065,1.0,0.2602,0.2602,0.2602,0.2602,1,0.0,0.0,3.1258,too few (1/10),2026-10-26 14:45:23
 pattern_trend,intraday,monthly,PCR flat · quiet OI · walls same · near call wall · weekly bearish · 125m up,9,9,1.0,0.7008,1.0,0.571,0.4452,0.2045,1.6762,1,0.0,0.0,3.1183,too few (9/10),2026-11-06 11:45:58
@@ -449,15 +451,16 @@ pattern_trend,intraday,monthly,PCR flat · quiet OI · walls up · near put wall
 pattern_trend,intraday,monthly,PCR flat · quiet OI · walls up · near put wall · weekly sideways · 125m up,4,3,0.0,0.0,0.5615,-0.2898,-0.1678,-0.6087,-0.093,1,1.0,0.2065,0.3586,too few (3/10),2026-12-08 14:45:08
 pattern_trend,intraday,monthly,PCR flat · unwinding · walls same · mid walls · weekly bearish · 125m sideways,2,2,0.5,0.0945,0.9055,0.3037,0.3037,-0.1513,0.7588,1,0.0,0.0,3.2193,too few (2/10),2026-10-28 13:14:01
 pattern_trend,intraday,monthly,PCR flat · unwinding · walls same · mid walls · weekly bearish · 125m up,4,3,0.3333,0.0615,0.7923,0.0401,-0.0083,-0.0174,0.1459,2,0.5,0.0945,1.9908,too few (3/10),2026-10-29 15:40:00
+pattern_trend,intraday,monthly,PCR flat · unwinding · walls same · mid walls · weekly sideways · 125m sideways,1,1,0.0,0.0,0.7935,-0.2901,-0.2901,-0.2901,-0.2901,0,,,,too few (1/10),2026-12-18 15:14:48
 pattern_trend,intraday,monthly,PCR flat · unwinding · walls same · near call wall · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,1.8568,1.8568,1.8568,1.8568,1,0.0,0.0,1.2136,too few (1/10),2026-11-06 09:44:38
 pattern_trend,intraday,monthly,PCR flat · unwinding · walls same · near call wall · weekly sideways · 125m down,1,1,1.0,0.2065,1.0,0.1687,0.1687,0.1687,0.1687,0,,,,too few (1/10),2026-12-11 13:14:59
 pattern_trend,intraday,monthly,PCR flat · unwinding · walls same · near call wall · weekly sideways · 125m up,1,0,,,,,,,,0,,,,too few (0/10),2026-12-15 15:44:59
-pattern_trend,intraday,monthly,PCR flat · unwinding · walls same · near put wall · weekly sideways · 125m down,1,1,1.0,0.2065,1.0,0.8503,0.8503,0.8503,0.8503,0,,,,too few (1/10),2026-12-18 09:44:38
+pattern_trend,intraday,monthly,PCR flat · unwinding · walls same · near put wall · weekly sideways · 125m down,1,1,1.0,0.2065,1.0,0.6516,0.6516,0.6516,0.6516,0,,,,too few (1/10),2026-12-18 09:44:38
 pattern_trend,intraday,monthly,PCR flat · unwinding · walls same · near put wall · weekly sideways · 125m sideways,1,1,1.0,0.2065,1.0,0.1727,0.1727,0.1727,0.1727,0,,,,too few (1/10),2026-12-02 12:46:15
 pattern_trend,intraday,monthly,PCR flat · unwinding · walls same · near put wall · weekly sideways · 125m up,1,1,1.0,0.2065,1.0,0.2338,0.2338,0.2338,0.2338,1,1.0,0.2065,0.1954,too few (1/10),2026-11-12 12:45:07
 pattern_trend,intraday,monthly,PCR up · call writing · walls down · near call wall · weekly bearish · 125m sideways,1,1,0.0,0.0,0.7935,-0.6078,-0.6078,-0.6078,-0.6078,1,0.0,0.0,3.066,too few (1/10),2026-10-21 10:15:01
 pattern_trend,intraday,monthly,PCR up · call writing · walls same · mid walls · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,0.2784,0.2784,0.2784,0.2784,1,1.0,0.2065,0.4027,too few (1/10),2026-10-14 13:14:33
-pattern_trend,intraday,monthly,PCR up · call writing · walls same · mid walls · weekly sideways · 125m sideways,3,2,0.5,0.0945,0.9055,0.1986,0.1986,-0.0956,0.4927,0,,,,too few (2/10),2026-12-14 12:14:49
+pattern_trend,intraday,monthly,PCR up · call writing · walls same · mid walls · weekly sideways · 125m sideways,4,2,0.5,0.0945,0.9055,0.1986,0.1986,-0.0956,0.4927,0,,,,too few (2/10),2026-12-18 15:44:38
 pattern_trend,intraday,monthly,PCR up · call writing · walls same · mid walls · weekly sideways · 125m up,1,1,0.0,0.0,0.7935,-0.1905,-0.1905,-0.1905,-0.1905,1,1.0,0.2065,0.2334,too few (1/10),2026-11-17 14:44:51
 pattern_trend,intraday,monthly,PCR up · call writing · walls same · near call wall · weekly bearish · 125m sideways,1,1,1.0,0.2065,1.0,0.2866,0.2866,0.2866,0.2866,1,0.0,0.0,3.1696,too few (1/10),2026-10-21 12:14:09
 pattern_trend,intraday,monthly,PCR up · call writing · walls same · near call wall · weekly bearish · 125m up,1,1,0.0,0.0,0.7935,-0.5055,-0.5055,-0.5055,-0.5055,1,1.0,0.2065,0.7154,too few (1/10),2026-10-19 11:45:38
@@ -494,7 +497,7 @@ pattern_trend,intraday,monthly,PCR up · quiet OI · walls down · near call wal
 pattern_trend,intraday,monthly,PCR up · quiet OI · walls same · mid walls · weekly bearish · 125m down,5,5,1.0,0.5655,1.0,0.4925,0.509,0.0931,0.9073,1,0.0,0.0,3.3082,too few (5/10),2026-10-23 14:44:59
 pattern_trend,intraday,monthly,PCR up · quiet OI · walls same · mid walls · weekly bearish · 125m sideways,2,2,0.5,0.0945,0.9055,0.0621,0.0621,-0.0302,0.1543,1,0.0,0.0,3.2904,too few (2/10),2026-10-28 14:14:40
 pattern_trend,intraday,monthly,PCR up · quiet OI · walls same · mid walls · weekly bearish · 125m up,1,1,0.0,0.0,0.7935,-0.3916,-0.3916,-0.3916,-0.3916,1,1.0,0.2065,0.0841,too few (1/10),2026-10-14 12:44:48
-pattern_trend,intraday,monthly,PCR up · quiet OI · walls same · mid walls · weekly sideways · 125m sideways,8,8,0.625,0.3057,0.8632,0.2175,0.1928,-0.3757,0.8076,0,,,,too few (8/10),2026-12-18 12:14:28
+pattern_trend,intraday,monthly,PCR up · quiet OI · walls same · mid walls · weekly sideways · 125m sideways,8,8,0.625,0.3057,0.8632,0.1928,0.094,-0.3757,0.8076,0,,,,too few (8/10),2026-12-18 12:14:28
 pattern_trend,intraday,monthly,PCR up · quiet OI · walls same · mid walls · weekly sideways · 125m up,4,4,0.5,0.15,0.85,-0.1157,-0.1303,-0.3747,0.1723,0,,,,too few (4/10),2026-12-08 13:45:19
 pattern_trend,intraday,monthly,PCR up · quiet OI · walls same · near call wall · weekly bearish · 125m sideways,1,1,1.0,0.2065,1.0,0.5027,0.5027,0.5027,0.5027,1,0.0,0.0,3.1889,too few (1/10),2026-10-21 13:45:04
 pattern_trend,intraday,monthly,PCR up · quiet OI · walls same · near call wall · weekly bearish · 125m up,2,2,1.0,0.3424,1.0,0.497,0.497,0.369,0.6249,1,0.0,0.0,2.5024,too few (2/10),2026-11-04 14:14:40
@@ -564,7 +567,7 @@ pattern_trend,intraday,weekly,PCR down · put and call writing · walls up · ne
 pattern_trend,intraday,weekly,PCR down · put and call writing · walls up · near put wall · weekly sideways · 125m down,1,1,1.0,0.2065,1.0,0.2801,0.2801,0.2801,0.2801,1,1.0,0.2065,0.9891,too few (1/10),2026-12-03 10:45:01
 pattern_trend,intraday,weekly,PCR down · put and call writing · walls up · near put wall · weekly sideways · 125m up,4,4,0.5,0.15,0.85,-0.0573,-0.2057,-0.9908,1.1731,2,0.0,0.0,0.344,too few (4/10),2026-12-16 10:44:28
 pattern_trend,intraday,weekly,PCR down · put writing · walls same · mid walls · weekly bearish · 125m down,1,1,0.0,0.0,0.7935,-0.0832,-0.0832,-0.0832,-0.0832,1,1.0,0.2065,0.1346,too few (1/10),2026-10-22 10:45:33
-pattern_trend,intraday,weekly,PCR down · put writing · walls same · mid walls · weekly sideways · 125m sideways,2,2,1.0,0.3424,1.0,0.1212,0.1212,0.1084,0.134,1,1.0,0.2065,0.7221,too few (2/10),2026-12-18 12:44:58
+pattern_trend,intraday,weekly,PCR down · put writing · walls same · mid walls · weekly sideways · 125m sideways,2,2,0.5,0.0945,0.9055,0.0259,0.0259,-0.0565,0.1084,1,1.0,0.2065,0.7221,too few (2/10),2026-12-18 12:44:58
 pattern_trend,intraday,weekly,PCR down · put writing · walls same · near put wall · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,0.2058,0.2058,0.2058,0.2058,1,0.0,0.0,3.2454,too few (1/10),2026-10-29 13:52:59
 pattern_trend,intraday,weekly,PCR down · put writing · walls same · near put wall · weekly sideways · 125m down,2,2,1.0,0.3424,1.0,0.1438,0.1438,0.04,0.2477,1,1.0,0.2065,0.8408,too few (2/10),2026-12-17 10:44:58
 pattern_trend,intraday,weekly,PCR down · put writing · walls up · near put wall · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,0.1831,0.1831,0.1831,0.1831,1,0.0,0.0,0.9764,too few (1/10),2026-10-16 10:14:39
@@ -579,7 +582,7 @@ pattern_trend,intraday,weekly,PCR down · unwinding · walls same · mid walls �
 pattern_trend,intraday,weekly,PCR down · unwinding · walls same · mid walls · weekly bearish · 125m sideways,2,1,0.0,0.0,0.7935,-0.2886,-0.2886,-0.2886,-0.2886,1,1.0,0.2065,0.0178,too few (1/10),2026-10-27 12:46:03
 pattern_trend,intraday,weekly,PCR down · unwinding · walls same · mid walls · weekly bearish · 125m up,2,0,,,,,,,,2,0.5,0.0945,1.8617,too few (0/10),2026-11-04 15:40:00
 pattern_trend,intraday,weekly,PCR down · unwinding · walls same · mid walls · weekly sideways · 125m down,1,1,1.0,0.2065,1.0,0.3162,0.3162,0.3162,0.3162,1,1.0,0.2065,1.0225,too few (1/10),2026-12-03 13:14:59
-pattern_trend,intraday,weekly,PCR down · unwinding · walls same · mid walls · weekly sideways · 125m sideways,4,3,1.0,0.4385,1.0,0.1283,0.143,0.0954,0.1465,2,1.0,0.3424,0.5352,too few (3/10),2026-12-18 14:44:38
+pattern_trend,intraday,weekly,PCR down · unwinding · walls same · mid walls · weekly sideways · 125m sideways,4,4,0.75,0.3006,0.9544,0.0486,0.1192,-0.1903,0.1465,2,1.0,0.3424,0.5352,too few (4/10),2026-12-18 14:44:38
 pattern_trend,intraday,weekly,PCR down · unwinding · walls same · mid walls · weekly sideways · 125m up,7,7,0.5714,0.2505,0.8418,0.0522,0.0416,-0.4011,0.8772,2,0.5,0.0945,0.4034,too few (7/10),2026-12-08 14:44:49
 pattern_trend,intraday,weekly,PCR down · unwinding · walls same · near call wall · weekly bearish · 125m sideways,3,3,0.3333,0.0615,0.7923,0.0711,-0.035,-0.0724,0.3206,2,0.5,0.0945,1.5053,too few (3/10),2026-10-28 15:12:58
 pattern_trend,intraday,weekly,PCR down · unwinding · walls same · near call wall · weekly bearish · 125m up,8,7,0.8571,0.4869,0.9743,0.5314,0.2502,-0.0228,1.5228,2,0.0,0.0,1.8289,too few (7/10),2026-11-06 14:45:38
@@ -606,19 +609,19 @@ pattern_trend,intraday,weekly,PCR flat · call writing · walls down · mid wall
 pattern_trend,intraday,weekly,PCR flat · call writing · walls down · near call wall · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,0.2447,0.2447,0.2447,0.2447,1,1.0,0.2065,0.9112,too few (1/10),2026-10-16 11:14:39
 pattern_trend,intraday,weekly,PCR flat · call writing · walls down · near put wall · weekly sideways · 125m sideways,1,1,1.0,0.2065,1.0,0.0205,0.0205,0.0205,0.0205,0,,,,too few (1/10),2026-12-16 14:14:49
 pattern_trend,intraday,weekly,PCR flat · call writing · walls same · mid walls · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,0.5622,0.5622,0.5622,0.5622,1,0.0,0.0,3.2848,too few (1/10),2026-11-04 10:44:33
-pattern_trend,intraday,weekly,PCR flat · call writing · walls same · mid walls · weekly sideways · 125m sideways,3,3,1.0,0.4385,1.0,0.2837,0.2321,0.1424,0.4765,1,1.0,0.2065,0.9194,too few (3/10),2026-12-18 13:14:49
+pattern_trend,intraday,weekly,PCR flat · call writing · walls same · mid walls · weekly sideways · 125m sideways,3,3,0.6667,0.2077,0.9385,0.2202,0.2321,-0.0482,0.4765,1,1.0,0.2065,0.9194,too few (3/10),2026-12-18 13:14:49
 pattern_trend,intraday,weekly,PCR flat · call writing · walls same · near call wall · weekly sideways · 125m sideways,2,2,0.0,0.0,0.6576,-0.2312,-0.2312,-0.3775,-0.0849,1,1.0,0.2065,0.2663,too few (2/10),2026-12-10 14:14:29
 pattern_trend,intraday,weekly,PCR flat · call writing · walls same · near call wall · weekly sideways · 125m up,2,2,1.0,0.3424,1.0,0.2933,0.2933,0.1879,0.3987,1,0.0,0.0,0.1541,too few (2/10),2026-11-26 14:15:29
 pattern_trend,intraday,weekly,PCR flat · call writing · walls same · near put wall · weekly bearish · 125m sideways,1,1,0.0,0.0,0.7935,-0.4017,-0.4017,-0.4017,-0.4017,1,0.0,0.0,0.6027,too few (1/10),2026-10-14 11:15:18
 pattern_trend,intraday,weekly,PCR flat · call writing · walls same · near put wall · weekly sideways · 125m down,1,1,1.0,0.2065,1.0,0.0876,0.0876,0.0876,0.0876,0,,,,too few (1/10),2026-12-17 12:44:58
-pattern_trend,intraday,weekly,PCR flat · call writing · walls same · near put wall · weekly sideways · 125m sideways,3,3,1.0,0.4385,1.0,0.6794,0.7864,0.2002,1.0516,2,0.5,0.0945,0.9568,too few (3/10),2026-12-18 12:14:59
+pattern_trend,intraday,weekly,PCR flat · call writing · walls same · near put wall · weekly sideways · 125m sideways,3,3,1.0,0.4385,1.0,0.6158,0.7864,0.0095,1.0516,2,0.5,0.0945,0.9568,too few (3/10),2026-12-18 12:14:59
 pattern_trend,intraday,weekly,PCR flat · call writing · walls up · mid walls · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,0.1371,0.1371,0.1371,0.1371,1,0.0,0.0,1.1532,too few (1/10),2026-10-16 13:15:22
 pattern_trend,intraday,weekly,PCR flat · call writing · walls up · near put wall · weekly sideways · 125m sideways,1,1,1.0,0.2065,1.0,0.1013,0.1013,0.1013,0.1013,1,1.0,0.2065,0.0236,too few (1/10),2026-12-14 11:44:44
 pattern_trend,intraday,weekly,PCR flat · call writing · walls up · near put wall · weekly sideways · 125m up,2,2,0.5,0.0945,0.9055,0.2382,0.2382,-0.5463,1.0227,2,0.0,0.0,0.5992,too few (2/10),2026-11-27 11:14:46
 pattern_trend,intraday,weekly,PCR flat · put and call writing · walls down · mid walls · weekly sideways · 125m sideways,1,1,1.0,0.2065,1.0,0.1647,0.1647,0.1647,0.1647,1,1.0,0.2065,0.0577,too few (1/10),2026-12-14 10:44:32
 pattern_trend,intraday,weekly,PCR flat · put and call writing · walls down · near call wall · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,0.7227,0.7227,0.7227,0.7227,0,,,,too few (1/10),2026-11-03 10:15:38
 pattern_trend,intraday,weekly,PCR flat · put and call writing · walls down · near call wall · weekly sideways · 125m sideways,1,1,0.0,0.0,0.7935,-0.5704,-0.5704,-0.5704,-0.5704,1,1.0,0.2065,0.1014,too few (1/10),2026-12-10 10:44:59
-pattern_trend,intraday,weekly,PCR flat · put and call writing · walls down · near put wall · weekly sideways · 125m down,1,1,1.0,0.2065,1.0,0.8269,0.8269,0.8269,0.8269,0,,,,too few (1/10),2026-12-18 09:44:59
+pattern_trend,intraday,weekly,PCR flat · put and call writing · walls down · near put wall · weekly sideways · 125m down,1,1,1.0,0.2065,1.0,0.635,0.635,0.635,0.635,0,,,,too few (1/10),2026-12-18 09:44:59
 pattern_trend,intraday,weekly,PCR flat · put and call writing · walls same · mid walls · weekly bearish · 125m sideways,1,1,1.0,0.2065,1.0,0.0875,0.0875,0.0875,0.0875,0,,,,too few (1/10),2026-10-19 14:14:58
 pattern_trend,intraday,weekly,PCR flat · put and call writing · walls same · mid walls · weekly bearish · 125m up,2,2,0.5,0.0945,0.9055,0.1976,0.1976,-0.1077,0.5029,2,0.5,0.0945,1.8645,too few (2/10),2026-10-30 10:14:22
 pattern_trend,intraday,weekly,PCR flat · put and call writing · walls same · mid walls · weekly sideways · 125m sideways,1,1,1.0,0.2065,1.0,0.1135,0.1135,0.1135,0.1135,1,0.0,0.0,0.9548,too few (1/10),2026-11-13 13:14:33
@@ -645,7 +648,7 @@ pattern_trend,intraday,weekly,PCR flat · put writing · walls same · near put 
 pattern_trend,intraday,weekly,PCR flat · put writing · walls same · near put wall · weekly sideways · 125m down,1,1,1.0,0.2065,1.0,0.1059,0.1059,0.1059,0.1059,0,,,,too few (1/10),2026-12-17 12:14:18
 pattern_trend,intraday,weekly,PCR flat · put writing · walls same · near put wall · weekly sideways · 125m sideways,1,1,1.0,0.2065,1.0,0.9136,0.9136,0.9136,0.9136,1,1.0,0.2065,0.2257,too few (1/10),2026-11-19 10:14:32
 pattern_trend,intraday,weekly,PCR flat · put writing · walls up · mid walls · weekly bearish · 125m up,1,1,0.0,0.0,0.7935,-0.0543,-0.0543,-0.0543,-0.0543,1,1.0,0.2065,0.4651,too few (1/10),2026-10-15 13:13:59
-pattern_trend,intraday,weekly,PCR flat · put writing · walls up · near put wall · weekly sideways · 125m down,1,1,1.0,0.2065,1.0,0.5398,0.5398,0.5398,0.5398,0,,,,too few (1/10),2026-12-18 10:15:18
+pattern_trend,intraday,weekly,PCR flat · put writing · walls up · near put wall · weekly sideways · 125m down,1,1,1.0,0.2065,1.0,0.3485,0.3485,0.3485,0.3485,0,,,,too few (1/10),2026-12-18 10:15:18
 pattern_trend,intraday,weekly,PCR flat · put writing · walls up · near put wall · weekly sideways · 125m sideways,1,1,1.0,0.2065,1.0,0.5528,0.5528,0.5528,0.5528,1,1.0,0.2065,0.7952,too few (1/10),2026-12-07 11:14:49
 pattern_trend,intraday,weekly,PCR flat · quiet OI · walls down · near call wall · weekly bearish · 125m sideways,1,1,0.0,0.0,0.7935,-0.137,-0.137,-0.137,-0.137,1,0.0,0.0,2.9082,too few (1/10),2026-10-28 13:26:31
 pattern_trend,intraday,weekly,PCR flat · quiet OI · walls same · mid walls · weekly bearish · 125m sideways,1,1,1.0,0.2065,1.0,0.2602,0.2602,0.2602,0.2602,1,1.0,0.2065,0.2665,too few (1/10),2026-10-26 14:45:23
@@ -665,7 +668,7 @@ pattern_trend,intraday,weekly,PCR flat · unwinding · walls down · near put wa
 pattern_trend,intraday,weekly,PCR flat · unwinding · walls down · near put wall · weekly sideways · 125m sideways,1,0,,,,,,,,0,,,,too few (0/10),2026-12-01 15:40:00
 pattern_trend,intraday,weekly,PCR flat · unwinding · walls down · near put wall · weekly sideways · 125m up,1,1,0.0,0.0,0.7935,-0.0531,-0.0531,-0.0531,-0.0531,0,,,,too few (1/10),2026-12-15 15:14:19
 pattern_trend,intraday,weekly,PCR flat · unwinding · walls same · mid walls · weekly bearish · 125m sideways,2,2,1.0,0.3424,1.0,0.2051,0.2051,0.1591,0.2511,1,1.0,0.2065,0.2573,too few (2/10),2026-10-26 15:12:47
-pattern_trend,intraday,weekly,PCR flat · unwinding · walls same · mid walls · weekly sideways · 125m sideways,7,6,1.0,0.6097,1.0,0.265,0.1042,0.0101,0.6912,3,0.3333,0.0615,1.0002,too few (6/10),2026-12-18 13:44:59
+pattern_trend,intraday,weekly,PCR flat · unwinding · walls same · mid walls · weekly sideways · 125m sideways,7,6,0.8333,0.4365,0.9699,0.2333,0.0942,-0.1372,0.6912,3,0.3333,0.0615,1.0002,too few (6/10),2026-12-18 13:44:59
 pattern_trend,intraday,weekly,PCR flat · unwinding · walls same · mid walls · weekly sideways · 125m up,1,0,,,,,,,,1,1.0,0.2065,0.6039,too few (0/10),2026-11-19 15:40:00
 pattern_trend,intraday,weekly,PCR flat · unwinding · walls same · near call wall · weekly bearish · 125m down,1,0,,,,,,,,1,1.0,0.2065,0.1832,too few (0/10),2026-10-21 15:40:00
 pattern_trend,intraday,weekly,PCR flat · unwinding · walls same · near call wall · weekly bearish · 125m sideways,1,1,1.0,0.2065,1.0,0.0673,0.0673,0.0673,0.0673,0,,,,too few (1/10),2026-10-19 15:15:14
@@ -675,7 +678,7 @@ pattern_trend,intraday,weekly,PCR flat · unwinding · walls same · near put wa
 pattern_trend,intraday,weekly,PCR flat · unwinding · walls same · near put wall · weekly sideways · 125m down,2,1,1.0,0.2065,1.0,0.1361,0.1361,0.1361,0.1361,1,1.0,0.2065,0.928,too few (1/10),2026-12-03 15:40:00
 pattern_trend,intraday,weekly,PCR flat · unwinding · walls same · near put wall · weekly sideways · 125m up,6,5,0.6,0.2307,0.8824,0.2346,0.1271,-0.1149,0.8967,2,0.5,0.0945,0.6397,too few (5/10),2026-12-15 15:44:59
 pattern_trend,intraday,weekly,PCR flat · unwinding · walls up · mid walls · weekly bearish · 125m up,1,0,,,,,,,,1,1.0,0.2065,2.1304,too few (0/10),2026-11-02 15:40:00
-pattern_trend,intraday,weekly,PCR flat · unwinding · walls up · mid walls · weekly sideways · 125m sideways,1,1,1.0,0.2065,1.0,0.1994,0.1994,0.1994,0.1994,1,1.0,0.2065,0.3762,too few (1/10),2026-11-12 14:45:52
+pattern_trend,intraday,weekly,PCR flat · unwinding · walls up · mid walls · weekly sideways · 125m sideways,2,2,0.5,0.0945,0.9055,-0.0406,-0.0406,-0.2806,0.1994,1,1.0,0.2065,0.3762,too few (2/10),2026-12-18 15:14:29
 pattern_trend,intraday,weekly,PCR flat · unwinding · walls up · near call wall · weekly bearish · 125m sideways,1,0,,,,,,,,0,,,,too few (0/10),2026-10-19 15:40:00
 pattern_trend,intraday,weekly,PCR flat · unwinding · walls up · near put wall · weekly bearish · 125m down,1,1,1.0,0.2065,1.0,0.1422,0.1422,0.1422,0.1422,1,1.0,0.2065,0.5878,too few (1/10),2026-10-23 13:43:58
 pattern_trend,intraday,weekly,PCR flat · unwinding · walls up · near put wall · weekly sideways · 125m down,1,0,,,,,,,,0,,,,too few (0/10),2026-12-16 15:45:00
@@ -718,8 +721,8 @@ pattern_trend,intraday,weekly,PCR up · put writing · walls down · near call w
 pattern_trend,intraday,weekly,PCR up · put writing · walls down · near call wall · weekly sideways · 125m up,1,1,0.0,0.0,0.7935,-0.4238,-0.4238,-0.4238,-0.4238,0,,,,too few (1/10),2026-12-16 11:14:55
 pattern_trend,intraday,weekly,PCR up · put writing · walls same · mid walls · weekly bearish · 125m sideways,1,1,0.0,0.0,0.7935,-0.5712,-0.5712,-0.5712,-0.5712,1,1.0,0.2065,0.5678,too few (1/10),2026-10-21 11:15:48
 pattern_trend,intraday,weekly,PCR up · put writing · walls same · mid walls · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,0.885,0.885,0.885,0.885,1,0.0,0.0,3.6284,too few (1/10),2026-11-04 12:15:16
-pattern_trend,intraday,weekly,PCR up · put writing · walls same · mid walls · weekly sideways · 125m down,3,3,1.0,0.4385,1.0,0.3733,0.1805,0.0545,0.8848,1,1.0,0.2065,0.7164,too few (3/10),2026-12-18 11:14:29
-pattern_trend,intraday,weekly,PCR up · put writing · walls same · mid walls · weekly sideways · 125m sideways,7,7,0.8571,0.4869,0.9743,0.2143,0.2132,-0.0565,0.6105,3,0.3333,0.0615,0.7945,too few (7/10),2026-12-18 14:14:49
+pattern_trend,intraday,weekly,PCR up · put writing · walls same · mid walls · weekly sideways · 125m down,3,3,0.6667,0.2077,0.9385,0.3098,0.1805,-0.1359,0.8848,1,1.0,0.2065,0.7164,too few (3/10),2026-12-18 11:14:29
+pattern_trend,intraday,weekly,PCR up · put writing · walls same · mid walls · weekly sideways · 125m sideways,7,7,0.5714,0.2505,0.8418,0.1599,0.2132,-0.1517,0.6105,3,0.3333,0.0615,0.7945,too few (7/10),2026-12-18 14:14:49
 pattern_trend,intraday,weekly,PCR up · put writing · walls same · mid walls · weekly sideways · 125m up,12,12,0.5833,0.3195,0.8067,0.0513,0.095,-0.6813,0.7027,2,1.0,0.3424,0.0356,no clear direction,2026-12-15 13:44:48
 pattern_trend,intraday,weekly,PCR up · put writing · walls same · near call wall · weekly bearish · 125m sideways,2,2,1.0,0.3424,1.0,0.41,0.41,0.3983,0.4217,2,0.5,0.0945,1.6284,too few (2/10),2026-10-28 11:44:19
 pattern_trend,intraday,weekly,PCR up · put writing · walls same · near call wall · weekly bearish · 125m up,14,14,0.9286,0.6853,0.9873,0.3347,0.2919,-0.0175,0.9217,3,0.0,0.0,3.1486,up,2026-11-06 14:15:01
@@ -728,7 +731,7 @@ pattern_trend,intraday,weekly,PCR up · put writing · walls same · near call w
 pattern_trend,intraday,weekly,PCR up · put writing · walls same · near put wall · weekly bearish · 125m down,2,2,1.0,0.3424,1.0,0.1281,0.1281,0.0644,0.1917,1,1.0,0.2065,0.2508,too few (2/10),2026-10-23 14:12:29
 pattern_trend,intraday,weekly,PCR up · put writing · walls same · near put wall · weekly bearish · 125m sideways,3,3,0.6667,0.2077,0.9385,0.1402,0.0361,-0.029,0.4135,1,1.0,0.2065,0.4099,too few (3/10),2026-10-27 12:11:19
 pattern_trend,intraday,weekly,PCR up · put writing · walls same · near put wall · weekly bearish · 125m up,6,6,0.5,0.1876,0.8124,-0.0151,0.0129,-0.4732,0.4248,2,0.0,0.0,1.8642,too few (6/10),2026-11-02 11:15:28
-pattern_trend,intraday,weekly,PCR up · put writing · walls same · near put wall · weekly sideways · 125m down,2,2,1.0,0.3424,1.0,0.2275,0.2275,0.163,0.292,1,1.0,0.2065,0.9351,too few (2/10),2026-12-18 10:44:59
+pattern_trend,intraday,weekly,PCR up · put writing · walls same · near put wall · weekly sideways · 125m down,2,2,1.0,0.3424,1.0,0.1321,0.1321,0.1012,0.163,1,1.0,0.2065,0.9351,too few (2/10),2026-12-18 10:44:59
 pattern_trend,intraday,weekly,PCR up · put writing · walls same · near put wall · weekly sideways · 125m sideways,6,6,0.5,0.1876,0.8124,0.1317,0.0671,-0.2862,0.8018,2,0.5,0.0945,0.1572,too few (6/10),2026-12-14 13:14:58
 pattern_trend,intraday,weekly,PCR up · put writing · walls same · near put wall · weekly sideways · 125m up,4,4,0.75,0.3006,0.9544,0.3349,0.3708,-0.6087,1.2067,3,0.6667,0.2077,0.3694,too few (4/10),2026-11-30 11:45:43
 pattern_trend,intraday,weekly,PCR up · put writing · walls up · mid walls · weekly bearish · 125m down,1,1,1.0,0.2065,1.0,0.3601,0.3601,0.3601,0.3601,1,1.0,0.2065,0.278,too few (1/10),2026-10-26 10:14:59
@@ -753,6 +756,7 @@ pattern_trend,intraday,weekly,PCR up · unwinding · walls down · mid walls · 
 pattern_trend,intraday,weekly,PCR up · unwinding · walls down · mid walls · weekly sideways · 125m up,2,1,1.0,0.2065,1.0,0.607,0.607,0.607,0.607,1,1.0,0.2065,0.2397,too few (1/10),2026-11-12 15:40:00
 pattern_trend,intraday,weekly,PCR up · unwinding · walls down · near call wall · weekly bearish · 125m sideways,1,1,1.0,0.2065,1.0,0.0168,0.0168,0.0168,0.0168,0,,,,too few (1/10),2026-10-19 14:44:49
 pattern_trend,intraday,weekly,PCR up · unwinding · walls down · near call wall · weekly bearish · 125m up,2,2,1.0,0.3424,1.0,0.1413,0.1413,0.0714,0.2113,1,0.0,0.0,0.3877,too few (2/10),2026-10-16 14:45:30
+pattern_trend,intraday,weekly,PCR up · unwinding · walls down · near call wall · weekly sideways · 125m sideways,1,0,,,,,,,,0,,,,too few (0/10),2026-12-18 15:45:00
 pattern_trend,intraday,weekly,PCR up · unwinding · walls down · near put wall · weekly bearish · 125m sideways,1,1,1.0,0.2065,1.0,0.1541,0.1541,0.1541,0.1541,0,,,,too few (1/10),2026-10-27 13:12:17
 pattern_trend,intraday,weekly,PCR up · unwinding · walls down · near put wall · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,0.1873,0.1873,0.1873,0.1873,1,0.0,0.0,3.4334,too few (1/10),2026-10-30 15:15:12
 pattern_trend,intraday,weekly,PCR up · unwinding · walls down · near put wall · weekly sideways · 125m up,1,1,0.0,0.0,0.7935,-0.4442,-0.4442,-0.4442,-0.4442,0,,,,too few (1/10),2026-11-23 13:15:04
@@ -780,12 +784,12 @@ writers_trend,day,monthly,writers even · few weak writers · weekly bearish · 
 writers_trend,day,monthly,writers even · few weak writers · weekly bearish · 125m sideways,1,1,0.0,0.0,0.7935,-0.0152,-0.0152,-0.0152,-0.0152,1,0.0,0.0,3.0809,too few (1/10),2026-10-26 15:40:00
 writers_trend,day,monthly,writers even · few weak writers · weekly bearish · 125m up,4,4,0.75,0.3006,0.9544,0.7533,0.7777,-0.2237,1.6818,1,0.0,0.0,3.3015,too few (4/10),2026-10-30 15:40:00
 writers_trend,day,monthly,writers even · few weak writers · weekly sideways · 125m down,2,2,0.5,0.0945,0.9055,0.4897,0.4897,-0.0838,1.0632,0,,,,too few (2/10),2026-12-03 15:40:00
-writers_trend,day,monthly,writers even · few weak writers · weekly sideways · 125m sideways,8,7,0.5714,0.2505,0.8418,0.3086,0.0374,-0.9394,2.1219,0,,,,too few (7/10),2026-12-18 14:44:49
+writers_trend,day,monthly,writers even · few weak writers · weekly sideways · 125m sideways,8,7,0.5714,0.2505,0.8418,0.3086,0.0374,-0.9394,2.1219,0,,,,too few (7/10),2026-12-18 15:44:38
 writers_trend,day,monthly,writers even · few weak writers · weekly sideways · 125m up,9,9,0.5556,0.2666,0.8112,-0.2702,0.0546,-1.7478,1.1221,1,1.0,0.2065,0.1435,too few (9/10),2026-12-15 15:44:59
 writers_trend,day,monthly,writers even · weak calls · weekly bearish · 125m up,4,4,0.75,0.3006,0.9544,0.8796,1.1128,-1.1112,2.4039,2,0.5,0.0945,1.8417,too few (4/10),2026-11-04 15:40:00
 writers_trend,day,monthly,writers even · weak calls · weekly sideways · 125m sideways,1,1,1.0,0.2065,1.0,0.5838,0.5838,0.5838,0.5838,1,1.0,0.2065,0.4385,too few (1/10),2026-11-13 15:40:00
 writers_trend,day,monthly,writers even · weak calls · weekly sideways · 125m up,3,3,0.3333,0.0615,0.7923,-0.4738,-0.6129,-0.9839,0.1754,1,1.0,0.2065,0.1566,too few (3/10),2026-11-30 15:40:00
-writers_trend,day,monthly,writers even · weak puts · weekly sideways · 125m down,2,2,0.5,0.0945,0.9055,0.2195,0.2195,-0.0251,0.4641,0,,,,too few (2/10),2026-12-17 15:45:00
+writers_trend,day,monthly,writers even · weak puts · weekly sideways · 125m down,2,2,0.5,0.0945,0.9055,0.1205,0.1205,-0.0251,0.2662,0,,,,too few (2/10),2026-12-17 15:45:00
 writers_trend,day,monthly,writers even · weak puts · weekly sideways · 125m sideways,1,1,1.0,0.2065,1.0,1.8525,1.8525,1.8525,1.8525,0,,,,too few (1/10),2026-11-23 15:40:00
 writers_trend,day,weekly,call writers stronger · few weak writers · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,1.6561,1.6561,1.6561,1.6561,1,0.0,0.0,0.9534,too few (1/10),2026-10-14 15:40:00
 writers_trend,day,weekly,call writers stronger · few weak writers · weekly sideways · 125m down,2,2,0.0,0.0,0.6576,-0.0544,-0.0544,-0.0838,-0.0251,1,1.0,0.2065,0.6848,too few (2/10),2026-12-16 15:45:00
@@ -799,8 +803,8 @@ writers_trend,day,weekly,put writers stronger · weak calls · weekly bearish ·
 writers_trend,day,weekly,put writers stronger · weak calls · weekly sideways · 125m up,6,6,0.6667,0.3,0.9032,-0.1096,0.0559,-1.7478,1.1221,4,1.0,0.5101,0.3422,too few (6/10),2026-12-07 15:44:59
 writers_trend,day,weekly,writers even · few weak writers · weekly bearish · 125m down,1,1,0.0,0.0,0.7935,-0.3863,-0.3863,-0.3863,-0.3863,1,1.0,0.2065,0.2028,too few (1/10),2026-10-22 15:40:00
 writers_trend,day,weekly,writers even · few weak writers · weekly bearish · 125m up,2,2,1.0,0.3424,1.0,1.726,1.726,1.0481,2.4039,2,0.5,0.0945,3.1791,too few (2/10),2026-11-04 15:40:00
-writers_trend,day,weekly,writers even · few weak writers · weekly sideways · 125m down,2,2,1.0,0.3424,1.0,0.7637,0.7637,0.4641,1.0632,1,1.0,0.2065,0.8334,too few (2/10),2026-12-17 15:45:00
-writers_trend,day,weekly,writers even · few weak writers · weekly sideways · 125m sideways,6,5,0.6,0.2307,0.8824,0.1395,0.0374,-0.9394,1.1351,3,1.0,0.4385,0.3734,too few (5/10),2026-12-18 14:44:38
+writers_trend,day,weekly,writers even · few weak writers · weekly sideways · 125m down,2,2,1.0,0.3424,1.0,0.6647,0.6647,0.2662,1.0632,1,1.0,0.2065,0.8334,too few (2/10),2026-12-17 15:45:00
+writers_trend,day,weekly,writers even · few weak writers · weekly sideways · 125m sideways,6,5,0.6,0.2307,0.8824,0.1395,0.0374,-0.9394,1.1351,3,1.0,0.4385,0.3734,too few (5/10),2026-12-18 15:45:00
 writers_trend,day,weekly,writers even · few weak writers · weekly sideways · 125m up,4,4,0.5,0.15,0.85,-0.2627,-0.1801,-1.0713,0.3808,2,0.5,0.0945,0.2047,too few (4/10),2026-11-26 15:40:00
 writers_trend,day,weekly,writers even · weak calls · weekly bearish · 125m sideways,1,1,0.0,0.0,0.7935,-0.0152,-0.0152,-0.0152,-0.0152,1,1.0,0.2065,0.0178,too few (1/10),2026-10-26 15:40:00
 writers_trend,day,weekly,writers even · weak calls · weekly bearish · 125m up,1,1,1.0,0.2065,1.0,2.0123,2.0123,2.0123,2.0123,1,0.0,0.0,1.5551,too few (1/10),2026-11-05 15:40:00
@@ -823,8 +827,8 @@ writers_trend,intraday,monthly,put writers stronger · weak calls · weekly side
 writers_trend,intraday,monthly,writers even · few weak writers · weekly bearish · 125m down,19,16,0.6875,0.444,0.8584,0.085,0.0979,-0.6119,0.7597,1,0.0,0.0,3.1536,no clear direction,2026-10-26 11:15:00
 writers_trend,intraday,monthly,writers even · few weak writers · weekly bearish · 125m sideways,37,36,0.6111,0.4486,0.7522,0.1432,0.0831,-0.5712,0.8528,2,0.5,0.0945,1.6685,no clear direction,2026-10-28 15:12:57
 writers_trend,intraday,monthly,writers even · few weak writers · weekly bearish · 125m up,38,34,0.7941,0.632,0.8965,0.2296,0.3311,-0.7779,1.0309,2,0.5,0.0945,1.6672,up,2026-10-30 15:40:00
-writers_trend,intraday,monthly,writers even · few weak writers · weekly sideways · 125m down,21,19,0.8947,0.6861,0.9706,0.2428,0.2176,-0.5822,0.8889,0,,,,up,2026-12-18 11:14:58
-writers_trend,intraday,monthly,writers even · few weak writers · weekly sideways · 125m sideways,123,115,0.6522,0.5615,0.733,0.1627,0.1492,-0.8177,1.4988,1,1.0,0.2065,0.1302,up,2026-12-18 14:44:49
+writers_trend,intraday,monthly,writers even · few weak writers · weekly sideways · 125m down,21,19,0.8421,0.6243,0.9448,0.2116,0.1687,-0.5822,0.8889,0,,,,up,2026-12-18 11:14:58
+writers_trend,intraday,monthly,writers even · few weak writers · weekly sideways · 125m sideways,125,117,0.5983,0.5077,0.6826,0.1457,0.0974,-0.8177,1.4988,1,1.0,0.2065,0.1302,up,2026-12-18 15:44:38
 writers_trend,intraday,monthly,writers even · few weak writers · weekly sideways · 125m up,124,115,0.4696,0.3808,0.5603,0.0316,-0.0251,-1.0655,1.6977,1,1.0,0.2065,0.1624,no clear direction,2026-12-16 11:14:35
 writers_trend,intraday,monthly,writers even · weak calls · weekly bearish · 125m up,45,41,0.9268,0.8057,0.9748,0.307,0.2845,-1.1326,0.9284,2,0.5,0.0945,1.833,up,2026-11-06 15:14:52
 writers_trend,intraday,monthly,writers even · weak calls · weekly sideways · 125m sideways,17,16,0.875,0.6398,0.965,0.1374,0.1575,-0.0711,0.2831,1,1.0,0.2065,0.1818,up,2026-11-16 11:14:41
@@ -832,12 +836,12 @@ writers_trend,intraday,monthly,writers even · weak calls · weekly sideways · 
 writers_trend,intraday,monthly,writers even · weak puts · weekly bearish · 125m down,12,12,1.0,0.7575,1.0,0.5499,0.4863,0.2002,1.2489,1,0.0,0.0,3.3273,up,2026-10-26 09:45:18
 writers_trend,intraday,monthly,writers even · weak puts · weekly bearish · 125m sideways,2,2,1.0,0.3424,1.0,0.5879,0.5879,0.5587,0.6171,1,0.0,0.0,3.1944,too few (2/10),2026-10-21 14:45:04
 writers_trend,intraday,monthly,writers even · weak puts · weekly bearish · 125m up,5,5,0.4,0.1176,0.7693,0.151,-0.1366,-0.2375,0.7103,2,0.5,0.0945,2.0301,too few (5/10),2026-10-28 10:41:49
-writers_trend,intraday,monthly,writers even · weak puts · weekly sideways · 125m down,17,15,1.0,0.7961,1.0,0.3061,0.2551,0.016,0.8503,0,,,,up,2026-12-18 09:44:38
+writers_trend,intraday,monthly,writers even · weak puts · weekly sideways · 125m down,17,15,1.0,0.7961,1.0,0.2797,0.2357,0.016,0.6516,0,,,,up,2026-12-18 09:44:38
 writers_trend,intraday,monthly,writers even · weak puts · weekly sideways · 125m sideways,10,9,0.8889,0.565,0.9801,0.4813,0.3895,-0.066,1.3156,0,,,,too few (9/10),2026-12-16 15:14:49
 writers_trend,intraday,weekly,call writers stronger · few weak writers · weekly bearish · 125m down,1,1,1.0,0.2065,1.0,0.0057,0.0057,0.0057,0.0057,1,1.0,0.2065,0.2094,too few (1/10),2026-10-22 14:45:01
 writers_trend,intraday,weekly,call writers stronger · few weak writers · weekly bearish · 125m sideways,2,2,0.0,0.0,0.6576,-0.4865,-0.4865,-0.5712,-0.4017,2,0.5,0.0945,0.5853,too few (2/10),2026-10-21 11:15:48
 writers_trend,intraday,weekly,call writers stronger · few weak writers · weekly bearish · 125m up,16,15,0.8,0.5481,0.9295,0.4191,0.4385,-0.3702,1.4776,3,0.0,0.0,2.9302,up,2026-11-04 12:44:59
-writers_trend,intraday,weekly,call writers stronger · few weak writers · weekly sideways · 125m down,25,23,0.9565,0.7901,0.9923,0.2492,0.212,-0.5857,0.8269,1,1.0,0.2065,0.6848,up,2026-12-18 09:44:59
+writers_trend,intraday,weekly,call writers stronger · few weak writers · weekly sideways · 125m down,25,23,0.9565,0.7901,0.9923,0.2326,0.212,-0.5857,0.635,1,1.0,0.2065,0.6848,up,2026-12-18 09:44:59
 writers_trend,intraday,weekly,call writers stronger · few weak writers · weekly sideways · 125m sideways,59,57,0.6491,0.5194,0.76,0.0705,0.143,-0.6593,1.5743,5,0.4,0.1176,0.5766,up,2026-12-16 15:14:49
 writers_trend,intraday,weekly,call writers stronger · few weak writers · weekly sideways · 125m up,14,13,0.3846,0.1771,0.6448,-0.1037,-0.0301,-0.7074,0.4023,2,0.5,0.0945,0.1134,no clear direction,2026-12-16 10:14:19
 writers_trend,intraday,weekly,call writers stronger · weak calls · weekly sideways · 125m up,1,1,0.0,0.0,0.7935,-0.0679,-0.0679,-0.0679,-0.0679,0,,,,too few (1/10),2026-12-01 14:14:29
@@ -859,12 +863,12 @@ writers_trend,intraday,weekly,put writers stronger · weak on both sides · week
 writers_trend,intraday,weekly,writers even · few weak writers · weekly bearish · 125m down,5,4,0.5,0.15,0.85,-0.2017,-0.1801,-0.5398,0.0931,1,1.0,0.2065,0.2508,too few (4/10),2026-10-23 09:44:59
 writers_trend,intraday,weekly,writers even · few weak writers · weekly bearish · 125m sideways,19,19,0.3684,0.1915,0.5896,-0.1061,-0.0248,-1.222,0.4135,2,0.5,0.0945,1.9704,no clear direction,2026-10-28 15:12:58
 writers_trend,intraday,weekly,writers even · few weak writers · weekly bearish · 125m up,28,26,0.7692,0.5795,0.8897,0.2936,0.2989,-0.7798,1.6859,3,0.3333,0.0615,2.9782,up,2026-11-06 12:15:58
-writers_trend,intraday,weekly,writers even · few weak writers · weekly sideways · 125m down,11,9,0.8889,0.565,0.9801,0.3188,0.292,-0.1685,0.8848,2,1.0,0.3424,0.672,too few (9/10),2026-12-18 11:14:29
-writers_trend,intraday,weekly,writers even · few weak writers · weekly sideways · 125m sideways,68,62,0.8065,0.6915,0.8857,0.3271,0.1817,-0.826,1.3329,5,0.6,0.2307,0.3561,up,2026-12-18 14:44:38
+writers_trend,intraday,weekly,writers even · few weak writers · weekly sideways · 125m down,11,9,0.7778,0.4526,0.9368,0.2552,0.1012,-0.1685,0.8848,2,1.0,0.3424,0.672,too few (9/10),2026-12-18 11:14:29
+writers_trend,intraday,weekly,writers even · few weak writers · weekly sideways · 125m sideways,70,64,0.7188,0.5987,0.8141,0.2946,0.1739,-0.826,1.3329,5,0.6,0.2307,0.3561,up,2026-12-18 15:45:00
 writers_trend,intraday,weekly,writers even · few weak writers · weekly sideways · 125m up,81,77,0.5195,0.4096,0.6275,-0.0017,0.016,-1.3212,1.2067,4,0.5,0.15,0.0575,no clear direction,2026-12-16 11:14:55
 writers_trend,intraday,weekly,writers even · weak calls · weekly bearish · 125m sideways,4,3,0.3333,0.0615,0.7923,-0.0593,-0.0483,-0.2886,0.1591,1,1.0,0.2065,0.1619,too few (3/10),2026-10-27 15:07:28
 writers_trend,intraday,weekly,writers even · weak calls · weekly bearish · 125m up,14,13,1.0,0.7719,1.0,0.7306,0.6855,0.2662,2.0056,2,0.0,0.0,2.5606,up,2026-11-06 09:14:03
-writers_trend,intraday,weekly,writers even · weak calls · weekly sideways · 125m sideways,2,2,0.5,0.0945,0.9055,-0.191,-0.191,-0.4206,0.0386,0,,,,too few (2/10),2026-12-18 11:44:28
+writers_trend,intraday,weekly,writers even · weak calls · weekly sideways · 125m sideways,2,2,0.0,0.0,0.6576,-0.2862,-0.2862,-0.4206,-0.1517,0,,,,too few (2/10),2026-12-18 11:44:28
 writers_trend,intraday,weekly,writers even · weak calls · weekly sideways · 125m up,17,17,0.3529,0.1731,0.587,-0.1106,-0.1117,-1.0004,0.5159,0,,,,no clear direction,2026-12-15 13:44:48
 writers_trend,intraday,weekly,writers even · weak on both sides · weekly bearish · 125m down,1,1,1.0,0.2065,1.0,0.3601,0.3601,0.3601,0.3601,1,1.0,0.2065,0.278,too few (1/10),2026-10-26 10:14:59
 writers_trend,intraday,weekly,writers even · weak on both sides · weekly bearish · 125m sideways,4,4,1.0,0.5101,1.0,0.2195,0.2407,0.1301,0.2666,1,1.0,0.2065,0.2665,too few (4/10),2026-10-27 14:39:06
@@ -877,32 +881,32 @@ writers_trend,intraday,weekly,writers even · weak puts · weekly sideways · 12
 writers_trend,intraday,weekly,writers even · weak puts · weekly sideways · 125m up,8,6,0.0,0.0,0.3903,-0.2559,-0.144,-0.8943,-0.0531,0,,,,too few (6/10),2026-12-15 15:44:59
 drift,day,monthly,fresh puts falling · fresh calls falling,8,8,0.375,0.1368,0.6943,-0.0263,-0.2057,-1.0713,1.8525,1,0.0,0.0,3.2974,too few (8/10),2026-12-16 15:44:58
 drift,day,monthly,fresh puts falling · fresh calls rising,8,8,0.625,0.3057,0.8632,0.0886,0.2809,-1.1112,1.0632,2,0.5,0.0945,2.1378,too few (8/10),2026-12-15 15:44:59
-drift,day,monthly,fresh puts rising · fresh calls falling,7,6,0.3333,0.0968,0.7,0.1894,-0.1015,-0.9394,2.1219,1,0.0,0.0,3.3015,too few (6/10),2026-12-18 14:44:49
-drift,day,monthly,fresh puts rising · fresh calls rising,13,13,0.8462,0.5776,0.9567,0.486,0.5838,-1.7478,2.4039,2,0.5,0.0945,1.5748,up,2026-12-17 15:45:00
+drift,day,monthly,fresh puts rising · fresh calls falling,7,6,0.3333,0.0968,0.7,0.1894,-0.1015,-0.9394,2.1219,1,0.0,0.0,3.3015,too few (6/10),2026-12-18 15:44:38
+drift,day,monthly,fresh puts rising · fresh calls rising,13,13,0.8462,0.5776,0.9567,0.4708,0.5838,-1.7478,2.4039,2,0.5,0.0945,1.5748,up,2026-12-17 15:45:00
 drift,day,monthly,fresh puts rising · fresh calls same,1,1,1.0,0.2065,1.0,1.6818,1.6818,1.6818,1.6818,1,0.0,0.0,3.4369,too few (1/10),2026-10-30 15:40:00
 drift,day,monthly,fresh puts same · fresh calls falling,1,1,0.0,0.0,0.7935,-0.339,-0.339,-0.339,-0.339,1,1.0,0.2065,0.4065,too few (1/10),2026-10-19 15:40:00
 drift,day,monthly,fresh puts same · fresh calls same,3,3,0.6667,0.2077,0.9385,0.5796,0.1754,-0.0152,1.5787,1,0.0,0.0,3.0809,too few (3/10),2026-11-11 15:40:00
 drift,day,weekly,fresh puts falling · fresh calls falling,5,5,0.4,0.1176,0.7693,0.3278,-0.1192,-0.5423,1.8525,2,1.0,0.3424,0.3764,too few (5/10),2026-12-14 15:45:00
 drift,day,weekly,fresh puts falling · fresh calls rising,4,4,0.5,0.15,0.85,0.3752,0.2252,-1.0713,2.1219,3,0.6667,0.2077,0.2397,too few (4/10),2026-12-03 15:40:00
 drift,day,weekly,fresh puts falling · fresh calls same,1,1,1.0,0.2065,1.0,0.0571,0.0571,0.0571,0.0571,1,1.0,0.2065,0.0393,too few (1/10),2026-11-06 15:40:00
-drift,day,weekly,fresh puts rising · fresh calls falling,15,14,0.5,0.268,0.732,-0.065,0.0197,-1.7478,1.6818,6,0.8333,0.4365,1.0097,no clear direction,2026-12-18 14:44:38
-drift,day,weekly,fresh puts rising · fresh calls rising,10,10,0.8,0.4902,0.9433,0.5374,0.5465,-1.1112,2.0123,7,0.8571,0.4869,0.5736,no clear direction,2026-12-17 15:45:00
+drift,day,weekly,fresh puts rising · fresh calls falling,15,14,0.5,0.268,0.732,-0.065,0.0197,-1.7478,1.6818,6,0.8333,0.4365,1.0097,no clear direction,2026-12-18 15:45:00
+drift,day,weekly,fresh puts rising · fresh calls rising,10,10,0.8,0.4902,0.9433,0.5176,0.5048,-1.1112,2.0123,7,0.8571,0.4869,0.5736,no clear direction,2026-12-17 15:45:00
 drift,day,weekly,fresh puts same · fresh calls same,1,1,1.0,0.2065,1.0,1.1351,1.1351,1.1351,1.1351,1,1.0,0.2065,0.3734,too few (1/10),2026-11-18 15:40:00
-drift,intraday,monthly,fresh puts falling · fresh calls falling,20,19,0.5263,0.3171,0.7267,0.1208,0.0648,-0.9552,1.0302,1,0.0,0.0,3.066,no clear direction,2026-12-18 09:44:38
+drift,intraday,monthly,fresh puts falling · fresh calls falling,20,19,0.5263,0.3171,0.7267,0.1104,0.0648,-0.9552,1.0302,1,0.0,0.0,3.066,no clear direction,2026-12-18 09:44:38
 drift,intraday,monthly,fresh puts falling · fresh calls rising,8,7,0.8571,0.4869,0.9743,0.418,0.3753,-0.3918,1.211,2,0.5,0.0945,1.923,too few (7/10),2026-12-02 11:45:18
 drift,intraday,monthly,fresh puts falling · fresh calls same,46,44,0.75,0.6056,0.8543,0.2588,0.1634,-0.5573,1.6543,2,0.5,0.0945,1.8789,up,2026-12-16 14:44:38
 drift,intraday,monthly,fresh puts rising · fresh calls falling,9,8,0.25,0.0715,0.5907,-0.0573,-0.2463,-0.5074,0.7774,2,1.0,0.3424,0.266,too few (8/10),2026-12-17 09:44:51
-drift,intraday,monthly,fresh puts rising · fresh calls rising,35,35,0.7429,0.5793,0.8584,0.2596,0.1825,-1.325,1.8568,2,0.5,0.0945,1.5958,up,2026-12-18 10:45:08
+drift,intraday,monthly,fresh puts rising · fresh calls rising,35,35,0.7429,0.5793,0.8584,0.2482,0.1685,-1.325,1.8568,2,0.5,0.0945,1.5958,up,2026-12-18 10:45:08
 drift,intraday,monthly,fresh puts rising · fresh calls same,56,52,0.6923,0.5573,0.8009,0.2157,0.1811,-0.7421,1.7016,2,0.0,0.0,1.7025,up,2026-12-17 10:14:57
-drift,intraday,monthly,fresh puts same · fresh calls falling,26,25,0.64,0.4452,0.7975,0.1652,0.1296,-0.6738,1.3839,2,0.5,0.0945,1.5302,no clear direction,2026-12-18 12:44:58
+drift,intraday,monthly,fresh puts same · fresh calls falling,26,25,0.6,0.4074,0.766,0.1573,0.118,-0.6738,1.3839,2,0.5,0.0945,1.5302,no clear direction,2026-12-18 12:44:58
 drift,intraday,monthly,fresh puts same · fresh calls rising,26,26,0.6538,0.4622,0.8059,0.1355,0.1041,-1.2233,0.9017,2,0.5,0.0945,1.5152,no clear direction,2026-12-17 14:45:08
-drift,intraday,monthly,fresh puts same · fresh calls same,338,304,0.6842,0.6299,0.7339,0.1657,0.1663,-1.0655,1.6762,2,0.5,0.0945,1.5389,up,2026-12-18 14:44:49
+drift,intraday,monthly,fresh puts same · fresh calls same,340,306,0.6634,0.6087,0.714,0.1591,0.16,-1.0655,1.6762,2,0.5,0.0945,1.5389,up,2026-12-18 15:44:38
 drift,intraday,weekly,fresh puts falling · fresh calls falling,23,21,0.5714,0.3655,0.7553,0.1528,0.2113,-0.9908,1.3821,6,0.3333,0.0968,0.9632,no clear direction,2026-12-17 15:45:00
-drift,intraday,weekly,fresh puts falling · fresh calls rising,10,4,0.75,0.3006,0.9544,0.1594,0.1168,-0.2365,0.6404,5,0.8,0.3755,0.3734,too few (4/10),2026-12-18 13:44:59
+drift,intraday,weekly,fresh puts falling · fresh calls rising,10,4,0.5,0.15,0.85,0.1118,0.0216,-0.2365,0.6404,5,0.8,0.3755,0.3734,too few (4/10),2026-12-18 13:44:59
 drift,intraday,weekly,fresh puts falling · fresh calls same,66,59,0.6949,0.5685,0.7975,0.1524,0.1647,-0.8943,1.4035,9,0.4444,0.1888,0.5844,up,2026-12-17 14:15:08
-drift,intraday,weekly,fresh puts rising · fresh calls falling,19,19,0.6842,0.4601,0.8464,0.1742,0.1094,-0.521,0.8269,8,0.625,0.3057,0.3509,no clear direction,2026-12-18 09:44:59
-drift,intraday,weekly,fresh puts rising · fresh calls rising,36,35,0.8286,0.6732,0.919,0.4426,0.3701,-0.826,1.8175,9,0.5556,0.2666,0.4902,up,2026-12-18 10:15:18
-drift,intraday,weekly,fresh puts rising · fresh calls same,63,60,0.6833,0.5577,0.7869,0.1524,0.1645,-1.3212,1.6859,9,0.5556,0.2666,0.5766,up,2026-12-18 14:14:49
-drift,intraday,weekly,fresh puts same · fresh calls falling,48,46,0.5652,0.4225,0.6979,0.1933,0.1302,-1.222,1.6795,9,0.3333,0.1206,0.632,no clear direction,2026-12-18 13:14:49
-drift,intraday,weekly,fresh puts same · fresh calls rising,67,56,0.7143,0.5852,0.8158,0.277,0.1866,-0.6813,1.6543,9,0.5556,0.2666,0.5582,up,2026-12-18 11:14:29
-drift,intraday,weekly,fresh puts same · fresh calls same,232,220,0.6818,0.6176,0.7398,0.1334,0.1366,-1.0218,1.2067,9,0.4444,0.1888,0.6027,up,2026-12-18 14:44:38
+drift,intraday,weekly,fresh puts rising · fresh calls falling,19,19,0.6842,0.4601,0.8464,0.1641,0.1094,-0.521,0.7774,8,0.625,0.3057,0.3509,no clear direction,2026-12-18 09:44:59
+drift,intraday,weekly,fresh puts rising · fresh calls rising,36,35,0.8286,0.6732,0.919,0.4371,0.3485,-0.826,1.8175,9,0.5556,0.2666,0.4902,up,2026-12-18 10:15:18
+drift,intraday,weekly,fresh puts rising · fresh calls same,63,60,0.6667,0.5406,0.7727,0.146,0.1535,-1.3212,1.6859,9,0.5556,0.2666,0.5766,up,2026-12-18 14:14:49
+drift,intraday,weekly,fresh puts same · fresh calls falling,48,46,0.5435,0.4018,0.6785,0.1891,0.1027,-1.222,1.6795,9,0.3333,0.1206,0.632,no clear direction,2026-12-18 13:14:49
+drift,intraday,weekly,fresh puts same · fresh calls rising,67,56,0.6964,0.5666,0.801,0.2701,0.1772,-0.6813,1.6543,9,0.5556,0.2666,0.5582,up,2026-12-18 11:14:29
+drift,intraday,weekly,fresh puts same · fresh calls same,234,222,0.6667,0.6023,0.7254,0.1283,0.1316,-1.0218,1.2067,9,0.4444,0.1888,0.6027,up,2026-12-18 15:45:00

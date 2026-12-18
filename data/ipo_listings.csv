@@ -12,3 +12,6 @@ listing_date,name,exchange,trading_symbol,instrument_key,open,high,low,close,vol
 2026-12-16,Sobo Films,BSE,SOBO,BSE_EQ|INE1NXX01015,79.0,79.0,79.0,79.0,348800,upstox 30-minute candles,2026-12-16 19:29
 2026-12-17,Lalbaba Engineering,NSE,LALBABA,NSE_EQ|INE1EEP01028,530.05,559.0,521.0,537.6,27827390,upstox 30-minute candles,2026-12-17 19:29
 2026-12-17,Social Worth,NSE,FIBE,NSE_EQ|INE563X01029,177.95,195.0,176.59,194.0,56480632,upstox 30-minute candles,2026-12-17 19:29
+2026-12-18,Atomberg Technologies,NSE,ATOMBERG,NSE_EQ|INE0PF101013,166.0,189.3,166.0,176.3,147970450,upstox 30-minute candles,2026-12-18 19:29
+2026-12-18,Oravel Stays,NSE,PRISMOYO,NSE_EQ|INE561T01021,13.5,16.2,13.5,14.47,1889801285,upstox 30-minute candles,2026-12-18 19:29
+2026-12-18,Govindah Nutrition,BSE,GOVIN,BSE_EQ|INE1KBR01019,142.4,142.4,135.3,135.3,141600,upstox 30-minute candles,2026-12-18 19:29

@@ -1,0 +1,17 @@
+{
+ "kind": "option_trade",
+ "title": "Exit: bull call spread 25700/25850 – chain turned",
+ "summary": "Exited at about 67.4 vs 73.05 entry (about -370/lot) as put writers unwound and calls were written above.",
+ "body_md": "Exit the Nifty 25700/25850 bull call spread (22 Dec). Entered 11:18 at 73.05 debit; now about 67.4 (25700 CE 141.6, 25850 CE 74.2). Result about -5.7, roughly Rs -370 per lot.\nWhy: put writers unwound across 25,550-25,800 (about 1.15 lakh) and fresh calls were written at 25,700-25,900 (about 45k); Nifty slipped to 25,726. The chain turned against the trade.\nAnalysis only, not trading advice.",
+ "trade": {
+  "trade_id": "2026-12-18-bcs-25700-25850",
+  "event": "exit",
+  "exit": 67.4,
+  "result": "-5.65 (about -367/lot)",
+  "spot": 25726.1
+ },
+ "created_at": "2026-12-18T12:18:52+05:30",
+ "id": "2026-12-18-121852-option_trade",
+ "symbols": [],
+ "notify": true
+}

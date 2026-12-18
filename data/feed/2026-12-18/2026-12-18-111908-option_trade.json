@@ -1,0 +1,26 @@
+{
+ "kind": "option_trade",
+ "title": "Nifty 8/10 trade: bull call spread 25700/25850 (22 Dec) 11:18",
+ "summary": "Bull call spread after Nifty crossed 25,700 with writers unwinding over three snapshots.",
+ "body_md": "Nifty 8/10 setup at 11:18 (Fri 18 Dec), spot 25,764. Three snapshots in a row of call writers covering and puts written behind the move; Nifty crossed 25,600 and 25,700 and is pressing 25,800 (also being covered).\nBUY 25700 CE ~161, SELL 25850 CE ~88, debit ~73 (Rs 4,750/lot). Max profit ~77 (Rs 5,000/lot). Breakeven ~25,773.\nTarget spread 115 (~Nifty 25,880+). Stop spread 36 or snapshot back below 25,700. Time exit by 14:48-15:00; no weekend hold.\nAnalysis only, not trading advice.",
+ "trade": {
+  "trade_id": "2026-12-18-bcs-25700-25850",
+  "event": "open",
+  "strategy": "bull call spread (intraday)",
+  "expiry": "2026-12-22",
+  "legs": [
+   "BUY 25700 CE @ 161.25",
+   "SELL 25850 CE @ 88.2"
+  ],
+  "entry": 73.05,
+  "target": "115 (Nifty ~25,880)",
+  "stop": "36 or Nifty back below 25,700",
+  "conviction": 8,
+  "spot": 25763.55,
+  "now": 73.05
+ },
+ "created_at": "2026-12-18T11:19:08+05:30",
+ "id": "2026-12-18-111908-option_trade",
+ "symbols": [],
+ "notify": true
+}

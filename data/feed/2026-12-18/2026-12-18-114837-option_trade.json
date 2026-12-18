@@ -1,0 +1,16 @@
+{
+ "kind": "option_trade",
+ "title": "11:48: 77.1, holding",
+ "summary": "Spread 77.1 vs entry 73.05 (+263/lot). Calls written at 25,750-25,800 but puts still building behind; holding.",
+ "trade": {
+  "trade_id": "2026-12-18-bcs-25700-25850",
+  "event": "update",
+  "now": 77.1,
+  "spot": 25767.65
+ },
+ "created_at": "2026-12-18T11:48:37+05:30",
+ "id": "2026-12-18-114837-option_trade",
+ "body_md": "",
+ "symbols": [],
+ "notify": false
+}

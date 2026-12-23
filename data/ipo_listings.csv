@@ -19,3 +19,5 @@ listing_date,name,exchange,trading_symbol,instrument_key,open,high,low,close,vol
 2026-12-22,Alps Digital Devices,NSE,ADD,NSE_EQ|INE1XFU01025,118.0,123.9,117.0,123.9,1785600,upstox 30-minute candles,2026-12-22 19:29
 2026-12-22,Dasra Healthcare,NSE,DASRA,NSE_EQ|INE0XR701016,180.0,180.0,171.0,171.0,225600,upstox 30-minute candles,2026-12-22 19:29
 2026-12-22,Paptech Corp,BSE,PAPTECH,BSE_EQ|INE2WC201013,100.08,102.0,100.08,101.0,532800,upstox 30-minute candles,2026-12-22 19:29
+2026-12-23,Sillverton Industries,NSE,SILLVERTON,NSE_EQ|INE1C2101020,71.0,74.7,69.7,73.55,55238444,upstox 30-minute candles,2026-12-23 19:29
+2026-12-23,Svatantra Microfin,NSE,SVATANTRA,NSE_EQ|INE00MX01016,112.0,114.0,111.0,112.22,105907648,upstox 30-minute candles,2026-12-23 19:29

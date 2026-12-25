@@ -7,7 +7,7 @@ list_date,rank,symbol,segment,entry_style,entry_low,entry_high,t1,t2,warning_at_
 2026-12-24,114,CHOLAFIN,F&O,Candle at support,1700.1,1751.1,1803.64,1856.17,,Financial Services,Lagging,room under 6%,3,Waiting for entry,,,,,,,,,,,,Listed,2026-12-24
 2026-12-24,115,UNITDSPR,F&O,Candle at support,1236.0,1273.08,1311.27,1349.46,,Fast Moving Consumer Goods,Lagging,room under 6%,3,Waiting for entry,,,,,,,,,,,,Listed,2026-12-24
 2026-12-24,167,JUBLINGREA,Cash (non-F&O),Candle at support,556.95,573.66,590.87,608.08,,Chemicals,Improving,room under 6%,2,Waiting for entry,,,,,,,,,,,,Listed,2026-12-24
-2026-12-24,227,BAJAJ-AUTO,F&O,Candle at support,9967.0,10266.01,10573.99,10881.97,,Automobile and Auto Components,Improving,room under 6%,1,Waiting for entry,,,,,,,,,,,,Listed,2026-12-24
+2026-12-24,226,BAJAJ-AUTO,F&O,Candle at support,9967.0,10266.01,10573.99,10881.97,,Automobile and Auto Components,Improving,room under 6%,1,Waiting for entry,,,,,,,,,,,,Listed,2026-12-24
 2026-12-23,4,GALAPREC,Cash (non-F&O),Retest,1319.9,1359.5,1400.28,1441.07,,Unknown,No data,room under 6%,9,Running (T1 hit),2026-12-24,1360.1,2026-12-24,,,,,3.65,0.0,3.65,0.0,T1 hit (+3%),2026-12-24
 2026-12-23,9,CPPLUS,Cash (non-F&O),Retest,4418.6,4551.16,4687.69,4824.23,,Capital Goods,Improving,room under 6%,8,Running,2026-12-24,4445.0,,,,,,-1.15,-1.15,0.0,0.0,Bought,2026-12-24
 2026-12-23,11,ANTHEM,Midcap 150,Pullback,977.55,1006.88,1037.08,1067.29,,Healthcare,Improving,past T1,8,Waiting for entry,,,,,,,,,,,,Listed,2026-12-23

@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-24 18:48",
+  "generated_at_ist": "2026-12-25 18:48",
   "data_date": "2026-12-24",
   "method": "price action + volume only; no indicators; no stop-loss; support trades only (no breakouts), support read from weekly candles",
   "universe_source": "F&O: NSE fo_mktlots.csv; Nifty Midcap 150: https://nsearchives.nseindia.com/content/indices/ind_niftymidcap150list.csv; others: NSE sec_list.csv filtered to 20-day avg traded value >= Rs 50 cr",
@@ -20,7 +20,7 @@
     "pat_A_uptrend": 90,
     "pat_C_pullback": 32,
     "pat_D_retest": 39,
-    "pat_E_candle": 12,
+    "pat_E_candle": 11,
     "pat_F_room": 143,
     "pat_G_rel_strength": 121,
     "pat_W_weekly_reversal": 3,
@@ -62,7 +62,7 @@
   },
   "fno_ban": {
     "status": "ok",
-    "header": "Securities in Ban For Trade Date 24-DEC-2026:",
+    "header": "Securities in Ban For Trade Date 28-DEC-2026:",
     "symbols": [
       "AMBUJACEM",
       "BANDHANBNK",

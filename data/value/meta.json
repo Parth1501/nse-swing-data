@@ -1,14 +1,14 @@
 {
-  "generated_at_ist": "2026-12-18 19:46",
-  "data_date": "2026-12-18",
+  "generated_at_ist": "2026-12-25 19:46",
+  "data_date": "2026-12-25",
   "universe_source": [
     "https://nsearchives.nseindia.com/content/indices/ind_niftymidcap150list.csv",
     "https://nsearchives.nseindia.com/content/indices/ind_niftysmallcap250list.csv"
   ],
   "universe_count": 400,
-  "with_data": 397,
+  "with_data": 392,
   "in_size_band": 265,
-  "passed_count": 20,
+  "passed_count": 21,
   "shortlist_count": 15,
   "near_miss_count": 0,
   "thresholds": {

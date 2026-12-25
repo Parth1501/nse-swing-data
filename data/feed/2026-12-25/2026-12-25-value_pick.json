@@ -1,0 +1,23 @@
+{
+ "kind": "value_pick",
+ "id": "2026-12-25-value_pick",
+ "title": "Friday value pick: no clean stock this week (25 Dec 2026)",
+ "summary": "No value pick this week: all 12 shortlisted stocks (21 of 400 passed the screen) had a manipulation flag. Same 12 as last week.",
+ "body_md": "**Friday value pick, 25 Dec 2026** (long-term idea, not a swing trade)\n\n**No clean stock this week.**\n\n21 of 400 Midcap 150 + Smallcap 250 stocks passed the numbers screen. After skipping the last three picks (IndiaMART, Endurance, HBL Engineering), all 12 stocks checked had at least one manipulation flag.\n\nNo pick this week: every shortlisted stock had a manipulation flag, an unfinished check or a promoter score below 6.\n\n**Why each stock was ruled out**\n\n1. **FORCEMOT** (score 86): Live SEBI insider-trading examination (company disclosure, Feb 2026). [Source](https://nsearchives.nseindia.com/corporate/FORCEMOTORS_05022026155742_intimation_under_Regulation_30_13_.pdf)\n2. **BLS** (score 83): Ministry of External Affairs tender debarment (Oct 2025, later set aside); repeated trading-firm bulk deals. [Source](https://nsearchives.nseindia.com/corporate/BLS_11102025131404_Intimation_of_Order_of_MEA.pdf)\n3. **EMMVEE** (score 83): Customs penalty order incl. a director (Mar 2026). [Source](https://nsearchives.nseindia.com/corporate/EMMVEE_17032026115451_Regulation_30_stock_exchange_intimation_Custom_Order_17032026.pdf)\n4. **KPITTECH** (score 74): Promoter holding 38.6%, below 40%; Graviton in 10 bulk deals in a year. [Source](https://www.nseindia.com/api/corporate-share-holdings-master?index=equities&symbol=KPITTECH)\n5. **RAILTEL** (score 73): Exchange fines for board composition; Indian Railways related-party sales about 13% of revenue. [Source](https://nsearchives.nseindia.com/corporate/RAILTEL_27082026225752_Intimation_Penalty_Fine.pdf)\n6. **KPIL** (score 71): 31.5% of promoter holding pledged; promoter holding 33.6%, below 40%. [Source](https://www.screener.in/company/KPIL/consolidated/)\n7. **IKS** (score 70): SEEPZ SEZ and customs penalty orders on the company and a subsidiary (2025-26). [Source](https://nsearchives.nseindia.com/corporate/IKSSHEETAL_12032026201143_StockExch_12March2026_SEEPZOder.pdf)\n8. **RRKABEL** (score 69): Promoter holding fell 2.43 points in a year (61.76% to 59.33%). [Source](https://www.screener.in/company/RRKABEL/consolidated/)\n9. **HINDCOPPER** (score 69): Rs 929 cr Jharkhand mining demand (Feb 2026, stayed); repeated BSE/NSE board-composition fines; government holding down 6 points to 60.14% after the Aug 2026 OFS; long-term ASM Jan-Jun 2026. Bulk-deal check not completed. [Source](https://nsearchives.nseindia.com/corporate/HINDCOPPERMKD_13022026192903_Reg30_DemandNotice_DMO13thFeb2026.pdf)\n10. **KARURVYSYA** (score 68): RBI penalty Rs 8.3 lakh (Feb 2025); promoter encumbrance; promoter holding 2.07%. [Source](https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=59706)\n11. **OLECTRA** (score 66): CBI FIR naming promoter company MEIL (2024); Rs 300 cr undertaking backing a MEIL-group firm. [Source](https://www.business-standard.com/companies/news/cbi-fir-against-second-biggest-electoral-bond-buyer-megha-engineering-124041300486_1.html)\n12. **HUDCO** (score 64): NSE and BSE board-composition fines (Rs 11.7 lakh each, Jun-2026 quarter; Rs 5.4 lakh, Dec-2025 quarter); RBI penalty Rs 3.5 lakh (Sep 2024). [Source](https://nsearchives.nseindia.com/corporate/HUDCO_22102026120720_Board_Comments_on_Fine_by_SE_Signed.pdf)\n\nSame 12 stocks as last week; all flags carry over and are still inside their look-back windows. December-quarter shareholding patterns, due around 21 Jan, are the next likely change.\n\n_Research for your own analysis, not investment advice._",
+ "symbols": [
+  "FORCEMOT",
+  "BLS",
+  "EMMVEE",
+  "KPITTECH",
+  "RAILTEL",
+  "KPIL",
+  "IKS",
+  "RRKABEL",
+  "HINDCOPPER",
+  "KARURVYSYA",
+  "OLECTRA",
+  "HUDCO"
+ ],
+ "created_at": "2026-12-25T20:00:11+05:30",
+ "notify": true
+}

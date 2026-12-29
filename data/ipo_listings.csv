@@ -28,3 +28,4 @@ listing_date,name,exchange,trading_symbol,instrument_key,open,high,low,close,vol
 2026-12-24,Harit Industries,NSE,HARITIND,NSE_EQ|INE1OFO01027,114.0,114.0,108.3,109.0,3862800,upstox 30-minute candles,2026-12-24 19:30
 2026-12-28,Anjali Labtech,NSE,ANJALILAB,NSE_EQ|INE1L8901028,807.4,853.0,807.4,830.5,23787444,upstox 30-minute candles,2026-12-28 19:29
 2026-12-28,Apar Advertisers,BSE,APARADVT,BSE_EQ|INE24BT01017,80.0,84.0,80.0,80.36,950400,upstox 30-minute candles,2026-12-28 19:29
+2026-12-29,Neptune Holidays,BSE,NEP,BSE_EQ|INE17CN01012,72.0,74.2,72.0,74.0,990400,upstox 30-minute candles,2026-12-29 19:29

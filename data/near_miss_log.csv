@@ -1,276 +1,288 @@
 list_date,rank,symbol,segment,entry_style,entry_low,entry_high,t1,t2,warning_at_listing,sector,sector_tag,near_miss_reason,score,status,fill_date,fill_price,t1_date,t2_date,close_date,exit_price,return_pct,current_pct,max_dip_pct,max_rise_pct,days_held,last_event,last_event_date
+2026-12-30,12,ATHERENERG,F&O,Retest,2021.5,2082.14,2144.61,2207.07,ASM,Automobile and Auto Components,Improving,retest,7,Waiting for entry,,,,,,,,,,,,Listed,2026-12-30
+2026-12-30,15,HAL,F&O,Retest,5165.0,5319.95,5479.55,5639.15,,Capital Goods,Improving,retest,7,Waiting for entry,,,,,,,,,,,,Listed,2026-12-30
+2026-12-30,17,ENGINERSIN,Cash (non-F&O),Retest,323.65,333.36,343.36,353.36,,Construction,Improving,room under 6%,7,Waiting for entry,,,,,,,,,,,,Listed,2026-12-30
+2026-12-30,39,ASTRAMICRO,Cash (non-F&O),Retest,1835.0,1890.05,1946.75,2003.45,,Capital Goods,Improving,room under 6%,5,Waiting for entry,,,,,,,,,,,,Listed,2026-12-30
+2026-12-30,44,TEMPSENS,Cash (non-F&O),Retest,568.0,585.04,602.59,620.14,New listing,Unknown,No data,room under 6%,5,Waiting for entry,,,,,,,,,,,,Listed,2026-12-30
+2026-12-30,69,PHOENIXLTD,F&O,Candle at support,2169.8,2234.89,2301.94,2368.99,,Realty,Lagging,room under 6%,4,Waiting for entry,,,,,,,,,,,,Listed,2026-12-30
+2026-12-30,96,CMPDI,Cash (non-F&O),Retest,196.95,202.86,208.94,215.03,,Services,Lagging,retest,4,Waiting for entry,,,,,,,,,,,,Listed,2026-12-30
+2026-12-30,111,QUADFUTURE,Cash (non-F&O),Retest,448.5,461.95,475.81,489.67,,Unknown,No data,room under 6%,3,Waiting for entry,,,,,,,,,,,,Listed,2026-12-30
+2026-12-30,170,PAYTM,F&O,Candle at support,1558.8,1605.56,1653.73,1701.9,,Financial Services,Lagging,room under 6%,2,Waiting for entry,,,,,,,,,,,,Listed,2026-12-30
+2026-12-30,177,GRASIM,F&O,Candle at support,3006.2,3096.39,3189.28,3282.17,,Construction Materials,Lagging,room under 6%,2,Waiting for entry,,,,,,,,,,,,Listed,2026-12-30
+2026-12-30,219,NHPC,F&O,Candle at support,73.56,75.77,78.04,80.31,,Power,Lagging,room under 6%,1,Waiting for entry,,,,,,,,,,,,Listed,2026-12-30
+2026-12-30,396,LGEINDIA,Midcap 150,Candle at support,1599.0,1646.97,1696.38,1745.79,,Consumer Durables,Lagging,room under 6%,-1,Waiting for entry,,,,,,,,,,,,Listed,2026-12-30
 2026-12-29,11,ANTHEM,Midcap 150,Pullback,977.55,1006.88,1037.08,1067.29,,Healthcare,Improving,past T1,9,Waiting for entry,,,,,,,,,,,,Listed,2026-12-29
-2026-12-29,17,TIMETECHNO,Cash (non-F&O),Pullback,195.3,201.16,207.19,213.23,,Capital Goods,Improving,room under 6%,7,Waiting for entry,,,,,,,,,,,,Listed,2026-12-29
-2026-12-29,27,GALAPREC,Cash (non-F&O),Pullback,1319.9,1359.5,1400.28,1441.07,,Unknown,No data,past T1,6,Waiting for entry,,,,,,,,,,,,Listed,2026-12-29
-2026-12-29,51,JSWCEMENT,Cash (non-F&O),Pullback,120.0,123.6,127.31,131.02,,Construction Materials,Lagging,room under 6%,5,Waiting for entry,,,,,,,,,,,,Listed,2026-12-29
-2026-12-29,95,LODHA,F&O,Pullback,1147.5,1181.92,1217.38,1252.84,,Realty,Lagging,room under 6%,4,Waiting for entry,,,,,,,,,,,,Listed,2026-12-29
-2026-12-29,96,ABCAPITAL,F&O,Pullback,401.4,413.44,425.85,438.25,,Financial Services,Lagging,room under 6%,4,Waiting for entry,,,,,,,,,,,,Listed,2026-12-29
-2026-12-29,103,VBL,F&O,Pullback,408.4,420.65,433.27,445.89,,Fast Moving Consumer Goods,Lagging,room under 6%,4,Waiting for entry,,,,,,,,,,,,Listed,2026-12-29
-2026-12-29,104,SBIFUNDS,Cash (non-F&O),Pullback,497.3,512.22,527.59,542.95,New listing,Unknown,No data,room under 6%,4,Waiting for entry,,,,,,,,,,,,Listed,2026-12-29
-2026-12-29,105,ONGC,F&O,Candle at support,215.48,221.94,228.6,235.26,,Oil Gas & Consumable Fuels,Lagging,room under 6%,4,Waiting for entry,,,,,,,,,,,,Listed,2026-12-29
-2026-12-29,107,HUDCO,Midcap 150,Candle at support,141.81,146.06,150.45,154.83,Low volume,Financial Services,Lagging,past T1,4,Waiting for entry,,,,,,,,,,,,Listed,2026-12-29
-2026-12-29,111,SHAILY,Cash (non-F&O),Candle at support,3615.2,3723.66,3835.37,3947.08,,Consumer Durables,Lagging,room under 6%,3,Waiting for entry,,,,,,,,,,,,Listed,2026-12-29
-2026-12-29,113,M&M,F&O,Candle at support,3337.3,3437.42,3540.54,3643.66,,Automobile and Auto Components,Improving,room under 6%,3,Waiting for entry,,,,,,,,,,,,Listed,2026-12-29
-2026-12-29,118,CENTUM,Cash (non-F&O),Retest,4999.5,5149.49,5303.97,5458.45,,Capital Goods,Improving,retest,3,Waiting for entry,,,,,,,,,,,,Listed,2026-12-29
-2026-12-29,119,LALPATHLAB,Cash (non-F&O),Candle at support,1855.7,1911.37,1968.71,2026.05,,Healthcare,Improving,room under 6%,3,Waiting for entry,,,,,,,,,,,,Listed,2026-12-29
+2026-12-29,17,TIMETECHNO,Cash (non-F&O),Pullback,195.3,201.16,207.19,213.23,,Capital Goods,Improving,room under 6%,7,Running,2026-12-30,205.18,,,,,,-2.77,-2.77,0.0,0.0,Bought,2026-12-30
+2026-12-29,27,GALAPREC,Cash (non-F&O),Pullback,1319.9,1359.5,1400.28,1441.07,,Unknown,No data,past T1,6,Running,2026-12-30,1386.69,,,,,,-2.7,-2.7,0.0,0.0,Bought,2026-12-30
+2026-12-29,51,JSWCEMENT,Cash (non-F&O),Pullback,120.0,123.6,127.31,131.02,,Construction Materials,Lagging,room under 6%,5,Running,2026-12-30,124.05,,,,,,-1.37,-1.37,0.0,0.0,Bought,2026-12-30
+2026-12-29,95,LODHA,F&O,Pullback,1147.5,1181.92,1217.38,1252.84,,Realty,Lagging,room under 6%,4,Running (T1 hit),2026-12-30,1200.0,2026-12-30,,,,,1.67,0.0,1.67,0.0,T1 hit (+3%),2026-12-30
+2026-12-29,96,ABCAPITAL,F&O,Pullback,401.4,413.44,425.85,438.25,,Financial Services,Lagging,room under 6%,4,Running,2026-12-30,404.25,,,,,,-2.26,-2.26,0.0,0.0,Bought,2026-12-30
+2026-12-29,103,VBL,F&O,Pullback,408.4,420.65,433.27,445.89,,Fast Moving Consumer Goods,Lagging,room under 6%,4,Running,2026-12-30,417.2,,,,,,-1.71,-1.71,0.0,0.0,Bought,2026-12-30
+2026-12-29,104,SBIFUNDS,Cash (non-F&O),Pullback,497.3,512.22,527.59,542.95,New listing,Unknown,No data,room under 6%,4,Running,2026-12-30,498.7,,,,,,-1.0,-1.0,0.0,0.0,Bought,2026-12-30
+2026-12-29,105,ONGC,F&O,Candle at support,215.48,221.94,228.6,235.26,,Oil Gas & Consumable Fuels,Lagging,room under 6%,4,Running,2026-12-30,215.48,,,,,,1.89,0.0,1.89,0.0,Bought,2026-12-30
+2026-12-29,107,HUDCO,Midcap 150,Candle at support,141.81,146.06,150.45,154.83,Low volume,Financial Services,Lagging,past T1,4,Running,2026-12-30,148.98,,,,,,-0.91,-0.91,0.0,0.0,Bought,2026-12-30
+2026-12-29,111,SHAILY,Cash (non-F&O),Candle at support,3615.2,3723.66,3835.37,3947.08,,Consumer Durables,Lagging,room under 6%,3,Running,2026-12-30,3798.13,,,,,,0.15,0.0,0.15,0.0,Bought,2026-12-30
+2026-12-29,113,M&M,F&O,Candle at support,3337.3,3437.42,3540.54,3643.66,,Automobile and Auto Components,Improving,room under 6%,3,Running,2026-12-30,3455.3,,,,,,-1.52,-1.52,0.0,0.0,Bought,2026-12-30
+2026-12-29,118,CENTUM,Cash (non-F&O),Retest,4999.5,5149.49,5303.97,5458.45,,Capital Goods,Improving,retest,3,Running,2026-12-30,5151.7,,,,,,-0.77,-0.77,0.0,0.0,Bought,2026-12-30
+2026-12-29,119,LALPATHLAB,Cash (non-F&O),Candle at support,1855.7,1911.37,1968.71,2026.05,,Healthcare,Improving,room under 6%,3,Running,2026-12-30,1942.4,,,,,,1.14,0.0,1.14,0.0,Bought,2026-12-30
 2026-12-29,223,OLECTRA,Cash (non-F&O),Candle at support,866.6,892.6,919.38,946.15,,Automobile and Auto Components,Improving,past T1,2,Waiting for entry,,,,,,,,,,,,Listed,2026-12-29
-2026-12-28,7,CYIENT,Cash (non-F&O),Retest,1376.0,1417.28,1459.8,1502.32,,Information Technology,Lagging,room under 6%,11,Running,2026-12-29,1380.2,,,,,,0.88,0.0,0.88,0.0,Bought,2026-12-29
-2026-12-28,14,AXISBANK,F&O,Pullback,1391.0,1432.73,1475.71,1518.69,,Financial Services,Lagging,room under 6%,8,Running,2026-12-29,1396.3,,,,,,-0.1,-0.1,0.0,0.0,Bought,2026-12-29
+2026-12-28,7,CYIENT,Cash (non-F&O),Retest,1376.0,1417.28,1459.8,1502.32,,Information Technology,Lagging,room under 6%,11,Running,2026-12-29,1380.2,,,,,,2.9,-0.01,3.91,1.0,Bought,2026-12-29
+2026-12-28,14,AXISBANK,F&O,Pullback,1391.0,1432.73,1475.71,1518.69,,Financial Services,Lagging,room under 6%,8,Running,2026-12-29,1396.3,,,,,,-0.06,-0.72,1.2,1.0,Bought,2026-12-29
 2026-12-28,17,SYNCOMF,Cash (non-F&O),Retest,27.49,28.31,29.16,30.01,ASM,Unknown,No data,retest,7,Full win (T2),2026-12-29,28.62,2026-12-29,2026-12-29,2026-12-29,30.01,4.86,,0.0,12.54,0.0,T2 hit (+6%),2026-12-29
-2026-12-28,20,PETRONET,F&O,Retest,336.3,346.39,356.78,367.17,,Oil Gas & Consumable Fuels,Lagging,room under 6%,7,Running,2026-12-29,343.95,,,,,,-0.23,-0.23,0.0,0.0,Bought,2026-12-29
-2026-12-28,26,HEGAM,Cash (non-F&O),Pullback,317.4,326.92,336.73,346.54,,Capital Goods,Improving,past T1,6,Waiting for entry,,,,,,,,,,,,Listed,2026-12-28
-2026-12-28,29,ANGELONE,F&O,Pullback,360.45,371.26,382.4,393.54,,Financial Services,Lagging,room under 6%,6,Running (T1 hit),2026-12-29,378.69,2026-12-29,,,,,2.46,0.0,2.46,0.0,T1 hit (+3%),2026-12-29
-2026-12-28,32,TRENT,F&O,Pullback,3104.5,3197.64,3293.56,3389.49,,Consumer Services,Improving,room under 6%,6,Running,2026-12-29,3211.0,,,,,,1.65,0.0,1.65,0.0,Bought,2026-12-29
-2026-12-28,37,HEROMOTOCO,F&O,Pullback,5125.5,5279.27,5437.64,5596.02,,Automobile and Auto Components,Improving,room under 6%,6,Running,2026-12-29,5250.5,,,,,,0.2,0.0,0.2,0.0,Bought,2026-12-29
-2026-12-28,38,GRAPHITE,Cash (non-F&O),Pullback,770.7,793.82,817.64,841.45,,Capital Goods,Improving,room under 6%,6,Running,2026-12-29,778.95,,,,,,-1.18,-1.18,0.0,0.0,Bought,2026-12-29
-2026-12-28,40,FORCEMOT,F&O,Retest,26450.0,27243.5,28060.81,28878.11,,Automobile and Auto Components,Improving,retest,5,Running,2026-12-29,26605.0,,,,,,1.18,0.0,1.18,0.0,Bought,2026-12-29
-2026-12-28,46,360ONE,F&O,Retest,1236.2,1273.29,1311.48,1349.68,,Financial Services,Lagging,room under 6%,5,Running,2026-12-29,1265.5,,,,,,2.33,0.0,2.33,0.0,Bought,2026-12-29
-2026-12-28,50,ITC,F&O,Pullback,294.55,303.39,312.49,321.59,,Fast Moving Consumer Goods,Lagging,room under 6%,5,Running,2026-12-29,297.2,,,,,,0.29,0.0,0.29,0.0,Bought,2026-12-29
-2026-12-28,51,AEGISLOG,Cash (non-F&O),Retest,1528.7,1574.56,1621.8,1669.03,,Oil Gas & Consumable Fuels,Lagging,room under 6%,5,Running,2026-12-29,1542.0,,,,,,1.21,0.0,1.21,0.0,Bought,2026-12-29
-2026-12-28,232,TEJASNET,Cash (non-F&O),Candle at support,382.25,393.72,405.53,417.34,,Telecommunication,Lagging,past T1,1,Running,2026-12-29,400.45,,,,,,-0.29,-0.29,0.0,0.0,Bought,2026-12-29
-2026-12-24,4,LTTS,Midcap 150,Retest,4347.4,4477.82,4612.16,4746.49,,Information Technology,Lagging,room under 6%,9,Running,2026-12-28,4521.1,,,,,,-0.63,-1.38,1.16,1.0,Bought,2026-12-28
-2026-12-24,43,ZENTEC,Cash (non-F&O),Retest,1805.7,1859.87,1915.67,1971.46,,Capital Goods,Improving,room under 6%,5,Running,2026-12-28,1895.5,,,,,,-3.62,-3.85,0.0,1.0,Bought,2026-12-28
-2026-12-24,49,INDUSINDBK,F&O,Retest,1004.6,1034.74,1065.78,1096.82,,Financial Services,Lagging,room under 6%,5,Running,2026-12-28,1006.5,,,,,,-1.84,-1.84,0.57,1.0,Bought,2026-12-28
-2026-12-24,54,SWIGGY,F&O,Retest,201.3,207.34,213.56,219.78,,Consumer Services,Improving,retest,5,Running,2026-12-28,206.32,,,,,,0.62,0.0,2.65,1.0,Bought,2026-12-28
-2026-12-24,76,ASTRAMICRO,Cash (non-F&O),Candle at support,1726.0,1777.78,1831.11,1884.45,,Capital Goods,Improving,room under 6%,4,Running,2026-12-29,1813.34,,,,,,0.48,0.0,0.48,0.0,Bought,2026-12-29
-2026-12-24,114,CHOLAFIN,F&O,Candle at support,1700.1,1751.1,1803.64,1856.17,,Financial Services,Lagging,room under 6%,3,Running,2026-12-28,1748.0,,,,,,-0.03,-0.63,0.95,1.0,Bought,2026-12-28
-2026-12-24,115,UNITDSPR,F&O,Candle at support,1236.0,1273.08,1311.27,1349.46,,Fast Moving Consumer Goods,Lagging,room under 6%,3,Waiting for entry,,,,,,,,,,,,Listed,2026-12-24
-2026-12-24,167,JUBLINGREA,Cash (non-F&O),Candle at support,556.95,573.66,590.87,608.08,,Chemicals,Improving,room under 6%,2,Waiting for entry,,,,,,,,,,,,Listed,2026-12-24
-2026-12-24,226,BAJAJ-AUTO,F&O,Candle at support,9967.0,10266.01,10573.99,10881.97,,Automobile and Auto Components,Improving,room under 6%,1,Running,2026-12-28,10401.0,,,,,,0.35,-0.29,1.54,1.0,Bought,2026-12-28
+2026-12-28,20,PETRONET,F&O,Retest,336.3,346.39,356.78,367.17,,Oil Gas & Consumable Fuels,Lagging,room under 6%,7,Running,2026-12-29,343.95,,,,,,-2.57,-2.57,0.86,1.0,Bought,2026-12-29
+2026-12-28,26,HEGAM,Cash (non-F&O),Pullback,317.4,326.92,336.73,346.54,,Capital Goods,Improving,past T1,6,Running,2026-12-30,333.46,,,,,,-2.28,-2.28,0.0,0.0,Bought,2026-12-30
+2026-12-28,29,ANGELONE,F&O,Pullback,360.45,371.26,382.4,393.54,,Financial Services,Lagging,room under 6%,6,Running (T1 hit),2026-12-29,378.69,2026-12-29,,,,,-1.17,-1.17,3.01,1.0,T1 hit (+3%),2026-12-29
+2026-12-28,32,TRENT,F&O,Pullback,3104.5,3197.64,3293.56,3389.49,,Consumer Services,Improving,room under 6%,6,Running (T1 hit),2026-12-29,3211.0,2026-12-30,,,,,3.07,0.0,4.7,1.0,T1 hit (+3%),2026-12-30
+2026-12-28,37,HEROMOTOCO,F&O,Pullback,5125.5,5279.27,5437.64,5596.02,,Automobile and Auto Components,Improving,room under 6%,6,Running,2026-12-29,5250.5,,,,,,-0.81,-0.81,1.41,1.0,Bought,2026-12-29
+2026-12-28,38,GRAPHITE,Cash (non-F&O),Pullback,770.7,793.82,817.64,841.45,,Capital Goods,Improving,room under 6%,6,Running,2026-12-29,778.95,,,,,,-1.7,-3.65,0.0,1.0,Bought,2026-12-29
+2026-12-28,40,FORCEMOT,F&O,Retest,26450.0,27243.5,28060.81,28878.11,,Automobile and Auto Components,Improving,retest,5,Running,2026-12-29,26605.0,,,,,,-0.13,-0.39,1.45,1.0,Bought,2026-12-29
+2026-12-28,46,360ONE,F&O,Retest,1236.2,1273.29,1311.48,1349.68,,Financial Services,Lagging,room under 6%,5,Running (T1 hit),2026-12-29,1265.5,2026-12-30,,,,,-0.12,-0.12,3.78,1.0,T1 hit (+3%),2026-12-30
+2026-12-28,50,ITC,F&O,Pullback,294.55,303.39,312.49,321.59,,Fast Moving Consumer Goods,Lagging,room under 6%,5,Running,2026-12-29,297.2,,,,,,-1.38,-1.38,1.48,1.0,Bought,2026-12-29
+2026-12-28,51,AEGISLOG,Cash (non-F&O),Retest,1528.7,1574.56,1621.8,1669.03,,Oil Gas & Consumable Fuels,Lagging,room under 6%,5,Running (T1 hit),2026-12-29,1542.0,2026-12-30,,,,,4.97,0.0,5.9,1.0,T1 hit (+3%),2026-12-30
+2026-12-28,232,TEJASNET,Cash (non-F&O),Candle at support,382.25,393.72,405.53,417.34,,Telecommunication,Lagging,past T1,1,Running,2026-12-29,400.45,,,,,,-3.56,-3.86,0.0,1.0,Bought,2026-12-29
+2026-12-24,4,LTTS,Midcap 150,Retest,4347.4,4477.82,4612.16,4746.49,,Information Technology,Lagging,room under 6%,9,Running,2026-12-28,4521.1,,,,,,-1.57,-3.01,1.56,2.0,Bought,2026-12-28
+2026-12-24,43,ZENTEC,Cash (non-F&O),Retest,1805.7,1859.87,1915.67,1971.46,,Capital Goods,Improving,room under 6%,5,Running,2026-12-28,1895.5,,,,,,-6.46,-7.01,0.0,2.0,Bought,2026-12-28
+2026-12-24,49,INDUSINDBK,F&O,Retest,1004.6,1034.74,1065.78,1096.82,,Financial Services,Lagging,room under 6%,5,Running,2026-12-28,1006.5,,,,,,1.34,-2.07,1.34,2.0,Bought,2026-12-28
+2026-12-24,54,SWIGGY,F&O,Retest,201.3,207.34,213.56,219.78,,Consumer Services,Improving,retest,5,Running,2026-12-28,206.32,,,,,,-1.87,-3.52,3.46,2.0,Bought,2026-12-28
+2026-12-24,76,ASTRAMICRO,Cash (non-F&O),Candle at support,1726.0,1777.78,1831.11,1884.45,,Capital Goods,Improving,room under 6%,4,Full win (T2),2026-12-29,1813.34,2026-12-30,2026-12-30,2026-12-30,1884.45,3.92,,-0.05,4.25,1.0,T2 hit (+6%),2026-12-30
+2026-12-24,114,CHOLAFIN,F&O,Candle at support,1700.1,1751.1,1803.64,1856.17,,Financial Services,Lagging,room under 6%,3,Running,2026-12-28,1748.0,,,,,,-2.06,-3.68,0.95,2.0,Bought,2026-12-28
+2026-12-24,115,UNITDSPR,F&O,Candle at support,1236.0,1273.08,1311.27,1349.46,,Fast Moving Consumer Goods,Lagging,room under 6%,3,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-30
+2026-12-24,167,JUBLINGREA,Cash (non-F&O),Candle at support,556.95,573.66,590.87,608.08,,Chemicals,Improving,room under 6%,2,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-30
+2026-12-24,226,BAJAJ-AUTO,F&O,Candle at support,9967.0,10266.01,10573.99,10881.97,,Automobile and Auto Components,Improving,room under 6%,1,Running,2026-12-28,10401.0,,,,,,-0.01,-0.29,1.62,2.0,Bought,2026-12-28
 2026-12-23,4,GALAPREC,Cash (non-F&O),Retest,1319.9,1359.5,1400.28,1441.07,,Unknown,No data,room under 6%,9,Full win (T2),2026-12-24,1360.1,2026-12-24,2026-12-28,2026-12-28,1441.07,5.95,,0.0,12.86,4.0,T2 hit (+6%),2026-12-28
-2026-12-23,9,CPPLUS,Cash (non-F&O),Retest,4418.6,4551.16,4687.69,4824.23,,Capital Goods,Improving,room under 6%,8,Running,2026-12-24,4445.0,,,,,,-0.99,-2.38,0.56,5.0,Bought,2026-12-24
+2026-12-23,9,CPPLUS,Cash (non-F&O),Retest,4418.6,4551.16,4687.69,4824.23,,Capital Goods,Improving,room under 6%,8,Full win (T2),2026-12-24,4445.0,2026-12-30,2026-12-30,2026-12-30,4824.23,8.53,,-2.38,9.08,6.0,T2 hit (+6%),2026-12-30
 2026-12-23,11,ANTHEM,Midcap 150,Pullback,977.55,1006.88,1037.08,1067.29,,Healthcare,Improving,past T1,8,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-29
-2026-12-23,20,LT,F&O,Retest,4272.3,4400.47,4532.48,4664.5,,Construction,Improving,room under 6%,7,Running,2026-12-24,4285.8,,,,,,-2.31,-2.77,0.0,5.0,Bought,2026-12-24
+2026-12-23,20,LT,F&O,Retest,4272.3,4400.47,4532.48,4664.5,,Construction,Improving,room under 6%,7,Running,2026-12-24,4285.8,,,,,,-2.29,-2.77,0.0,6.0,Bought,2026-12-24
 2026-12-23,37,ENGINERSIN,Cash (non-F&O),Pullback,287.0,295.61,304.48,313.35,,Construction,Improving,past T1,6,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-29
-2026-12-23,46,APLLTD,Cash (non-F&O),Candle at support,1107.9,1141.14,1175.37,1209.61,,Unknown,No data,room under 6%,5,Running (T1 hit),2026-12-28,1163.96,2026-12-28,,,,,0.53,0.0,1.9,1.0,T1 hit (+3%),2026-12-28
-2026-12-23,64,RAYMONDLSL,Cash (non-F&O),Retest,578.6,595.96,613.84,631.72,,Textiles,Leading,retest,5,Running,2026-12-24,582.5,,,,,,-4.22,-4.72,0.0,5.0,Bought,2026-12-24
-2026-12-23,115,GRANULES,Cash (non-F&O),Retest,859.7,885.49,912.06,938.62,,Healthcare,Improving,room under 6%,4,Running,2026-12-24,862.0,,,,,,-0.66,-3.47,0.0,5.0,Bought,2026-12-24
-2026-12-23,116,SIEMENS,F&O,Retest,3752.9,3865.49,3981.45,4097.42,,Capital Goods,Improving,room under 6%,4,Running,2026-12-24,3777.0,,,,,,0.37,-2.04,0.61,5.0,Bought,2026-12-24
+2026-12-23,46,APLLTD,Cash (non-F&O),Candle at support,1107.9,1141.14,1175.37,1209.61,,Unknown,No data,room under 6%,5,Running (T1 hit),2026-12-28,1163.96,2026-12-28,,,,,-2.02,-2.57,1.9,2.0,T1 hit (+3%),2026-12-28
+2026-12-23,64,RAYMONDLSL,Cash (non-F&O),Retest,578.6,595.96,613.84,631.72,,Textiles,Leading,retest,5,Running,2026-12-24,582.5,,,,,,-9.97,-10.59,0.0,6.0,Bought,2026-12-24
+2026-12-23,115,GRANULES,Cash (non-F&O),Retest,859.7,885.49,912.06,938.62,,Healthcare,Improving,room under 6%,4,Running,2026-12-24,862.0,,,,,,-6.91,-8.11,0.0,6.0,Bought,2026-12-24
+2026-12-23,116,SIEMENS,F&O,Retest,3752.9,3865.49,3981.45,4097.42,,Capital Goods,Improving,room under 6%,4,Running,2026-12-24,3777.0,,,,,,-0.84,-2.04,0.71,6.0,Bought,2026-12-24
 2026-12-23,124,SHAILY,Cash (non-F&O),Candle at support,3487.7,3592.33,3700.1,3807.87,,Consumer Durables,Lagging,room under 6%,3,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-29
-2026-12-23,130,TMPV,F&O,Candle at support,251.5,259.05,266.82,274.59,,Automobile and Auto Components,Improving,room under 6%,3,Running,2026-12-24,251.9,,,,,,-1.83,-2.96,0.0,5.0,Bought,2026-12-24
-2026-12-23,173,UNOMINDA,F&O,Candle at support,1341.0,1381.23,1422.67,1464.1,,Automobile and Auto Components,Improving,room under 6%,2,Running (T1 hit),2026-12-24,1341.0,2026-12-29,,,,,5.15,-0.69,6.26,5.0,T1 hit (+3%),2026-12-29
+2026-12-23,130,TMPV,F&O,Candle at support,251.5,259.05,266.82,274.59,,Automobile and Auto Components,Improving,room under 6%,3,Running,2026-12-24,251.9,,,,,,-0.97,-4.35,0.0,6.0,Bought,2026-12-24
+2026-12-23,173,UNOMINDA,F&O,Candle at support,1341.0,1381.23,1422.67,1464.1,,Automobile and Auto Components,Improving,room under 6%,2,Running (T1 hit),2026-12-24,1341.0,2026-12-29,,,,,4.11,-0.69,7.15,6.0,T1 hit (+3%),2026-12-29
 2026-12-23,215,OLECTRA,Cash (non-F&O),Candle at support,866.6,892.6,919.38,946.15,,Automobile and Auto Components,Improving,past T1,2,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-29
-2026-12-23,231,GODREJPROP,F&O,Candle at support,1767.0,1820.01,1874.61,1929.21,,Realty,Improving,room under 6%,1,Running,2026-12-24,1809.2,,,,,,-3.66,-4.27,0.0,5.0,Bought,2026-12-24
-2026-12-22,30,RKFORGE,Cash (non-F&O),Retest,862.6,888.48,915.13,941.79,,Automobile and Auto Components,Improving,room under 6%,6,Running (T1 hit),2026-12-23,886.5,2026-12-28,,,,,3.01,-2.47,4.15,6.0,T1 hit (+3%),2026-12-28
-2026-12-22,34,ZYDUSLIFE,F&O,Candle at support,1266.6,1304.6,1343.74,1382.87,,Healthcare,Leading,room under 6%,6,Running,2026-12-23,1330.69,,,,,,-1.71,-3.81,0.28,6.0,Bought,2026-12-23
-2026-12-22,46,GOKEX,Cash (non-F&O),Retest,894.7,921.54,949.19,976.83,,Textiles,Leading,retest,5,Running,2026-12-23,918.0,,,,,,0.79,-0.92,2.17,6.0,Bought,2026-12-23
-2026-12-22,51,GMMPFAUDLR,Cash (non-F&O),Retest,1533.6,1579.61,1627.0,1674.38,,Unknown,No data,room under 6%,5,Running (T1 hit),2026-12-23,1570.9,2026-12-23,,,,,-3.75,-9.27,5.1,6.0,T1 hit (+3%),2026-12-23
-2026-12-22,55,BHEL,F&O,Retest,446.5,459.9,473.69,487.49,,Capital Goods,Improving,room under 6%,5,Running,2026-12-23,446.5,,,,,,1.68,-0.78,2.36,6.0,Bought,2026-12-23
+2026-12-23,231,GODREJPROP,F&O,Candle at support,1767.0,1820.01,1874.61,1929.21,,Realty,Improving,room under 6%,1,Running,2026-12-24,1809.2,,,,,,-2.63,-4.27,0.0,6.0,Bought,2026-12-24
+2026-12-22,30,RKFORGE,Cash (non-F&O),Retest,862.6,888.48,915.13,941.79,,Automobile and Auto Components,Improving,room under 6%,6,Running (T1 hit),2026-12-23,886.5,2026-12-28,,,,,-0.49,-2.47,4.15,7.0,T1 hit (+3%),2026-12-28
+2026-12-22,34,ZYDUSLIFE,F&O,Candle at support,1266.6,1304.6,1343.74,1382.87,,Healthcare,Leading,room under 6%,6,Running,2026-12-23,1330.69,,,,,,-1.82,-3.81,0.28,7.0,Bought,2026-12-23
+2026-12-22,46,GOKEX,Cash (non-F&O),Retest,894.7,921.54,949.19,976.83,,Textiles,Leading,retest,5,Running,2026-12-23,918.0,,,,,,-0.13,-0.97,2.17,7.0,Bought,2026-12-23
+2026-12-22,51,GMMPFAUDLR,Cash (non-F&O),Retest,1533.6,1579.61,1627.0,1674.38,,Unknown,No data,room under 6%,5,Running (T1 hit),2026-12-23,1570.9,2026-12-23,,,,,-7.86,-9.27,5.1,7.0,T1 hit (+3%),2026-12-23
+2026-12-22,55,BHEL,F&O,Retest,446.5,459.9,473.69,487.49,,Capital Goods,Improving,room under 6%,5,Running,2026-12-23,446.5,,,,,,-4.59,-4.59,2.36,7.0,Bought,2026-12-23
 2026-12-22,87,PRIVISCL,Cash (non-F&O),Candle at support,3785.3,3898.86,4015.82,4132.79,,Chemicals,Improving,past T1,4,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-28
-2026-12-22,108,LUPIN,F&O,Retest,2062.1,2123.96,2187.68,2251.4,,Healthcare,Leading,room under 6%,4,Running,2026-12-23,2132.0,,,,,,-0.43,-1.9,1.22,6.0,Bought,2026-12-23
-2026-12-22,110,PIDILITIND,F&O,Pullback,1533.0,1578.99,1626.36,1673.73,,Chemicals,Improving,room under 6%,4,Running,2026-12-23,1576.0,,,,,,1.25,-0.35,3.17,6.0,Bought,2026-12-23
-2026-12-22,113,NTPC,F&O,Pullback,312.35,321.72,331.37,341.02,,Power,Lagging,room under 6%,4,Running,2026-12-23,317.35,,,,,,-0.11,-1.5,1.58,6.0,Bought,2026-12-23
-2026-12-22,114,DIXON,F&O,Pullback,12222.0,12588.66,12966.32,13343.98,,Consumer Durables,Lagging,room under 6%,4,Running,2026-12-23,12605.0,,,,,,-3.85,-4.59,0.07,6.0,Bought,2026-12-23
-2026-12-22,115,RVNL,F&O,Candle at support,177.86,183.2,188.69,194.19,,Construction,Improving,room under 6%,4,Running,2026-12-23,180.5,,,,,,-0.39,-0.78,3.22,6.0,Bought,2026-12-23
-2026-12-22,184,UNIONBANK,F&O,Pullback,192.33,198.1,204.04,209.99,,Financial Services,Lagging,room under 6%,2,Running,2026-12-23,194.0,,,,,,1.05,-1.28,2.12,6.0,Bought,2026-12-23
-2026-12-21,7,PARAGMILK,Cash (non-F&O),Retest,376.95,388.26,399.91,411.55,,Unknown,No data,room under 6%,9,Running,2026-12-22,379.1,,,,,,-7.12,-10.31,0.0,7.0,Bought,2026-12-22
-2026-12-21,8,DHANBANK,Cash (non-F&O),Pullback,37.99,39.13,40.3,41.48,,Unknown,No data,past T1,9,Running (T1 hit),2026-12-23,39.91,2026-12-24,,,,,-3.28,-6.64,1.83,6.0,T1 hit (+3%),2026-12-24
-2026-12-21,13,MEDANTA,Midcap 150,Retest,1544.0,1590.32,1638.03,1685.74,,Healthcare,Leading,room under 6%,9,Running,2026-12-22,1568.6,,,,,,2.41,-1.84,2.96,7.0,Bought,2026-12-22
+2026-12-22,108,LUPIN,F&O,Retest,2062.1,2123.96,2187.68,2251.4,,Healthcare,Leading,room under 6%,4,Running,2026-12-23,2132.0,,,,,,1.18,-2.2,1.22,7.0,Bought,2026-12-23
+2026-12-22,110,PIDILITIND,F&O,Pullback,1533.0,1578.99,1626.36,1673.73,,Chemicals,Improving,room under 6%,4,Running,2026-12-23,1576.0,,,,,,0.06,-0.35,3.17,7.0,Bought,2026-12-23
+2026-12-22,113,NTPC,F&O,Pullback,312.35,321.72,331.37,341.02,,Power,Lagging,room under 6%,4,Running,2026-12-23,317.35,,,,,,-1.59,-2.32,1.58,7.0,Bought,2026-12-23
+2026-12-22,114,DIXON,F&O,Pullback,12222.0,12588.66,12966.32,13343.98,,Consumer Durables,Lagging,room under 6%,4,Running,2026-12-23,12605.0,,,,,,-9.56,-17.04,0.07,7.0,Bought,2026-12-23
+2026-12-22,115,RVNL,F&O,Candle at support,177.86,183.2,188.69,194.19,,Construction,Improving,room under 6%,4,Running,2026-12-23,180.5,,,,,,-4.29,-4.79,3.22,7.0,Bought,2026-12-23
+2026-12-22,184,UNIONBANK,F&O,Pullback,192.33,198.1,204.04,209.99,,Financial Services,Lagging,room under 6%,2,Running,2026-12-23,194.0,,,,,,2.3,-1.28,3.23,7.0,Bought,2026-12-23
+2026-12-21,7,PARAGMILK,Cash (non-F&O),Retest,376.95,388.26,399.91,411.55,,Unknown,No data,room under 6%,9,Running,2026-12-22,379.1,,,,,,-10.93,-11.63,0.0,8.0,Bought,2026-12-22
+2026-12-21,8,DHANBANK,Cash (non-F&O),Pullback,37.99,39.13,40.3,41.48,,Unknown,No data,past T1,9,Running (T1 hit),2026-12-23,39.91,2026-12-24,,,,,-7.94,-8.29,1.83,7.0,T1 hit (+3%),2026-12-24
+2026-12-21,13,MEDANTA,Midcap 150,Retest,1544.0,1590.32,1638.03,1685.74,,Healthcare,Leading,room under 6%,9,Running (T1 hit),2026-12-22,1568.6,2026-12-30,,,,,1.76,-1.84,4.9,8.0,T1 hit (+3%),2026-12-30
 2026-12-21,15,HPL,Cash (non-F&O),Pullback,278.6,286.96,295.57,304.18,ASM,Unknown,No data,past T1,8,Full win (T2),2026-12-22,292.7,2026-12-23,2026-12-23,2026-12-23,304.18,3.92,,-0.64,5.23,1.0,T2 hit (+6%),2026-12-23
-2026-12-21,20,BSE,F&O,Retest,4219.9,4346.5,4476.89,4607.29,,Financial Services,Lagging,room under 6%,7,Running,2026-12-22,4288.0,,,,,,-1.29,-3.3,1.19,7.0,Bought,2026-12-22
+2026-12-21,20,BSE,F&O,Retest,4219.9,4346.5,4476.89,4607.29,,Financial Services,Lagging,room under 6%,7,Running,2026-12-22,4288.0,,,,,,-7.51,-7.51,1.19,8.0,Bought,2026-12-22
 2026-12-21,21,AETHER,Cash (non-F&O),Pullback,1814.1,1868.52,1924.58,1980.63,,Chemicals,Improving,past T1,7,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-24
-2026-12-21,27,NAZARA,Cash (non-F&O),Pullback,363.25,374.15,385.37,396.6,,Media Entertainment & Publication,Lagging,room under 6%,7,Running,2026-12-22,381.63,,,,,,-2.47,-5.09,0.0,7.0,Bought,2026-12-22
-2026-12-21,28,NATCOPHARM,Cash (non-F&O),Retest,850.86,876.39,902.68,928.97,,Healthcare,Leading,room under 6%,7,Running,2026-12-22,854.5,,,,,,1.16,-0.46,5.21,7.0,Bought,2026-12-22
-2026-12-21,32,MANAKCOAT,Cash (non-F&O),Pullback,184.81,190.35,196.06,201.78,,Unknown,No data,past T1,6,Running,2026-12-22,194.16,,,,,,-32.48,-35.0,0.0,7.0,Bought,2026-12-22
-2026-12-21,35,BLS,Cash (non-F&O),Retest,282.7,291.18,299.92,308.65,,Consumer Services,Improving,room under 6%,6,Running,2026-12-22,290.0,,,,,,-4.66,-12.51,0.34,7.0,Bought,2026-12-22
-2026-12-21,38,DATAPATTNS,F&O,Retest,5000.0,5150.0,5304.5,5459.0,,Capital Goods,Improving,room under 6%,6,Running (T1 hit),2026-12-22,5191.0,2026-12-24,,,,,-2.25,-2.69,3.83,7.0,T1 hit (+3%),2026-12-24
+2026-12-21,27,NAZARA,Cash (non-F&O),Pullback,363.25,374.15,385.37,396.6,,Media Entertainment & Publication,Lagging,room under 6%,7,Running,2026-12-22,381.63,,,,,,-2.5,-6.77,0.0,8.0,Bought,2026-12-22
+2026-12-21,28,NATCOPHARM,Cash (non-F&O),Retest,850.86,876.39,902.68,928.97,,Healthcare,Leading,room under 6%,7,Running,2026-12-22,854.5,,,,,,-0.39,-1.11,5.21,8.0,Bought,2026-12-22
+2026-12-21,32,MANAKCOAT,Cash (non-F&O),Pullback,184.81,190.35,196.06,201.78,,Unknown,No data,past T1,6,Running,2026-12-22,194.16,,,,,,-34.5,-35.91,0.0,8.0,Bought,2026-12-22
+2026-12-21,35,BLS,Cash (non-F&O),Retest,282.7,291.18,299.92,308.65,,Consumer Services,Improving,room under 6%,6,Running,2026-12-22,290.0,,,,,,-5.96,-12.51,0.34,8.0,Bought,2026-12-22
+2026-12-21,38,DATAPATTNS,F&O,Retest,5000.0,5150.0,5304.5,5459.0,,Capital Goods,Improving,room under 6%,6,Running (T1 hit),2026-12-22,5191.0,2026-12-24,,,,,-2.84,-6.37,3.83,8.0,T1 hit (+3%),2026-12-24
 2026-12-21,47,BAJAJHCARE,Cash (non-F&O),Retest,458.0,471.74,485.89,500.04,ASM,Unknown,No data,room under 6%,5,Full win (T2),2026-12-22,458.0,2026-12-24,2026-12-29,2026-12-29,500.04,9.18,,0.0,24.39,7.0,T2 hit (+6%),2026-12-29
-2026-12-21,61,CIPLA,F&O,Retest,1491.2,1535.94,1582.01,1628.09,,Healthcare,Leading,room under 6%,5,Running,2026-12-22,1530.0,,,,,,-1.11,-1.54,2.25,7.0,Bought,2026-12-22
-2026-12-21,65,VIKRAMSOLR,Cash (non-F&O),Retest,146.0,150.38,154.89,159.4,,Capital Goods,Improving,retest,5,Running,2026-12-22,147.64,,,,,,-2.11,-5.17,0.92,7.0,Bought,2026-12-22
-2026-12-21,66,PAISALO,Cash (non-F&O),Pullback,71.41,73.55,75.76,77.97,ASM,Financial Services,Lagging,room under 6%,5,Running (T1 hit),2026-12-22,73.49,2026-12-24,,,,,-2.69,-8.89,4.1,7.0,T1 hit (+3%),2026-12-24
-2026-12-21,128,WAKEFIT,Cash (non-F&O),Retest,142.12,146.38,150.78,155.17,,Consumer Durables,Lagging,retest,3,Running (T1 hit),2026-12-22,144.96,2026-12-22,,,,,-3.27,-4.1,6.37,7.0,T1 hit (+3%),2026-12-22
+2026-12-21,61,CIPLA,F&O,Retest,1491.2,1535.94,1582.01,1628.09,,Healthcare,Leading,room under 6%,5,Running,2026-12-22,1530.0,,,,,,-1.08,-2.04,2.25,8.0,Bought,2026-12-22
+2026-12-21,65,VIKRAMSOLR,Cash (non-F&O),Retest,146.0,150.38,154.89,159.4,,Capital Goods,Improving,retest,5,Running,2026-12-22,147.64,,,,,,-5.04,-6.06,0.92,8.0,Bought,2026-12-22
+2026-12-21,66,PAISALO,Cash (non-F&O),Pullback,71.41,73.55,75.76,77.97,ASM,Financial Services,Lagging,room under 6%,5,Running (T1 hit),2026-12-22,73.49,2026-12-24,,,,,-3.59,-8.89,4.1,8.0,T1 hit (+3%),2026-12-24
+2026-12-21,128,WAKEFIT,Cash (non-F&O),Retest,142.12,146.38,150.78,155.17,,Consumer Durables,Lagging,retest,3,Running (T1 hit),2026-12-22,144.96,2026-12-22,,,,,-3.84,-6.39,6.37,8.0,T1 hit (+3%),2026-12-22
 2026-12-21,253,SWIGGY,F&O,Weekly reversal,174.2,179.43,184.81,190.19,,Consumer Services,Improving,past T1,2,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-24
-2026-12-18,12,PDSL,Cash (non-F&O),Retest,449.95,463.45,477.35,491.26,,Textiles,Leading,retest,7,Running,2026-12-21,460.8,,,,,,-3.87,-6.56,1.4,8.0,Bought,2026-12-21
-2026-12-18,22,JKCEMENT,Midcap 150,Pullback,4822.5,4967.18,5116.19,5265.21,Low volume,Construction Materials,Lagging,room under 6%,7,Running (T1 hit),2026-12-21,5010.0,2026-12-29,,,,,1.61,-2.4,2.3,8.0,T1 hit (+3%),2026-12-29
+2026-12-18,12,PDSL,Cash (non-F&O),Retest,449.95,463.45,477.35,491.26,,Textiles,Leading,retest,7,Running,2026-12-21,460.8,,,,,,-6.07,-7.06,1.4,9.0,Bought,2026-12-21
+2026-12-18,22,JKCEMENT,Midcap 150,Pullback,4822.5,4967.18,5116.19,5265.21,Low volume,Construction Materials,Lagging,room under 6%,7,Running (T1 hit),2026-12-21,5010.0,2026-12-29,,,,,0.13,-2.4,3.69,9.0,T1 hit (+3%),2026-12-29
 2026-12-18,24,NELCAST,Cash (non-F&O),Pullback,180.9,186.33,191.92,197.51,ASM,Unknown,No data,past T1,6,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-23
 2026-12-18,36,JAIBALAJI,Cash (non-F&O),Pullback,57.1,58.81,60.58,62.34,,Metals & Mining,Lagging,past T1,6,Full win (T2),2026-12-23,59.99,2026-12-23,2026-12-24,2026-12-24,62.34,3.92,,0.0,7.6,1.0,T2 hit (+6%),2026-12-24
-2026-12-18,39,MAZDOCK,F&O,Pullback,1791.1,1844.83,1900.18,1955.52,,Capital Goods,Improving,room under 6%,6,Running (T1 hit),2026-12-21,1852.0,2026-12-21,,,,,0.08,-1.34,3.79,8.0,T1 hit (+3%),2026-12-21
+2026-12-18,39,MAZDOCK,F&O,Pullback,1791.1,1844.83,1900.18,1955.52,,Capital Goods,Improving,room under 6%,6,Running (T1 hit),2026-12-21,1852.0,2026-12-21,,,,,1.32,-2.31,3.79,9.0,T1 hit (+3%),2026-12-21
 2026-12-18,85,ASTERDM,Midcap 150,Candle at support,802.8,826.88,851.69,876.5,,Healthcare,Leading,room under 6%,4,Full win (T2),2026-12-21,843.42,2026-12-21,2026-12-22,2026-12-22,876.5,3.92,,0.0,5.99,1.0,T2 hit (+6%),2026-12-22
-2026-12-18,97,DELHIVERY,F&O,Candle at support,471.95,486.11,500.69,515.28,,Services,Lagging,room under 6%,4,Running,2026-12-21,475.2,,,,,,-3.26,-4.98,0.0,8.0,Bought,2026-12-21
-2026-12-18,105,AJANTPHARM,Midcap 150,Candle at support,3243.4,3340.7,3440.92,3541.14,Low volume,Healthcare,Leading,room under 6%,4,Running,2026-12-21,3371.4,,,,,,-2.38,-3.3,0.0,8.0,Bought,2026-12-21
+2026-12-18,97,DELHIVERY,F&O,Candle at support,471.95,486.11,500.69,515.28,,Services,Lagging,room under 6%,4,Running,2026-12-21,475.2,,,,,,-2.85,-4.98,0.0,9.0,Bought,2026-12-21
+2026-12-18,105,AJANTPHARM,Midcap 150,Candle at support,3243.4,3340.7,3440.92,3541.14,Low volume,Healthcare,Leading,room under 6%,4,Running,2026-12-21,3371.4,,,,,,-1.32,-3.3,0.0,9.0,Bought,2026-12-21
 2026-12-18,107,SYMBIOTEC,Cash (non-F&O),Candle at support,1664.9,1714.85,1766.29,1817.74,New listing,Unknown,No data,room under 6%,3,Full win (T2),2026-12-21,1749.15,2026-12-24,2026-12-24,2026-12-24,1817.74,3.92,,-7.12,4.79,3.0,T2 hit (+6%),2026-12-24
-2026-12-18,108,INDIGO,F&O,Candle at support,5508.0,5673.24,5843.44,6013.63,,Services,Lagging,room under 6%,3,Running,2026-12-21,5527.0,,,,,,-4.11,-4.89,0.56,8.0,Bought,2026-12-21
-2026-12-18,231,TATASTEEL,F&O,Candle at support,160.06,164.86,169.81,174.75,,Metals & Mining,Lagging,room under 6%,2,Running,2026-12-21,163.0,,,,,,-3.1,-3.8,0.0,8.0,Bought,2026-12-21
-2026-12-18,236,CRISIL,Midcap 150,Weekly reversal,3855.0,3970.65,4089.77,4208.89,Low volume,Financial Services,Lagging,room under 6%,2,Running,2026-12-21,4008.0,,,,,,-3.53,-4.64,0.0,8.0,Bought,2026-12-21
-2026-12-18,265,JSL,Midcap 150,Candle at support,674.35,694.58,715.42,736.26,Low volume,Metals & Mining,Lagging,room under 6%,1,Running,2026-12-21,708.47,,,,,,-2.13,-2.71,0.87,8.0,Bought,2026-12-21
-2026-12-17,16,HIKAL,Cash (non-F&O),Retest,239.9,247.1,254.51,261.92,,Unknown,No data,room under 6%,7,Running,2026-12-18,241.7,,,,,,-4.22,-7.07,0.0,11.0,Bought,2026-12-18
+2026-12-18,108,INDIGO,F&O,Candle at support,5508.0,5673.24,5843.44,6013.63,,Services,Lagging,room under 6%,3,Running,2026-12-21,5527.0,,,,,,-2.97,-4.89,0.56,9.0,Bought,2026-12-21
+2026-12-18,231,TATASTEEL,F&O,Candle at support,160.06,164.86,169.81,174.75,,Metals & Mining,Lagging,room under 6%,2,Running,2026-12-21,163.0,,,,,,-4.87,-6.61,0.0,9.0,Bought,2026-12-21
+2026-12-18,236,CRISIL,Midcap 150,Weekly reversal,3855.0,3970.65,4089.77,4208.89,Low volume,Financial Services,Lagging,room under 6%,2,Running,2026-12-21,4008.0,,,,,,-5.39,-6.12,0.0,9.0,Bought,2026-12-21
+2026-12-18,265,JSL,Midcap 150,Candle at support,674.35,694.58,715.42,736.26,Low volume,Metals & Mining,Lagging,room under 6%,1,Running,2026-12-21,708.47,,,,,,-3.0,-3.31,0.87,9.0,Bought,2026-12-21
+2026-12-17,16,HIKAL,Cash (non-F&O),Retest,239.9,247.1,254.51,261.92,,Unknown,No data,room under 6%,7,Running,2026-12-18,241.7,,,,,,-9.08,-10.5,0.0,12.0,Bought,2026-12-18
 2026-12-17,17,ZENTEC,Cash (non-F&O),Retest,1805.7,1859.87,1915.67,1971.46,,Capital Goods,Improving,room under 6%,7,Full win (T2),2026-12-18,1857.0,2026-12-21,2026-12-23,2026-12-23,1971.46,6.16,,0.0,7.03,5.0,T2 hit (+6%),2026-12-23
 2026-12-17,33,SHAILY,Cash (non-F&O),Retest,3487.7,3592.33,3700.1,3807.87,,Consumer Durables,Lagging,room under 6%,6,Full win (T2),2026-12-18,3553.8,2026-12-18,2026-12-21,2026-12-21,3807.87,7.15,,0.0,11.01,3.0,T2 hit (+6%),2026-12-21
-2026-12-17,39,SHADOWFAX,Cash (non-F&O),Candle at support,302.35,311.42,320.76,330.11,,Services,Lagging,past T1,5,Running (T1 hit),2026-12-22,317.65,2026-12-23,,,,,1.45,-2.25,2.93,7.0,T1 hit (+3%),2026-12-23
+2026-12-17,39,SHADOWFAX,Cash (non-F&O),Candle at support,302.35,311.42,320.76,330.11,,Services,Lagging,past T1,5,Full win (T2),2026-12-22,317.65,2026-12-23,2026-12-30,2026-12-30,330.11,3.92,,-2.25,6.15,8.0,T2 hit (+6%),2026-12-30
 2026-12-17,40,COHANCE,Cash (non-F&O),Candle at support,514.9,530.35,546.26,562.17,,Healthcare,Improving,room under 6%,5,Full win (T2),2026-12-21,540.96,2026-12-21,2026-12-22,2026-12-22,562.17,3.92,,0.0,16.46,1.0,T2 hit (+6%),2026-12-22
-2026-12-17,41,DRREDDY,F&O,Pullback,1348.2,1388.65,1430.31,1471.96,,Healthcare,Improving,room under 6%,5,Running,2026-12-18,1393.0,,,,,,-2.51,-7.08,0.0,11.0,Bought,2026-12-18
-2026-12-17,48,ENRIN,F&O,Retest,3408.9,3511.17,3616.5,3721.84,,Capital Goods,Improving,room under 6%,5,Running,2026-12-18,3461.5,,,,,,-3.22,-4.94,1.28,11.0,Bought,2026-12-18
-2026-12-17,57,LENSKART,Midcap 150,Pullback,695.6,716.47,737.96,759.46,,Consumer Services,Improving,room under 6%,5,Running,2026-12-18,724.9,,,,,,-1.3,-3.99,0.61,11.0,Bought,2026-12-18
+2026-12-17,41,DRREDDY,F&O,Pullback,1348.2,1388.65,1430.31,1471.96,,Healthcare,Improving,room under 6%,5,Running,2026-12-18,1393.0,,,,,,-4.89,-7.08,0.0,12.0,Bought,2026-12-18
+2026-12-17,48,ENRIN,F&O,Retest,3408.9,3511.17,3616.5,3721.84,,Capital Goods,Improving,room under 6%,5,Running,2026-12-18,3461.5,,,,,,-4.44,-5.69,1.28,12.0,Bought,2026-12-18
+2026-12-17,57,LENSKART,Midcap 150,Pullback,695.6,716.47,737.96,759.46,,Consumer Services,Improving,room under 6%,5,Running (T1 hit),2026-12-18,724.9,2026-12-30,,,,,2.77,-3.99,2.77,12.0,T1 hit (+3%),2026-12-30
 2026-12-17,67,APLLTD,Cash (non-F&O),Candle at support,1002.0,1032.06,1063.02,1093.98,,Unknown,No data,room under 6%,4,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-22
 2026-12-17,108,GREAVESCOT,Cash (non-F&O),Candle at support,319.5,329.09,338.96,348.83,ASM,Capital Goods,Improving,past T1,3,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-22
-2026-12-17,109,SAILIFE,Cash (non-F&O),Candle at support,1954.8,2013.44,2073.85,2134.25,,Healthcare,Improving,past T1,3,Full win (T2),2026-12-21,2053.71,2026-12-21,2026-12-21,2026-12-21,2134.25,3.92,,0.0,10.24,0.0,T2 hit (+6%),2026-12-21
+2026-12-17,109,SAILIFE,Cash (non-F&O),Candle at support,1954.8,2013.44,2073.85,2134.25,,Healthcare,Improving,past T1,3,Full win (T2),2026-12-21,2053.71,2026-12-21,2026-12-21,2026-12-21,2134.25,3.92,,0.0,12.85,0.0,T2 hit (+6%),2026-12-21
 2026-12-17,111,GOKEX,Cash (non-F&O),Candle at support,860.0,885.8,912.37,938.95,,Textiles,Leading,room under 6%,3,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-22
-2026-12-17,117,GLAND,Cash (non-F&O),Candle at support,3171.0,3266.13,3364.11,3462.1,,Healthcare,Improving,room under 6%,3,Running (T1 hit),2026-12-18,3331.45,2026-12-23,,,,,-0.19,-2.99,2.64,11.0,T1 hit (+3%),2026-12-23
+2026-12-17,117,GLAND,Cash (non-F&O),Candle at support,3171.0,3266.13,3364.11,3462.1,,Healthcare,Improving,room under 6%,3,Running (T1 hit),2026-12-18,3331.45,2026-12-23,,,,,1.18,-2.99,3.06,12.0,T1 hit (+3%),2026-12-23
 2026-12-16,9,HUBTOWN,Cash (non-F&O),Candle at support,228.99,235.86,242.94,250.01,,Unknown,No data,room under 6%,8,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-21
 2026-12-16,10,SYNCOMF,Cash (non-F&O),Pullback,27.49,28.31,29.16,30.01,ASM,Unknown,No data,past T1,7,Full win (T2),2026-12-21,28.88,2026-12-21,2026-12-22,2026-12-22,30.01,3.91,,-1.28,12.88,1.0,T2 hit (+6%),2026-12-22
-2026-12-16,14,BANCOINDIA,Cash (non-F&O),Retest,731.55,753.5,776.1,798.71,,Automobile and Auto Components,Improving,retest,7,Running,2026-12-17,735.2,,,,,,-6.32,-7.91,0.0,12.0,Bought,2026-12-17
-2026-12-16,30,MANKIND,F&O,Retest,2716.5,2797.99,2881.93,2965.87,,Healthcare,Leading,room under 6%,5,Running,2026-12-17,2806.0,,,,,,0.78,-1.98,2.09,12.0,Bought,2026-12-17
-2026-12-16,48,TRIDENT,Cash (non-F&O),Retest,25.19,25.95,26.72,27.5,,Textiles,Leading,room under 6%,5,Running,2026-12-17,25.81,,,,,,-5.73,-6.51,2.17,12.0,Bought,2026-12-17
+2026-12-16,14,BANCOINDIA,Cash (non-F&O),Retest,731.55,753.5,776.1,798.71,,Automobile and Auto Components,Improving,retest,7,Running,2026-12-17,735.2,,,,,,-8.86,-10.0,0.0,13.0,Bought,2026-12-17
+2026-12-16,30,MANKIND,F&O,Retest,2716.5,2797.99,2881.93,2965.87,,Healthcare,Leading,room under 6%,5,Running,2026-12-17,2806.0,,,,,,-1.1,-1.98,2.09,13.0,Bought,2026-12-17
+2026-12-16,48,TRIDENT,Cash (non-F&O),Retest,25.19,25.95,26.72,27.5,,Textiles,Leading,room under 6%,5,Running,2026-12-17,25.81,,,,,,-7.9,-8.29,2.17,13.0,Bought,2026-12-17
 2026-12-16,74,HPL,Cash (non-F&O),Candle at support,235.13,242.18,249.45,256.71,ASM,Unknown,No data,past T1,4,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-21
-2026-12-16,75,HDFCAMC,F&O,Pullback,2575.8,2653.07,2732.67,2812.26,,Financial Services,Lagging,room under 6%,4,Running (T1 hit),2026-12-17,2689.9,2026-12-21,,,,,-0.7,-3.32,2.59,12.0,T1 hit (+3%),2026-12-21
-2026-12-16,80,COROMANDEL,F&O,Pullback,2019.9,2080.5,2142.91,2205.33,,Chemicals,Improving,room under 6%,4,Running,2026-12-17,2055.0,,,,,,0.04,-2.86,4.21,12.0,Bought,2026-12-17
+2026-12-16,75,HDFCAMC,F&O,Pullback,2575.8,2653.07,2732.67,2812.26,,Financial Services,Lagging,room under 6%,4,Running (T1 hit),2026-12-17,2689.9,2026-12-21,,,,,-1.89,-3.32,2.59,13.0,T1 hit (+3%),2026-12-21
+2026-12-16,80,COROMANDEL,F&O,Pullback,2019.9,2080.5,2142.91,2205.33,,Chemicals,Improving,room under 6%,4,Running,2026-12-17,2055.0,,,,,,-3.32,-4.52,4.21,13.0,Bought,2026-12-17
 2026-12-16,100,KIRLOSENG,Cash (non-F&O),Candle at support,1536.1,1582.18,1629.65,1677.11,,Capital Goods,Lagging,past T1,4,Full win (T2),2026-12-18,1613.82,2026-12-18,2026-12-21,2026-12-21,1677.11,3.92,,0.0,6.92,3.0,T2 hit (+6%),2026-12-21
-2026-12-16,119,LTF,F&O,Candle at support,257.45,265.17,273.13,281.08,,Financial Services,Lagging,room under 6%,3,Running,2026-12-17,265.6,,,,,,1.69,-3.99,1.83,12.0,Bought,2026-12-17
+2026-12-16,119,LTF,F&O,Candle at support,257.45,265.17,273.13,281.08,,Financial Services,Lagging,room under 6%,3,Running,2026-12-17,265.6,,,,,,-3.92,-4.65,1.98,13.0,Bought,2026-12-17
 2026-12-16,120,SWIGGY,F&O,Weekly reversal,174.2,179.43,184.81,190.19,,Consumer Services,Improving,past T1,3,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-21
-2026-12-16,168,WIPRO,F&O,Pullback,184.5,190.03,195.74,201.44,,Information Technology,Improving,room under 6%,2,Running,2026-12-17,185.9,,,,,,-1.46,-2.62,3.56,12.0,Bought,2026-12-17
+2026-12-16,168,WIPRO,F&O,Pullback,184.5,190.03,195.74,201.44,,Information Technology,Improving,room under 6%,2,Running,2026-12-17,185.9,,,,,,1.1,-2.62,3.56,13.0,Bought,2026-12-17
 2026-12-16,185,BLS,Cash (non-F&O),Candle at support,232.93,239.92,247.12,254.31,,Consumer Services,Improving,room under 6%,2,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-21
 2026-12-16,244,SBIFUNDS,Cash (non-F&O),Candle at support,497.3,512.22,527.59,542.95,New listing,Unknown,No data,room under 6%,1,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-21
-2026-12-16,245,MFSL,F&O,Candle at support,1353.3,1393.9,1435.72,1477.53,,Financial Services,Lagging,past T1,1,Running (T1 hit),2026-12-17,1421.78,2026-12-18,,,,,-1.11,-2.44,1.9,12.0,T1 hit (+3%),2026-12-18
-2026-12-16,246,IEX,Cash (non-F&O),Candle at support,107.9,111.14,114.47,117.81,,Financial Services,Lagging,room under 6%,1,Running,2026-12-17,111.0,,,,,,-4.35,-4.59,0.0,12.0,Bought,2026-12-17
+2026-12-16,245,MFSL,F&O,Candle at support,1353.3,1393.9,1435.72,1477.53,,Financial Services,Lagging,past T1,1,Running (T1 hit),2026-12-17,1421.78,2026-12-18,,,,,-0.32,-2.44,2.2,13.0,T1 hit (+3%),2026-12-18
+2026-12-16,246,IEX,Cash (non-F&O),Candle at support,107.9,111.14,114.47,117.81,,Financial Services,Lagging,room under 6%,1,Running,2026-12-17,111.0,,,,,,-6.06,-6.61,0.0,13.0,Bought,2026-12-17
 2026-12-15,6,CYIENT,Cash (non-F&O),Retest,1376.0,1417.28,1459.8,1502.32,,Information Technology,Improving,room under 6%,9,Full win (T2),2026-12-16,1412.4,2026-12-18,2026-12-22,2026-12-22,1502.32,6.37,,0.0,9.25,6.0,T2 hit (+6%),2026-12-22
 2026-12-15,12,NELCAST,Cash (non-F&O),Pullback,173.2,178.4,183.75,189.1,ASM,Unknown,No data,past T1,7,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-18
-2026-12-15,28,CARRARO,Cash (non-F&O),Retest,614.5,632.94,651.92,670.91,ASM,Unknown,No data,room under 6%,6,Running (T1 hit),2026-12-16,615.0,2026-12-24,,,,,2.2,-5.3,6.77,13.0,T1 hit (+3%),2026-12-24
-2026-12-15,32,BPCL,F&O,Pullback,288.05,296.69,305.59,314.49,,Oil Gas & Consumable Fuels,Lagging,room under 6%,6,Running,2026-12-16,299.5,,,,,,-2.07,-3.81,0.17,13.0,Bought,2026-12-16
-2026-12-15,48,DHOOTTRANS,Cash (non-F&O),Retest,1735.3,1787.36,1840.98,1894.6,New listing,Unknown,No data,room under 6%,5,Full win (T2),2026-12-16,1786.0,2026-12-17,2026-12-18,2026-12-18,1894.6,6.08,,0.0,8.62,2.0,T2 hit (+6%),2026-12-18
-2026-12-15,54,NAUKRI,F&O,Retest,1269.2,1307.28,1346.49,1385.71,,Consumer Services,Lagging,room under 6%,5,Running,2026-12-16,1296.0,,,,,,-12.55,-13.06,0.0,13.0,Bought,2026-12-16
-2026-12-15,85,IOC,F&O,Pullback,145.2,149.56,154.04,158.53,,Oil Gas & Consumable Fuels,Lagging,room under 6%,4,Running,2026-12-16,145.9,,,,,,0.75,-3.29,1.15,13.0,Bought,2026-12-16
+2026-12-15,28,CARRARO,Cash (non-F&O),Retest,614.5,632.94,651.92,670.91,ASM,Unknown,No data,room under 6%,6,Running (T1 hit),2026-12-16,615.0,2026-12-24,,,,,-0.88,-5.3,6.77,14.0,T1 hit (+3%),2026-12-24
+2026-12-15,32,BPCL,F&O,Pullback,288.05,296.69,305.59,314.49,,Oil Gas & Consumable Fuels,Lagging,room under 6%,6,Running,2026-12-16,299.5,,,,,,-1.17,-3.81,0.17,14.0,Bought,2026-12-16
+2026-12-15,48,DHOOTTRANS,Cash (non-F&O),Retest,1735.3,1787.36,1840.98,1894.6,New listing,Unknown,No data,room under 6%,5,Full win (T2),2026-12-16,1786.0,2026-12-17,2026-12-18,2026-12-18,1894.6,6.08,,0.0,9.49,2.0,T2 hit (+6%),2026-12-18
+2026-12-15,54,NAUKRI,F&O,Retest,1269.2,1307.28,1346.49,1385.71,,Consumer Services,Lagging,room under 6%,5,Running,2026-12-16,1296.0,,,,,,-12.3,-13.09,0.0,14.0,Bought,2026-12-16
+2026-12-15,85,IOC,F&O,Pullback,145.2,149.56,154.04,158.53,,Oil Gas & Consumable Fuels,Lagging,room under 6%,4,Running,2026-12-16,145.9,,,,,,0.46,-3.29,1.15,14.0,Bought,2026-12-16
 2026-12-15,93,LTFOODS,Cash (non-F&O),Pullback,400.05,412.05,424.41,436.77,,Fast Moving Consumer Goods,Improving,room under 6%,4,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-18
-2026-12-15,94,SUNDARMFIN,Midcap 150,Pullback,4078.7,4201.06,4327.09,4453.12,Low volume,Financial Services,Lagging,room under 6%,4,Running,2026-12-16,4197.5,,,,,,-2.78,-4.57,1.22,13.0,Bought,2026-12-16
-2026-12-15,106,TATACHEM,Cash (non-F&O),Retest,647.05,666.46,686.46,706.45,,Chemicals,Improving,room under 6%,3,Running,2026-12-16,672.0,,,,,,-6.3,-6.96,0.42,13.0,Bought,2026-12-16
-2026-12-15,110,NH,Midcap 150,Retest,2049.5,2110.99,2174.31,2237.64,Low volume,Healthcare,Improving,room under 6%,3,Running,2026-12-16,2057.0,,,,,,-6.71,-10.21,3.22,13.0,Bought,2026-12-16
+2026-12-15,94,SUNDARMFIN,Midcap 150,Pullback,4078.7,4201.06,4327.09,4453.12,Low volume,Financial Services,Lagging,room under 6%,4,Running,2026-12-16,4197.5,,,,,,-4.05,-4.57,1.22,14.0,Bought,2026-12-16
+2026-12-15,106,TATACHEM,Cash (non-F&O),Retest,647.05,666.46,686.46,706.45,,Chemicals,Improving,room under 6%,3,Running,2026-12-16,672.0,,,,,,-7.4,-7.89,0.42,14.0,Bought,2026-12-16
+2026-12-15,110,NH,Midcap 150,Retest,2049.5,2110.99,2174.31,2237.64,Low volume,Healthcare,Improving,room under 6%,3,Running,2026-12-16,2057.0,,,,,,-6.94,-10.21,3.22,14.0,Bought,2026-12-16
 2026-12-15,122,TENNIND,Cash (non-F&O),Retest,491.0,505.73,520.9,536.07,,Automobile and Auto Components,Improving,retest,3,Full win (T2),2026-12-16,494.9,2026-12-28,2026-12-28,2026-12-28,536.07,8.32,,-8.81,10.66,12.0,T2 hit (+6%),2026-12-28
-2026-12-14,8,TECHM,F&O,Retest,930.0,957.9,986.64,1015.37,,Information Technology,Improving,room under 6%,9,Running,2026-12-15,953.5,,,,,,-5.06,-7.27,1.17,14.0,Bought,2026-12-15
-2026-12-14,13,LTM,F&O,Retest,4419.5,4552.09,4688.65,4825.21,,Information Technology,Improving,room under 6%,9,Running,2026-12-15,4460.0,,,,,,-8.83,-9.25,0.39,14.0,Bought,2026-12-15
-2026-12-14,17,DIACABS,Cash (non-F&O),Retest,404.0,416.12,428.6,441.09,,Capital Goods,Lagging,room under 6%,7,Running (T1 hit),2026-12-15,417.0,2026-12-16,,,,,-4.47,-9.76,3.47,14.0,T1 hit (+3%),2026-12-16
-2026-12-14,23,BHARATFORG,F&O,Retest,1884.7,1941.24,1999.48,2057.72,,Automobile and Auto Components,Improving,room under 6%,7,Running,2026-12-15,1955.0,,,,,,-5.75,-6.39,1.27,14.0,Bought,2026-12-15
-2026-12-14,28,APOLLOTYRE,Cash (non-F&O),Retest,449.25,462.73,476.61,490.49,,Automobile and Auto Components,Improving,room under 6%,6,Running,2026-12-15,462.5,,,,,,-7.71,-8.54,0.0,14.0,Bought,2026-12-15
-2026-12-14,29,HBLENGINE,Cash (non-F&O),Pullback,726.35,748.14,770.58,793.03,,Capital Goods,Lagging,room under 6%,6,Running,2026-12-15,749.7,,,,,,-1.26,-6.1,0.0,14.0,Bought,2026-12-15
-2026-12-14,31,GVT&D,F&O,Pullback,4025.0,4145.75,4270.12,4394.49,,Capital Goods,Lagging,room under 6%,6,Running (T1 hit),2026-12-15,4100.0,2026-12-17,,,,,0.37,-2.13,5.73,14.0,T1 hit (+3%),2026-12-17
+2026-12-14,8,TECHM,F&O,Retest,930.0,957.9,986.64,1015.37,,Information Technology,Improving,room under 6%,9,Running,2026-12-15,953.5,,,,,,-4.94,-7.27,1.17,15.0,Bought,2026-12-15
+2026-12-14,13,LTM,F&O,Retest,4419.5,4552.09,4688.65,4825.21,,Information Technology,Improving,room under 6%,9,Running,2026-12-15,4460.0,,,,,,-8.07,-9.25,0.39,15.0,Bought,2026-12-15
+2026-12-14,17,DIACABS,Cash (non-F&O),Retest,404.0,416.12,428.6,441.09,,Capital Goods,Lagging,room under 6%,7,Running (T1 hit),2026-12-15,417.0,2026-12-16,,,,,-7.46,-9.76,3.47,15.0,T1 hit (+3%),2026-12-16
+2026-12-14,23,BHARATFORG,F&O,Retest,1884.7,1941.24,1999.48,2057.72,,Automobile and Auto Components,Improving,room under 6%,7,Running,2026-12-15,1955.0,,,,,,-9.46,-9.46,1.27,15.0,Bought,2026-12-15
+2026-12-14,28,APOLLOTYRE,Cash (non-F&O),Retest,449.25,462.73,476.61,490.49,,Automobile and Auto Components,Improving,room under 6%,6,Running,2026-12-15,462.5,,,,,,-8.12,-9.09,0.0,15.0,Bought,2026-12-15
+2026-12-14,29,HBLENGINE,Cash (non-F&O),Pullback,726.35,748.14,770.58,793.03,,Capital Goods,Lagging,room under 6%,6,Running,2026-12-15,749.7,,,,,,1.51,-6.1,1.51,15.0,Bought,2026-12-15
+2026-12-14,31,GVT&D,F&O,Pullback,4025.0,4145.75,4270.12,4394.49,,Capital Goods,Lagging,room under 6%,6,Running (T1 hit),2026-12-15,4100.0,2026-12-17,,,,,-5.98,-5.98,5.73,15.0,T1 hit (+3%),2026-12-17
 2026-12-14,35,ATHERENERG,F&O,Retest,2021.5,2082.14,2144.61,2207.07,ASM,Automobile and Auto Components,Improving,retest,5,Full win (T2),2026-12-15,2029.9,2026-12-17,2026-12-18,2026-12-18,2207.07,8.73,,-0.13,11.03,3.0,T2 hit (+6%),2026-12-18
-2026-12-14,36,MOTILALOFS,F&O,Retest,1277.8,1316.13,1355.62,1395.1,,Financial Services,Lagging,room under 6%,5,Running,2026-12-15,1311.0,,,,,,1.07,-5.65,1.24,14.0,Bought,2026-12-15
-2026-12-14,45,PWL,Cash (non-F&O),Retest,144.9,149.25,153.72,158.2,,Consumer Services,Lagging,retest,5,Running,2026-12-15,146.1,,,,,,-2.98,-6.12,1.85,14.0,Bought,2026-12-15
-2026-12-14,54,EICHERMOT,F&O,Retest,8230.0,8476.9,8731.21,8985.51,,Automobile and Auto Components,Improving,retest,5,Running,2026-12-15,8300.0,,,,,,1.2,-0.46,2.77,14.0,Bought,2026-12-15
+2026-12-14,36,MOTILALOFS,F&O,Retest,1277.8,1316.13,1355.62,1395.1,,Financial Services,Lagging,room under 6%,5,Running (T1 hit),2026-12-15,1311.0,2026-12-30,,,,,1.07,-5.65,3.65,15.0,T1 hit (+3%),2026-12-30
+2026-12-14,45,PWL,Cash (non-F&O),Retest,144.9,149.25,153.72,158.2,,Consumer Services,Lagging,retest,5,Running,2026-12-15,146.1,,,,,,-2.67,-6.12,2.06,15.0,Bought,2026-12-15
+2026-12-14,54,EICHERMOT,F&O,Retest,8230.0,8476.9,8731.21,8985.51,,Automobile and Auto Components,Improving,retest,5,Running,2026-12-15,8300.0,,,,,,0.75,-0.46,2.77,15.0,Bought,2026-12-15
 2026-12-14,55,NATCOPHARM,Cash (non-F&O),Pullback,794.5,818.34,842.89,867.44,,Healthcare,Improving,room under 6%,5,Full win (T2),2026-12-15,834.71,2026-12-17,2026-12-18,2026-12-18,867.44,3.92,,-2.15,7.94,3.0,T2 hit (+6%),2026-12-18
-2026-12-14,75,SOUTHBANK,Cash (non-F&O),Pullback,54.18,55.81,57.48,59.15,,Financial Services,Lagging,room under 6%,4,Running,2026-12-15,55.65,,,,,,-14.25,-17.3,1.71,14.0,Bought,2026-12-15
-2026-12-14,93,OLAELEC,Cash (non-F&O),Weekly reversal,29.18,30.06,30.96,31.86,,Automobile and Auto Components,Improving,past T1,4,Running (T1 hit),2026-12-15,30.66,2026-12-16,,,,,-5.68,-9.33,2.84,14.0,T1 hit (+3%),2026-12-16
-2026-12-14,119,BDL,F&O,Retest,1141.8,1176.05,1211.34,1246.62,,Capital Goods,Lagging,retest,3,Running,2026-12-15,1144.5,,,,,,-6.18,-6.51,0.9,14.0,Bought,2026-12-15
-2026-12-14,120,HSCL,Cash (non-F&O),Retest,586.45,604.04,622.16,640.29,,Chemicals,Improving,retest,3,Running,2026-12-15,602.9,,,,,,-7.78,-10.09,0.0,14.0,Bought,2026-12-15
-2026-12-11,14,TFCILTD,Cash (non-F&O),Retest,161.95,166.81,171.81,176.82,ASM,Unknown,No data,room under 6%,8,Running (T1 hit),2026-12-14,165.64,2026-12-15,,,,,-6.03,-13.25,5.04,15.0,T1 hit (+3%),2026-12-15
+2026-12-14,75,SOUTHBANK,Cash (non-F&O),Pullback,54.18,55.81,57.48,59.15,,Financial Services,Lagging,room under 6%,4,Running,2026-12-15,55.65,,,,,,-16.35,-17.3,1.71,15.0,Bought,2026-12-15
+2026-12-14,93,OLAELEC,Cash (non-F&O),Weekly reversal,29.18,30.06,30.96,31.86,,Automobile and Auto Components,Improving,past T1,4,Running (T1 hit),2026-12-15,30.66,2026-12-16,,,,,-11.15,-11.87,2.84,15.0,T1 hit (+3%),2026-12-16
+2026-12-14,119,BDL,F&O,Retest,1141.8,1176.05,1211.34,1246.62,,Capital Goods,Lagging,retest,3,Running,2026-12-15,1144.5,,,,,,-5.92,-9.38,0.9,15.0,Bought,2026-12-15
+2026-12-14,120,HSCL,Cash (non-F&O),Retest,586.45,604.04,622.16,640.29,,Chemicals,Improving,retest,3,Running,2026-12-15,602.9,,,,,,-10.81,-11.91,0.0,15.0,Bought,2026-12-15
+2026-12-11,14,TFCILTD,Cash (non-F&O),Retest,161.95,166.81,171.81,176.82,ASM,Unknown,No data,room under 6%,8,Running (T1 hit),2026-12-14,165.64,2026-12-15,,,,,-24.61,-24.82,5.04,16.0,T1 hit (+3%),2026-12-15
 2026-12-11,15,SYNCOMF,Cash (non-F&O),Retest,27.49,28.31,29.16,30.01,ASM,Unknown,No data,retest,7,Full win (T2),2026-12-14,27.86,2026-12-15,2026-12-16,2026-12-16,30.01,7.72,,-1.29,17.01,2.0,T2 hit (+6%),2026-12-16
-2026-12-11,20,INFY,F&O,Pullback,1198.8,1234.76,1271.81,1308.85,,Information Technology,Improving,room under 6%,7,Running,2026-12-14,1198.8,,,,,,-9.2,-10.15,0.0,15.0,Bought,2026-12-14
-2026-12-11,21,KFINTECH,F&O,Retest,982.5,1011.98,1042.33,1072.69,,Financial Services,Lagging,room under 6%,7,Running,2026-12-14,985.4,,,,,,0.57,-2.97,3.79,15.0,Bought,2026-12-14
+2026-12-11,20,INFY,F&O,Pullback,1198.8,1234.76,1271.81,1308.85,,Information Technology,Improving,room under 6%,7,Running,2026-12-14,1198.8,,,,,,-9.24,-10.15,0.0,16.0,Bought,2026-12-14
+2026-12-11,21,KFINTECH,F&O,Retest,982.5,1011.98,1042.33,1072.69,,Financial Services,Lagging,room under 6%,7,Running,2026-12-14,985.4,,,,,,1.5,-2.97,3.79,16.0,Bought,2026-12-14
 2026-12-11,23,LTTS,Midcap 150,Pullback,4347.4,4477.82,4612.16,4746.49,,Information Technology,Improving,room under 6%,6,Full win (T2),2026-12-14,4454.0,2026-12-22,2026-12-23,2026-12-23,4746.49,6.57,,-1.41,7.05,9.0,T2 hit (+6%),2026-12-23
-2026-12-11,25,INDHOTEL,F&O,Retest,894.9,921.75,949.4,977.05,,Consumer Services,Improving,room under 6%,6,Running,2026-12-14,920.25,,,,,,-1.01,-11.0,0.04,15.0,Bought,2026-12-14
-2026-12-11,34,JSWSTEEL,F&O,Pullback,1283.5,1322.01,1361.67,1401.33,,Metals & Mining,Lagging,room under 6%,6,Running,2026-12-14,1313.0,,,,,,0.45,-1.51,1.14,15.0,Bought,2026-12-14
-2026-12-11,47,BEML,Cash (non-F&O),Retest,2275.75,2344.02,2414.34,2484.66,,Capital Goods,Lagging,retest,5,Running (T1 hit),2026-12-14,2366.2,2026-12-16,,,,,2.37,-4.65,4.3,15.0,T1 hit (+3%),2026-12-16
+2026-12-11,25,INDHOTEL,F&O,Retest,894.9,921.75,949.4,977.05,,Consumer Services,Improving,room under 6%,6,Running,2026-12-14,920.25,,,,,,-1.44,-11.0,1.17,16.0,Bought,2026-12-14
+2026-12-11,34,JSWSTEEL,F&O,Pullback,1283.5,1322.01,1361.67,1401.33,,Metals & Mining,Lagging,room under 6%,6,Running,2026-12-14,1313.0,,,,,,-2.0,-2.0,1.14,16.0,Bought,2026-12-14
+2026-12-11,47,BEML,Cash (non-F&O),Retest,2275.75,2344.02,2414.34,2484.66,,Capital Goods,Lagging,retest,5,Running (T1 hit),2026-12-14,2366.2,2026-12-16,,,,,1.24,-4.65,4.3,16.0,T1 hit (+3%),2026-12-16
 2026-12-11,50,HONASA,Cash (non-F&O),Retest,509.8,525.09,540.85,556.6,,Fast Moving Consumer Goods,Improving,room under 6%,5,Full win (T2),2026-12-14,529.0,2026-12-16,2026-12-17,2026-12-17,556.6,5.22,,-1.21,10.43,3.0,T2 hit (+6%),2026-12-17
-2026-12-11,51,MANIPALHOS,Cash (non-F&O),Retest,769.75,792.84,816.63,840.41,New listing,Unknown,No data,room under 6%,5,Running,2026-12-14,794.0,,,,,,0.35,-4.02,2.49,15.0,Bought,2026-12-14
+2026-12-11,51,MANIPALHOS,Cash (non-F&O),Retest,769.75,792.84,816.63,840.41,New listing,Unknown,No data,room under 6%,5,Running,2026-12-14,794.0,,,,,,-1.28,-4.02,2.49,16.0,Bought,2026-12-14
 2026-12-11,59,GREAVESCOT,Cash (non-F&O),Candle at support,319.5,329.09,338.96,348.83,ASM,Capital Goods,Lagging,past T1,4,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-16
 2026-12-11,72,BANCOINDIA,Cash (non-F&O),Candle at support,693.6,714.41,735.84,757.27,,Automobile and Auto Components,Improving,room under 6%,4,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-16
 2026-12-11,76,BOSCHLTD,F&O,Candle at support,52475.0,54049.25,55670.73,57292.21,,Automobile and Auto Components,Improving,past T1,4,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-16
-2026-12-11,89,CHOICEIN,Cash (non-F&O),Retest,765.15,788.1,811.75,835.39,,Financial Services,Lagging,room under 6%,4,Running,2026-12-14,771.0,,,,,,-5.2,-5.99,4.41,15.0,Bought,2026-12-14
-2026-12-11,98,MAHABANK,F&O,Candle at support,94.5,97.34,100.26,103.18,,Financial Services,Lagging,past T1,3,Running,2026-12-16,99.29,,,,,,-13.23,-15.09,0.0,13.0,Bought,2026-12-16
+2026-12-11,89,CHOICEIN,Cash (non-F&O),Retest,765.15,788.1,811.75,835.39,,Financial Services,Lagging,room under 6%,4,Running,2026-12-14,771.0,,,,,,-5.54,-7.3,4.41,16.0,Bought,2026-12-14
+2026-12-11,98,MAHABANK,F&O,Candle at support,94.5,97.34,100.26,103.18,,Financial Services,Lagging,past T1,3,Running,2026-12-16,99.29,,,,,,-11.87,-15.09,0.0,14.0,Bought,2026-12-16
 2026-12-11,108,SWIGGY,F&O,Weekly reversal,174.2,179.43,184.81,190.19,,Consumer Services,Improving,past T1,3,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-16
 2026-12-11,243,VIKRAMSOLR,Cash (non-F&O),Candle at support,146.0,150.38,154.89,159.4,,Capital Goods,Lagging,past T1,1,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-16
 2026-12-10,17,ENGINERSIN,Cash (non-F&O),Pullback,287.0,295.61,304.48,313.35,,Construction,Lagging,past T1,7,Full win (T2),2026-12-15,301.52,2026-12-16,2026-12-21,2026-12-21,313.35,3.92,,-1.98,15.22,6.0,T2 hit (+6%),2026-12-21
 2026-12-10,21,CYIENT,Cash (non-F&O),Pullback,1317.7,1357.23,1397.95,1438.66,,Information Technology,Improving,past T1,6,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-15
-2026-12-10,23,GROWW,Midcap 150,Pullback,227.2,234.02,241.04,248.06,,Financial Services,Lagging,room under 6%,6,Running (T1 hit),2026-12-11,234.0,2026-12-18,,,,,4.83,-1.58,5.83,18.0,T1 hit (+3%),2026-12-18
+2026-12-10,23,GROWW,Midcap 150,Pullback,227.2,234.02,241.04,248.06,,Financial Services,Lagging,room under 6%,6,Full win (T2),2026-12-11,234.0,2026-12-18,2026-12-30,2026-12-30,248.06,6.01,,-1.58,8.5,19.0,T2 hit (+6%),2026-12-30
 2026-12-10,63,CARRARO,Cash (non-F&O),Weekly reversal,452.8,466.38,480.38,494.37,ASM,Unknown,No data,past T1,4,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-15
-2026-12-10,66,CENTRALBK,Cash (non-F&O),Candle at support,32.4,33.37,34.37,35.37,,Financial Services,Lagging,room under 6%,4,Running (T1 hit),2026-12-14,34.04,2026-12-15,,,,,-7.02,-8.75,2.23,15.0,T1 hit (+3%),2026-12-15
+2026-12-10,66,CENTRALBK,Cash (non-F&O),Candle at support,32.4,33.37,34.37,35.37,,Financial Services,Lagging,room under 6%,4,Running (T1 hit),2026-12-14,34.04,2026-12-15,,,,,-7.78,-8.75,2.23,16.0,T1 hit (+3%),2026-12-15
 2026-12-10,81,CMPDI,Cash (non-F&O),Retest,196.95,202.86,208.94,215.03,,Services,Improving,retest,4,Full win (T2),2026-12-11,197.6,2026-12-15,2026-12-17,2026-12-17,215.03,8.82,,-3.18,15.23,6.0,T2 hit (+6%),2026-12-17
-2026-12-10,96,BEL,F&O,Retest,416.35,428.84,441.71,454.57,,Capital Goods,Improving,room under 6%,3,Running,2026-12-11,417.45,,,,,,-4.18,-4.7,3.21,18.0,Bought,2026-12-11
-2026-12-10,100,VESUVIUS,Cash (non-F&O),Candle at support,356.13,366.81,377.82,388.82,,Capital Goods,Improving,room under 6%,3,Running,2026-12-11,360.55,,,,,,-2.16,-3.2,1.51,18.0,Bought,2026-12-11
+2026-12-10,96,BEL,F&O,Retest,416.35,428.84,441.71,454.57,,Capital Goods,Improving,room under 6%,3,Running,2026-12-11,417.45,,,,,,-3.89,-5.33,3.21,19.0,Bought,2026-12-11
+2026-12-10,100,VESUVIUS,Cash (non-F&O),Candle at support,356.13,366.81,377.82,388.82,,Capital Goods,Improving,room under 6%,3,Running,2026-12-11,360.55,,,,,,-2.79,-3.2,1.51,19.0,Bought,2026-12-11
 2026-12-09,2,HUBTOWN,Cash (non-F&O),Retest,228.99,235.86,242.94,250.01,,Unknown,No data,retest,11,Full win (T2),2026-12-10,235.8,2026-12-14,2026-12-16,2026-12-16,250.01,6.03,,-1.16,21.35,6.0,T2 hit (+6%),2026-12-16
-2026-12-09,6,INDGN,Cash (non-F&O),Retest,681.7,702.15,723.22,744.28,,Healthcare,Leading,room under 6%,9,Running (T1 hit),2026-12-10,690.0,2026-12-18,,,,,4.97,-1.93,6.2,19.0,T1 hit (+3%),2026-12-18
+2026-12-09,6,INDGN,Cash (non-F&O),Retest,681.7,702.15,723.22,744.28,,Healthcare,Leading,room under 6%,9,Running (T1 hit),2026-12-10,690.0,2026-12-18,,,,,3.07,-1.93,6.46,20.0,T1 hit (+3%),2026-12-18
 2026-12-09,15,ASTRAMICRO,Cash (non-F&O),Retest,1726.0,1777.78,1831.11,1884.45,,Capital Goods,Improving,room under 6%,7,Full win (T2),2026-12-10,1785.0,2026-12-24,2026-12-24,2026-12-24,1884.45,5.57,,-4.69,9.33,14.0,T2 hit (+6%),2026-12-24
-2026-12-09,88,JYOTICNC,Cash (non-F&O),Candle at support,1110.2,1143.51,1177.81,1212.12,,Capital Goods,Improving,past T1,3,Running (T1 hit),2026-12-10,1166.38,2026-12-11,,,,,1.51,-4.05,3.4,19.0,T1 hit (+3%),2026-12-11
+2026-12-09,88,JYOTICNC,Cash (non-F&O),Candle at support,1110.2,1143.51,1177.81,1212.12,,Capital Goods,Improving,past T1,3,Full win (T2),2026-12-10,1166.38,2026-12-11,2026-12-30,2026-12-30,1212.12,3.92,,-4.05,4.81,20.0,T2 hit (+6%),2026-12-30
 2026-12-09,89,WIPRO,F&O,Candle at support,184.5,190.03,195.74,201.44,,Information Technology,Improving,room under 6%,3,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-14
 2026-12-09,108,OLAELEC,Cash (non-F&O),Weekly reversal,29.18,30.06,30.96,31.86,,Automobile and Auto Components,Improving,past T1,3,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-14
 2026-12-09,175,SAKSOFT,Cash (non-F&O),Candle at support,115.2,118.66,122.22,125.78,ASM,Unknown,No data,past T1,2,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-14
 2026-12-09,194,NAUKRI,F&O,Candle at support,1180.3,1215.71,1252.18,1288.65,,Consumer Services,Improving,room under 6%,2,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-14
-2026-12-09,204,DMART,F&O,Candle at support,3400.0,3502.0,3607.06,3712.12,,Consumer Services,Improving,room under 6%,2,Running (T1 hit),2026-12-10,3572.04,2026-12-14,,,,,-4.55,-5.01,1.06,19.0,T1 hit (+3%),2026-12-14
-2026-12-09,217,OIL,F&O,Candle at support,419.05,431.62,444.57,457.52,,Oil Gas & Consumable Fuels,Lagging,room under 6%,2,Running,2026-12-10,433.7,,,,,,-2.24,-4.91,0.0,19.0,Bought,2026-12-10
+2026-12-09,204,DMART,F&O,Candle at support,3400.0,3502.0,3607.06,3712.12,,Consumer Services,Improving,room under 6%,2,Running (T1 hit),2026-12-10,3572.04,2026-12-14,,,,,-1.46,-5.01,1.06,20.0,T1 hit (+3%),2026-12-14
+2026-12-09,217,OIL,F&O,Candle at support,419.05,431.62,444.57,457.52,,Oil Gas & Consumable Fuels,Lagging,room under 6%,2,Running,2026-12-10,433.7,,,,,,-1.36,-4.95,0.0,20.0,Bought,2026-12-10
 2026-12-09,228,SAMMAANCAP,Cash (non-F&O),Candle at support,114.1,117.52,121.05,124.57,,Financial Services,Lagging,past T1,2,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-14
 2026-12-09,245,NATCOPHARM,Cash (non-F&O),Candle at support,789.0,812.67,837.05,861.43,,Healthcare,Leading,room under 6%,1,Full win (T2),2026-12-10,824.05,2026-12-14,2026-12-14,2026-12-14,861.43,4.54,,-2.31,9.33,4.0,T2 hit (+6%),2026-12-14
-2026-12-09,252,OFSS,F&O,Candle at support,9200.5,9476.51,9760.81,10045.11,,Information Technology,Improving,room under 6%,1,Running (T1 hit),2026-12-10,9666.04,2026-12-23,,,,,-6.78,-7.14,0.99,19.0,T1 hit (+3%),2026-12-23
-2026-12-08,9,ANTHEM,Midcap 150,Retest,977.55,1006.88,1037.08,1067.29,,Healthcare,Improving,retest,8,Full win (T2),2026-12-09,1020.0,2026-12-09,2026-12-23,2026-12-23,1067.29,4.64,,-1.31,6.6,14.0,T2 hit (+6%),2026-12-23
+2026-12-09,252,OFSS,F&O,Candle at support,9200.5,9476.51,9760.81,10045.11,,Information Technology,Improving,room under 6%,1,Running (T1 hit),2026-12-10,9666.04,2026-12-23,,,,,-6.36,-7.36,0.99,20.0,T1 hit (+3%),2026-12-23
+2026-12-08,9,ANTHEM,Midcap 150,Retest,977.55,1006.88,1037.08,1067.29,,Healthcare,Improving,retest,8,Full win (T2),2026-12-09,1020.0,2026-12-09,2026-12-23,2026-12-23,1067.29,4.64,,-1.31,7.82,14.0,T2 hit (+6%),2026-12-23
 2026-12-08,10,CHEMPLASTS,Cash (non-F&O),Pullback,254.9,262.55,270.42,278.3,,Unknown,No data,room under 6%,7,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-11
-2026-12-08,24,WOCKPHARMA,Cash (non-F&O),Retest,2360.0,2430.8,2503.72,2576.65,,Healthcare,Improving,retest,6,Running,2026-12-09,2400.0,,,,,,-6.79,-8.05,3.0,20.0,Bought,2026-12-09
-2026-12-08,76,ALKEM,F&O,Pullback,5052.5,5204.07,5360.2,5516.32,,Healthcare,Improving,room under 6%,4,Running (T1 hit),2026-12-09,5095.0,2026-12-18,,,,,4.12,-0.73,6.8,20.0,T1 hit (+3%),2026-12-18
-2026-12-08,79,SHAKTIPUMP,Cash (non-F&O),Weekly reversal,345.0,355.35,366.01,376.67,,Capital Goods,Lagging,past T1,4,Running (T1 hit),2026-12-11,362.46,2026-12-23,,,,,-6.51,-8.93,1.18,18.0,T1 hit (+3%),2026-12-23
+2026-12-08,24,WOCKPHARMA,Cash (non-F&O),Retest,2360.0,2430.8,2503.72,2576.65,,Healthcare,Improving,retest,6,Running,2026-12-09,2400.0,,,,,,-3.62,-8.05,3.0,21.0,Bought,2026-12-09
+2026-12-08,76,ALKEM,F&O,Pullback,5052.5,5204.07,5360.2,5516.32,,Healthcare,Improving,room under 6%,4,Running (T1 hit),2026-12-09,5095.0,2026-12-18,,,,,2.89,-0.73,6.8,21.0,T1 hit (+3%),2026-12-18
+2026-12-08,79,SHAKTIPUMP,Cash (non-F&O),Weekly reversal,345.0,355.35,366.01,376.67,,Capital Goods,Lagging,past T1,4,Running (T1 hit),2026-12-11,362.46,2026-12-23,,,,,-7.85,-8.93,1.18,19.0,T1 hit (+3%),2026-12-23
 2026-12-08,80,HEGAM,Cash (non-F&O),Pullback,317.4,326.92,336.73,346.54,ASM,Capital Goods,Lagging,past T1,4,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-11
-2026-12-08,84,GAIL,F&O,Candle at support,192.3,198.07,204.01,209.95,,Oil Gas & Consumable Fuels,Lagging,room under 6%,3,Running,2026-12-09,199.7,,,,,,-10.37,-11.34,1.6,20.0,Bought,2026-12-09
+2026-12-08,84,GAIL,F&O,Candle at support,192.3,198.07,204.01,209.95,,Oil Gas & Consumable Fuels,Lagging,room under 6%,3,Running,2026-12-09,199.7,,,,,,-10.43,-11.34,1.6,21.0,Bought,2026-12-09
 2026-12-08,85,COFORGE,F&O,Candle at support,2021.2,2081.84,2144.29,2206.75,,Information Technology,Lagging,room under 6%,3,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-11
-2026-12-08,92,ABBOTINDIA,Midcap 150,Retest,27450.0,28273.5,29121.71,29969.91,Low volume,Healthcare,Improving,room under 6%,3,Running,2026-12-09,27850.0,,,,,,-3.99,-5.37,0.39,20.0,Bought,2026-12-09
+2026-12-08,92,ABBOTINDIA,Midcap 150,Retest,27450.0,28273.5,29121.71,29969.91,Low volume,Healthcare,Improving,room under 6%,3,Running,2026-12-09,27850.0,,,,,,-2.69,-5.37,0.39,21.0,Bought,2026-12-09
 2026-12-08,95,URBANCO,Cash (non-F&O),Retest,183.97,189.49,195.17,200.86,,Consumer Services,Lagging,retest,3,Full win (T2),2026-12-09,189.5,2026-12-14,2026-12-18,2026-12-18,200.86,5.99,,-1.85,10.24,9.0,T2 hit (+6%),2026-12-18
 2026-12-08,104,LUPIN,F&O,Retest,2062.1,2123.96,2187.68,2251.4,,Healthcare,Improving,room under 6%,3,Full win (T2),2026-12-09,2111.3,2026-12-17,2026-12-18,2026-12-18,2251.4,6.64,,-1.48,8.23,9.0,T2 hit (+6%),2026-12-18
-2026-12-08,105,BIOCON,F&O,Retest,375.45,386.71,398.31,409.92,,Healthcare,Improving,room under 6%,3,Full win (T2),2026-12-09,389.4,2026-12-10,2026-12-14,2026-12-14,409.92,5.27,,0.0,12.28,5.0,T2 hit (+6%),2026-12-14
+2026-12-08,105,BIOCON,F&O,Retest,375.45,386.71,398.31,409.92,,Healthcare,Improving,room under 6%,3,Full win (T2),2026-12-09,389.4,2026-12-10,2026-12-14,2026-12-14,409.92,5.27,,0.0,15.15,5.0,T2 hit (+6%),2026-12-14
 2026-12-08,108,CGCL,Cash (non-F&O),Candle at support,214.0,220.42,227.03,233.65,,Financial Services,Lagging,room under 6%,3,Full win (T2),2026-12-09,223.1,2026-12-09,2026-12-10,2026-12-10,233.65,4.73,,0.0,17.28,1.0,T2 hit (+6%),2026-12-10
-2026-12-08,179,SRF,F&O,Candle at support,2535.8,2611.87,2690.23,2768.59,,Chemicals,Improving,room under 6%,2,Running (T1 hit),2026-12-11,2664.11,2026-12-14,,,,,-7.9,-10.07,1.52,18.0,T1 hit (+3%),2026-12-14
+2026-12-08,179,SRF,F&O,Candle at support,2535.8,2611.87,2690.23,2768.59,,Chemicals,Improving,room under 6%,2,Running (T1 hit),2026-12-11,2664.11,2026-12-14,,,,,-7.77,-10.07,1.52,19.0,T1 hit (+3%),2026-12-14
 2026-12-08,226,PRAJIND,Cash (non-F&O),Weekly reversal,224.01,230.73,237.65,244.57,,Capital Goods,Lagging,past T1,2,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-11
 2026-12-08,239,ABB,F&O,Candle at support,7120.0,7333.6,7553.61,7773.62,,Capital Goods,Lagging,room under 6%,1,Full win (T2),2026-12-09,7472.0,2026-12-16,2026-12-17,2026-12-17,7773.62,4.04,,-2.46,4.5,8.0,T2 hit (+6%),2026-12-17
-2026-12-07,7,AETHER,Cash (non-F&O),Retest,1814.1,1868.52,1924.58,1980.63,,Chemicals,Lagging,room under 6%,10,Full win (T2),2026-12-08,1875.0,2026-12-08,2026-12-09,2026-12-09,1980.63,5.63,,0.0,12.66,1.0,T2 hit (+6%),2026-12-09
-2026-12-07,11,PTCIL,Cash (non-F&O),Retest,26085.0,26867.55,27673.58,28479.6,,Capital Goods,Lagging,room under 6%,9,Running,2026-12-08,26600.0,,,,,,-7.24,-15.86,2.74,21.0,Bought,2026-12-08
-2026-12-07,15,SONACOMS,F&O,Retest,934.9,962.95,991.84,1020.72,,Automobile and Auto Components,Lagging,room under 6%,8,Running (T1 hit),2026-12-08,981.6,2026-12-14,,,,,2.89,-2.06,3.55,21.0,T1 hit (+3%),2026-12-14
+2026-12-07,7,AETHER,Cash (non-F&O),Retest,1814.1,1868.52,1924.58,1980.63,,Chemicals,Lagging,room under 6%,10,Full win (T2),2026-12-08,1875.0,2026-12-08,2026-12-09,2026-12-09,1980.63,5.63,,0.0,17.23,1.0,T2 hit (+6%),2026-12-09
+2026-12-07,11,PTCIL,Cash (non-F&O),Retest,26085.0,26867.55,27673.58,28479.6,,Capital Goods,Lagging,room under 6%,9,Running,2026-12-08,26600.0,,,,,,-3.36,-15.86,2.74,22.0,Bought,2026-12-08
+2026-12-07,15,SONACOMS,F&O,Retest,934.9,962.95,991.84,1020.72,,Automobile and Auto Components,Lagging,room under 6%,8,Full win (T2),2026-12-08,981.6,2026-12-14,2026-12-30,2026-12-30,1020.72,3.99,,-2.06,5.34,22.0,T2 hit (+6%),2026-12-30
 2026-12-07,18,PARAGMILK,Cash (non-F&O),Pullback,317.0,326.51,336.31,346.1,,Unknown,No data,past T1,7,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-10
-2026-12-07,19,GESHIP,Cash (non-F&O),Retest,1647.0,1696.41,1747.3,1798.19,,Services,Improving,room under 6%,7,Running,2026-12-08,1722.7,,,,,,-9.44,-12.75,1.28,21.0,Bought,2026-12-08
-2026-12-07,22,QPOWER,Cash (non-F&O),Retest,1681.0,1731.43,1783.37,1835.32,,Capital Goods,Lagging,room under 6%,7,Running,2026-12-08,1734.0,,,,,,-2.15,-7.3,2.64,21.0,Bought,2026-12-08
+2026-12-07,19,GESHIP,Cash (non-F&O),Retest,1647.0,1696.41,1747.3,1798.19,,Services,Improving,room under 6%,7,Running,2026-12-08,1722.7,,,,,,-11.95,-13.29,1.28,22.0,Bought,2026-12-08
+2026-12-07,22,QPOWER,Cash (non-F&O),Retest,1681.0,1731.43,1783.37,1835.32,,Capital Goods,Lagging,room under 6%,7,Running,2026-12-08,1734.0,,,,,,-4.86,-7.3,2.64,22.0,Bought,2026-12-08
 2026-12-07,30,RATNAVEER,Cash (non-F&O),Pullback,389.9,401.6,413.64,425.69,ASM,Unknown,No data,past T1,6,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-10
-2026-12-07,31,IGIL,Cash (non-F&O),Pullback,453.65,467.26,481.28,495.3,,Services,Improving,past T1,6,Running (T1 hit),2026-12-08,476.61,2026-12-09,,,,,-3.75,-7.03,3.2,21.0,T1 hit (+3%),2026-12-09
-2026-12-07,33,KSHINTL,Cash (non-F&O),Retest,1097.0,1129.91,1163.81,1197.7,,Unknown,No data,retest,6,Running (T1 hit),2026-12-08,1137.0,2026-12-24,,,,,1.2,-10.47,4.49,21.0,T1 hit (+3%),2026-12-24
+2026-12-07,31,IGIL,Cash (non-F&O),Pullback,453.65,467.26,481.28,495.3,,Services,Improving,past T1,6,Running (T1 hit),2026-12-08,476.61,2026-12-09,,,,,-6.7,-8.81,3.2,22.0,T1 hit (+3%),2026-12-09
+2026-12-07,33,KSHINTL,Cash (non-F&O),Retest,1097.0,1129.91,1163.81,1197.7,,Unknown,No data,retest,6,Running (T1 hit),2026-12-08,1137.0,2026-12-24,,,,,-1.62,-10.47,4.49,22.0,T1 hit (+3%),2026-12-24
 2026-12-07,35,INDOMIM,Cash (non-F&O),Retest,1374.4,1415.63,1458.1,1500.57,New listing,Unknown,No data,room under 6%,5,Full win (T2),2026-12-08,1432.0,2026-12-10,2026-12-17,2026-12-17,1500.57,4.79,,-2.93,14.45,9.0,T2 hit (+6%),2026-12-17
-2026-12-07,36,ITCHOTELS,Midcap 150,Retest,193.5,199.31,205.28,211.26,,Consumer Services,Lagging,room under 6%,5,Running (T1 hit),2026-12-08,197.5,2026-12-10,,,,,-0.01,-2.04,4.99,21.0,T1 hit (+3%),2026-12-10
-2026-12-07,38,BANKBARODA,F&O,Retest,287.2,295.82,304.69,313.56,,Financial Services,Lagging,room under 6%,5,Running,2026-12-08,294.4,,,,,,-1.32,-4.35,2.96,21.0,Bought,2026-12-08
+2026-12-07,36,ITCHOTELS,Midcap 150,Retest,193.5,199.31,205.28,211.26,,Consumer Services,Lagging,room under 6%,5,Running (T1 hit),2026-12-08,197.5,2026-12-10,,,,,1.18,-2.04,4.99,22.0,T1 hit (+3%),2026-12-10
+2026-12-07,38,BANKBARODA,F&O,Retest,287.2,295.82,304.69,313.56,,Financial Services,Lagging,room under 6%,5,Running,2026-12-08,294.4,,,,,,-0.19,-4.35,2.96,22.0,Bought,2026-12-08
 2026-12-07,40,CARRARO,Cash (non-F&O),Weekly reversal,452.8,466.38,480.38,494.37,,Unknown,No data,past T1,5,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-10
-2026-12-07,42,AUROPHARMA,F&O,Retest,1859.9,1915.7,1973.17,2030.64,,Healthcare,Lagging,retest,5,Running (T1 hit),2026-12-08,1905.0,2026-12-21,,,,,2.37,-2.6,3.83,21.0,T1 hit (+3%),2026-12-21
+2026-12-07,42,AUROPHARMA,F&O,Retest,1859.9,1915.7,1973.17,2030.64,,Healthcare,Lagging,retest,5,Running (T1 hit),2026-12-08,1905.0,2026-12-21,,,,,2.26,-2.6,3.83,22.0,T1 hit (+3%),2026-12-21
 2026-12-07,51,MANIPALHOS,Cash (non-F&O),Retest,769.75,792.84,816.63,840.41,New listing,Unknown,No data,room under 6%,5,Full win (T2),2026-12-08,782.7,2026-12-11,2026-12-11,2026-12-11,840.41,7.37,,-0.22,7.44,3.0,T2 hit (+6%),2026-12-11
-2026-12-07,56,MRPL,Cash (non-F&O),Candle at support,161.5,166.34,171.34,176.33,,Oil Gas & Consumable Fuels,Lagging,room under 6%,5,Running,2026-12-08,164.3,,,,,,-12.11,-12.3,0.0,21.0,Bought,2026-12-08
+2026-12-07,56,MRPL,Cash (non-F&O),Candle at support,161.5,166.34,171.34,176.33,,Oil Gas & Consumable Fuels,Lagging,room under 6%,5,Running,2026-12-08,164.3,,,,,,-13.57,-14.12,0.0,22.0,Bought,2026-12-08
 2026-12-07,64,DIVISLAB,F&O,Candle at support,11824.0,12178.72,12544.08,12909.44,,Healthcare,Lagging,past T1,4,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-10
 2026-12-07,90,NEULANDLAB,Cash (non-F&O),Retest,21720.0,22371.6,23042.75,23713.9,,Healthcare,Lagging,retest,4,Full win (T2),2026-12-08,22265.0,2026-12-14,2026-12-23,2026-12-23,23713.9,6.51,,-4.31,7.79,15.0,T2 hit (+6%),2026-12-23
 2026-12-04,4,DHANBANK,Cash (non-F&O),Pullback,37.99,39.13,40.3,41.48,,Unknown,No data,past T1,8,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-09
 2026-12-04,15,HUBTOWN,Cash (non-F&O),Pullback,205.7,211.87,218.23,224.58,,Unknown,No data,room under 6%,6,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-09
 2026-12-04,28,KALYANKJIL,F&O,Retest,648.95,668.42,688.47,708.52,,Consumer Durables,Lagging,retest,5,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-09
 2026-12-04,43,OLAELEC,Cash (non-F&O),Weekly reversal,29.18,30.06,30.96,31.86,,Automobile and Auto Components,Lagging,past T1,5,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-09
-2026-12-04,79,SAIL,F&O,Candle at support,159.0,163.77,168.68,173.6,,Metals & Mining,Lagging,room under 6%,4,Running,2026-12-07,159.2,,,,,,-5.4,-7.88,3.02,22.0,Bought,2026-12-07
+2026-12-04,79,SAIL,F&O,Candle at support,159.0,163.77,168.68,173.6,,Metals & Mining,Lagging,room under 6%,4,Running,2026-12-07,159.2,,,,,,-11.75,-11.75,3.02,23.0,Bought,2026-12-07
 2026-12-04,168,INOXINDIA,Cash (non-F&O),Candle at support,2202.2,2268.27,2336.31,2404.36,,Capital Goods,Lagging,room under 6%,2,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-09
 2026-12-04,204,NAUKRI,F&O,Candle at support,1180.3,1215.71,1252.18,1288.65,,Consumer Services,Lagging,room under 6%,2,Full win (T2),2026-12-07,1207.4,2026-12-09,2026-12-09,2026-12-09,1288.65,6.73,,0.0,8.2,2.0,T2 hit (+6%),2026-12-09
-2026-12-03,7,PERSISTENT,F&O,Retest,6078.0,6260.34,6448.15,6635.96,,Information Technology,Lagging,room under 6%,7,Running (T1 hit),2026-12-04,6190.0,2026-12-07,,,,,-1.32,-3.36,5.09,25.0,T1 hit (+3%),2026-12-07
+2026-12-03,7,PERSISTENT,F&O,Retest,6078.0,6260.34,6448.15,6635.96,,Information Technology,Lagging,room under 6%,7,Running (T1 hit),2026-12-04,6190.0,2026-12-07,,,,,-0.82,-3.36,5.09,26.0,T1 hit (+3%),2026-12-07
 2026-12-03,11,MEESHO,Midcap 150,Pullback,245.5,252.87,260.45,268.04,,Consumer Services,Lagging,room under 6%,6,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-08
-2026-12-03,24,ADANIPORTS,F&O,Retest,1891.1,1947.83,2006.27,2064.7,,Services,Improving,room under 6%,5,Running,2026-12-04,1925.9,,,,,,-5.5,-7.45,0.73,25.0,Bought,2026-12-04
-2026-12-03,36,BAJAJHLDNG,Cash (non-F&O),Retest,11660.0,12009.8,12370.09,12730.39,,Financial Services,Lagging,retest,5,Running,2026-12-04,12009.8,,,,,,-3.14,-6.27,2.82,25.0,Bought,2026-12-04
+2026-12-03,24,ADANIPORTS,F&O,Retest,1891.1,1947.83,2006.27,2064.7,,Services,Improving,room under 6%,5,Running,2026-12-04,1925.9,,,,,,-4.67,-7.45,0.73,26.0,Bought,2026-12-04
+2026-12-03,36,BAJAJHLDNG,Cash (non-F&O),Retest,11660.0,12009.8,12370.09,12730.39,,Financial Services,Lagging,retest,5,Running,2026-12-04,12009.8,,,,,,-3.85,-6.27,2.82,26.0,Bought,2026-12-04
 2026-12-03,40,CUPID,Cash (non-F&O),Candle at support,368.95,380.02,391.42,402.82,,Fast Moving Consumer Goods,Improving,room under 6%,4,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-08
 2026-12-03,62,NYKAA,F&O,Retest,349.55,360.04,370.84,381.64,,Consumer Services,Lagging,room under 6%,4,Full win (T2),2026-12-04,360.04,2026-12-08,2026-12-09,2026-12-09,381.64,6.0,,-0.73,7.49,5.0,T2 hit (+6%),2026-12-09
 2026-12-03,85,TATACHEM,Cash (non-F&O),Retest,647.05,666.46,686.46,706.45,,Chemicals,Improving,room under 6%,3,Full win (T2),2026-12-04,658.05,2026-12-04,2026-12-04,2026-12-04,706.45,7.36,,0.0,10.75,0.0,T2 hit (+6%),2026-12-04
 2026-12-03,214,SHAKTIPUMP,Cash (non-F&O),Candle at support,345.0,355.35,366.01,376.67,,Capital Goods,Lagging,past T1,2,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-08
 2026-12-03,224,SHAILY,Cash (non-F&O),Candle at support,3245.0,3342.35,3442.62,3542.89,,Consumer Durables,Lagging,room under 6%,1,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-08
 2026-12-02,19,DHAMPURSUG,Cash (non-F&O),Pullback,158.91,163.68,168.59,173.5,,Unknown,No data,room under 6%,6,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-07
-2026-12-02,30,PRESTIGE,F&O,Retest,1741.5,1793.75,1847.56,1901.37,,Realty,Improving,room under 6%,5,Running,2026-12-03,1788.2,,,,,,-7.84,-9.9,2.07,26.0,Bought,2026-12-03
-2026-12-02,41,HINDPETRO,F&O,Retest,365.2,376.16,387.44,398.73,,Oil Gas & Consumable Fuels,Lagging,room under 6%,5,Full win (T2),2026-12-03,373.8,2026-12-08,2026-12-14,2026-12-14,398.73,6.67,,0.0,7.02,11.0,T2 hit (+6%),2026-12-14
-2026-12-02,43,MPHASIS,F&O,Pullback,2333.0,2402.99,2475.08,2547.17,,Information Technology,Lagging,room under 6%,5,Running (T1 hit),2026-12-03,2402.99,2026-12-07,,,,,-6.09,-6.57,5.88,26.0,T1 hit (+3%),2026-12-07
-2026-12-02,44,ICICILIFE,F&O,Retest,466.3,480.29,494.7,509.11,,Financial Services,Lagging,room under 6%,5,Running,2026-12-03,480.29,,,,,,-7.51,-7.93,0.26,26.0,Bought,2026-12-03
+2026-12-02,30,PRESTIGE,F&O,Retest,1741.5,1793.75,1847.56,1901.37,,Realty,Improving,room under 6%,5,Running,2026-12-03,1788.2,,,,,,-8.59,-9.9,2.07,27.0,Bought,2026-12-03
+2026-12-02,41,HINDPETRO,F&O,Retest,365.2,376.16,387.44,398.73,,Oil Gas & Consumable Fuels,Lagging,room under 6%,5,Full win (T2),2026-12-03,373.8,2026-12-08,2026-12-14,2026-12-14,398.73,6.67,,0.0,7.77,11.0,T2 hit (+6%),2026-12-14
+2026-12-02,43,MPHASIS,F&O,Pullback,2333.0,2402.99,2475.08,2547.17,,Information Technology,Lagging,room under 6%,5,Running (T1 hit),2026-12-03,2402.99,2026-12-07,,,,,-6.34,-6.57,5.88,27.0,T1 hit (+3%),2026-12-07
+2026-12-02,44,ICICILIFE,F&O,Retest,466.3,480.29,494.7,509.11,,Financial Services,Lagging,room under 6%,5,Running,2026-12-03,480.29,,,,,,-9.22,-9.37,0.26,27.0,Bought,2026-12-03
 2026-12-02,48,IGIL,Cash (non-F&O),Candle at support,424.35,437.08,450.19,463.31,,Services,Lagging,room under 6%,4,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-07
 2026-12-02,55,TIMETECHNO,Cash (non-F&O),Candle at support,195.3,201.16,207.19,213.23,,Capital Goods,Lagging,room under 6%,4,Full win (T2),2026-12-07,201.16,2026-12-08,2026-12-29,2026-12-29,213.23,6.0,,-6.21,6.48,22.0,T2 hit (+6%),2026-12-29
-2026-12-02,56,ETERNAL,F&O,Candle at support,368.45,379.5,390.89,402.27,,Consumer Services,Lagging,room under 6%,4,Full win (T2),2026-12-03,374.15,2026-12-09,2026-12-09,2026-12-09,402.27,7.52,,-1.02,10.65,6.0,T2 hit (+6%),2026-12-09
+2026-12-02,56,ETERNAL,F&O,Candle at support,368.45,379.5,390.89,402.27,,Consumer Services,Lagging,room under 6%,4,Full win (T2),2026-12-03,374.15,2026-12-09,2026-12-09,2026-12-09,402.27,7.52,,-1.02,11.05,6.0,T2 hit (+6%),2026-12-09
 2026-12-02,89,SRF,F&O,Retest,2535.8,2611.87,2690.23,2768.59,,Chemicals,Improving,room under 6%,3,Full win (T2),2026-12-03,2611.87,2026-12-08,2026-12-08,2026-12-08,2768.59,6.0,,-1.23,6.36,5.0,T2 hit (+6%),2026-12-08
-2026-12-02,91,TORNTPHARM,F&O,Retest,5010.0,5160.3,5315.11,5469.92,,Healthcare,Lagging,room under 6%,3,Running (T1 hit),2026-12-03,5076.0,2026-12-18,,,,,1.46,-3.37,4.8,26.0,T1 hit (+3%),2026-12-18
+2026-12-02,91,TORNTPHARM,F&O,Retest,5010.0,5160.3,5315.11,5469.92,,Healthcare,Lagging,room under 6%,3,Running (T1 hit),2026-12-03,5076.0,2026-12-18,,,,,2.2,-3.37,4.8,27.0,T1 hit (+3%),2026-12-18
 2026-12-01,14,DHANBANK,Cash (non-F&O),Candle at support,36.85,37.96,39.09,40.23,,Unknown,No data,past T1,6,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-04
-2026-12-01,18,PHOENIXLTD,F&O,Retest,2169.8,2234.89,2301.94,2368.99,,Realty,Improving,retest,6,Full win (T2),2026-12-02,2234.0,2026-12-14,2026-12-28,2026-12-28,2368.99,6.04,,-3.07,6.76,26.0,T2 hit (+6%),2026-12-28
+2026-12-01,18,PHOENIXLTD,F&O,Retest,2169.8,2234.89,2301.94,2368.99,,Realty,Improving,retest,6,Full win (T2),2026-12-02,2234.0,2026-12-14,2026-12-28,2026-12-28,2368.99,6.04,,-3.07,10.56,26.0,T2 hit (+6%),2026-12-28
 2026-12-01,23,AARTIPHARM,Cash (non-F&O),Retest,1002.4,1032.47,1063.45,1094.42,,Healthcare,Lagging,room under 6%,5,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-04
 2026-12-01,37,SIGNATURE,Cash (non-F&O),Retest,838.0,863.14,889.03,914.93,,Realty,Improving,room under 6%,5,Full win (T2),2026-12-02,862.7,2026-12-08,2026-12-10,2026-12-10,914.93,6.05,,-1.92,7.11,8.0,T2 hit (+6%),2026-12-10
-2026-12-01,47,BRITANNIA,F&O,Retest,4964.0,5112.92,5266.31,5419.7,,Fast Moving Consumer Goods,Lagging,room under 6%,5,Running,2026-12-02,5000.0,,,,,,-5.72,-7.97,0.39,27.0,Bought,2026-12-02
+2026-12-01,47,BRITANNIA,F&O,Retest,4964.0,5112.92,5266.31,5419.7,,Fast Moving Consumer Goods,Lagging,room under 6%,5,Running,2026-12-02,5000.0,,,,,,-9.6,-9.6,0.39,28.0,Bought,2026-12-02
 2026-12-01,69,NH,Midcap 150,Retest,1949.6,2008.09,2068.33,2128.57,Low volume,Healthcare,Lagging,room under 6%,4,Full win (T2),2026-12-02,1982.2,2026-12-04,2026-12-11,2026-12-11,2128.57,7.38,,-0.01,7.71,9.0,T2 hit (+6%),2026-12-11
 2026-12-01,72,AZAD,Cash (non-F&O),Pullback,2291.3,2360.04,2430.84,2501.64,,Capital Goods,Lagging,room under 6%,4,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-04
-2026-12-01,73,HEXT,Midcap 150,Candle at support,476.25,490.54,505.25,519.97,Low volume,Information Technology,Lagging,room under 6%,4,Running (T1 hit),2026-12-02,485.0,2026-12-09,,,,,-4.79,-7.01,6.99,27.0,T1 hit (+3%),2026-12-09
+2026-12-01,73,HEXT,Midcap 150,Candle at support,476.25,490.54,505.25,519.97,Low volume,Information Technology,Lagging,room under 6%,4,Running (T1 hit),2026-12-02,485.0,2026-12-09,,,,,-6.69,-7.08,6.99,28.0,T1 hit (+3%),2026-12-09
 2026-12-01,77,COHANCE,Cash (non-F&O),Retest,493.05,507.84,523.08,538.31,,Healthcare,Lagging,room under 6%,3,Full win (T2),2026-12-02,497.0,2026-12-03,2026-12-07,2026-12-07,538.31,8.31,,-1.51,26.76,5.0,T2 hit (+6%),2026-12-07
-2026-12-01,81,DABUR,F&O,Retest,402.85,414.94,427.38,439.83,,Fast Moving Consumer Goods,Lagging,room under 6%,3,Running,2026-12-02,414.94,,,,,,-9.46,-10.25,0.23,27.0,Bought,2026-12-02
-2026-12-01,84,KPRMILL,Midcap 150,Retest,1197.9,1233.84,1270.85,1307.87,,Textiles,Leading,room under 6%,3,Running (T1 hit),2026-12-02,1205.1,2026-12-09,,,,,1.25,-2.36,5.97,27.0,T1 hit (+3%),2026-12-09
-2026-12-01,88,JSWINFRA,Midcap 150,Retest,352.15,362.71,373.6,384.48,,Services,Lagging,room under 6%,3,Running,2026-12-02,353.1,,,,,,-7.99,-10.79,0.71,27.0,Bought,2026-12-02
+2026-12-01,81,DABUR,F&O,Retest,402.85,414.94,427.38,439.83,,Fast Moving Consumer Goods,Lagging,room under 6%,3,Running,2026-12-02,414.94,,,,,,-12.04,-12.37,0.23,28.0,Bought,2026-12-02
+2026-12-01,84,KPRMILL,Midcap 150,Retest,1197.9,1233.84,1270.85,1307.87,,Textiles,Leading,room under 6%,3,Running (T1 hit),2026-12-02,1205.1,2026-12-09,,,,,1.72,-2.36,5.97,28.0,T1 hit (+3%),2026-12-09
+2026-12-01,88,JSWINFRA,Midcap 150,Retest,352.15,362.71,373.6,384.48,,Services,Lagging,room under 6%,3,Running,2026-12-02,353.1,,,,,,-5.65,-10.79,0.71,28.0,Bought,2026-12-02
 2026-11-30,8,BEML,Cash (non-F&O),Retest,2275.75,2344.02,2414.34,2484.66,,Capital Goods,Lagging,room under 6%,8,Full win (T2),2026-12-01,2343.5,2026-12-02,2026-12-08,2026-12-08,2484.66,6.02,,-0.56,11.24,7.0,T2 hit (+6%),2026-12-08
 2026-11-30,9,HUBTOWN,Cash (non-F&O),Retest,205.7,211.87,218.23,224.58,,Unknown,No data,room under 6%,8,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-03
 2026-11-30,10,ANTHEM,Midcap 150,Retest,977.55,1006.88,1037.08,1067.29,Low volume,Healthcare,Lagging,room under 6%,8,Full win (T2),2026-12-02,1006.88,2026-12-03,2026-12-07,2026-12-07,1067.29,6.0,,-0.05,10.14,5.0,T2 hit (+6%),2026-12-07
 2026-11-30,14,GREAVESCOT,Cash (non-F&O),Retest,319.5,329.09,338.96,348.83,ASM,Capital Goods,Lagging,room under 6%,6,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-03
 2026-11-30,29,MEESHO,Midcap 150,Pullback,245.5,252.87,260.45,268.04,,Consumer Services,Lagging,room under 6%,5,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-03
-2026-11-30,31,DLF,F&O,Retest,794.8,818.64,843.2,867.76,,Realty,Improving,retest,5,Running,2026-12-01,810.0,,,,,,-3.7,-4.9,0.38,28.0,Bought,2026-12-01
-2026-11-30,33,ACE,Cash (non-F&O),Retest,1302.0,1341.06,1381.29,1421.52,,Capital Goods,Lagging,room under 6%,5,Running (T1 hit),2026-12-01,1341.06,2026-12-18,,,,,-0.89,-6.22,4.92,28.0,T1 hit (+3%),2026-12-18
-2026-11-30,36,MSUMI,Cash (non-F&O),Retest,42.22,43.49,44.79,46.1,,Automobile and Auto Components,Lagging,room under 6%,5,Running,2026-12-01,42.38,,,,,,-1.13,-7.06,1.63,28.0,Bought,2026-12-01
-2026-11-30,48,TATAELXSI,F&O,Retest,3857.0,3972.71,4091.89,4211.07,,Information Technology,Lagging,retest,5,Running (T1 hit),2026-12-01,3940.1,2026-12-07,,,,,-6.54,-8.51,6.14,28.0,T1 hit (+3%),2026-12-07
+2026-11-30,31,DLF,F&O,Retest,794.8,818.64,843.2,867.76,,Realty,Improving,retest,5,Running,2026-12-01,810.0,,,,,,-4.53,-4.9,0.38,29.0,Bought,2026-12-01
+2026-11-30,33,ACE,Cash (non-F&O),Retest,1302.0,1341.06,1381.29,1421.52,,Capital Goods,Lagging,room under 6%,5,Running (T1 hit),2026-12-01,1341.06,2026-12-18,,,,,-1.71,-6.22,4.92,29.0,T1 hit (+3%),2026-12-18
+2026-11-30,36,MSUMI,Cash (non-F&O),Retest,42.22,43.49,44.79,46.1,,Automobile and Auto Components,Lagging,room under 6%,5,Running,2026-12-01,42.38,,,,,,-3.56,-7.06,1.63,29.0,Bought,2026-12-01
+2026-11-30,48,TATAELXSI,F&O,Retest,3857.0,3972.71,4091.89,4211.07,,Information Technology,Lagging,retest,5,Running (T1 hit),2026-12-01,3940.1,2026-12-07,,,,,-7.39,-8.51,6.14,29.0,T1 hit (+3%),2026-12-07
 2026-11-30,49,CIPLA,F&O,Retest,1421.0,1463.63,1507.54,1551.45,,Healthcare,Lagging,room under 6%,5,Full win (T2),2026-12-01,1456.0,2026-12-07,2026-12-18,2026-12-18,1551.45,6.56,,-1.82,9.54,17.0,T2 hit (+6%),2026-12-18
-2026-11-30,55,SANSERA,Cash (non-F&O),Retest,4743.5,4885.81,5032.38,5178.95,,Automobile and Auto Components,Lagging,room under 6%,4,Full win (T2),2026-12-01,4885.81,2026-12-03,2026-12-08,2026-12-08,5178.95,6.0,,0.0,12.57,7.0,T2 hit (+6%),2026-12-08
+2026-11-30,55,SANSERA,Cash (non-F&O),Retest,4743.5,4885.81,5032.38,5178.95,,Automobile and Auto Components,Lagging,room under 6%,4,Full win (T2),2026-12-01,4885.81,2026-12-03,2026-12-08,2026-12-08,5178.95,6.0,,0.0,14.84,7.0,T2 hit (+6%),2026-12-08
 2026-11-30,56,LTTS,Midcap 150,Candle at support,4001.0,4121.03,4244.66,4368.29,,Information Technology,Lagging,room under 6%,4,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-03
 2026-11-30,210,OFSS,F&O,Candle at support,9050.0,9321.5,9601.15,9880.79,,Information Technology,Lagging,past T1,2,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-03
 2026-11-27,14,DHAMPURSUG,Cash (non-F&O),Pullback,158.91,163.68,168.59,173.5,,Unknown,No data,room under 6%,7,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-02
@@ -278,9 +290,9 @@ list_date,rank,symbol,segment,entry_style,entry_low,entry_high,t1,t2,warning_at_
 2026-11-27,43,HONASA,Cash (non-F&O),Retest,509.8,525.09,540.85,556.6,,Fast Moving Consumer Goods,Lagging,room under 6%,5,Full win (T2),2026-11-30,516.7,2026-12-02,2026-12-04,2026-12-04,556.6,7.72,,0.0,13.06,4.0,T2 hit (+6%),2026-12-04
 2026-11-27,44,SYRMA,F&O,Pullback,1399.9,1441.9,1485.15,1528.41,,Capital Goods,Lagging,room under 6%,5,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-02
 2026-11-27,48,IPCALAB,Midcap 150,Candle at support,1470.0,1514.1,1559.52,1604.95,,Healthcare,Lagging,room under 6%,5,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-02
-2026-11-27,73,CDSL,F&O,Retest,1445.0,1488.35,1533.0,1577.65,,Financial Services,Lagging,room under 6%,4,Running,2026-11-30,1469.9,,,,,,-8.87,-9.93,1.67,29.0,Bought,2026-11-30
+2026-11-27,73,CDSL,F&O,Retest,1445.0,1488.35,1533.0,1577.65,,Financial Services,Lagging,room under 6%,4,Failed,2026-11-30,1469.9,,,2026-12-30,1304.5,-11.25,,-11.25,1.67,30.0,"Failed (30 days, no target)",2026-12-30
 2026-11-27,75,HAL,F&O,Candle at support,4642.0,4781.26,4924.7,5068.14,,Capital Goods,Lagging,room under 6%,4,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-02
-2026-11-27,79,INDUSTOWER,F&O,Pullback,375.05,386.3,397.89,409.48,,Telecommunication,Lagging,room under 6%,4,Running,2026-11-30,380.05,,,,,,-5.49,-6.66,2.04,29.0,Bought,2026-11-30
+2026-11-27,79,INDUSTOWER,F&O,Pullback,375.05,386.3,397.89,409.48,,Telecommunication,Lagging,room under 6%,4,Failed,2026-11-30,380.05,,,2026-12-30,357.25,-6.0,,-7.49,2.04,30.0,"Failed (30 days, no target)",2026-12-30
 2026-11-27,219,PRIVISCL,Cash (non-F&O),Candle at support,3575.0,3682.25,3792.72,3903.19,,Chemicals,Lagging,room under 6%,1,Full win (T2),2026-11-30,3680.0,2026-12-07,2026-12-08,2026-12-08,3903.19,6.06,,-0.68,14.51,8.0,T2 hit (+6%),2026-12-08
 2026-11-26,9,ANGELONE,F&O,Pullback,321.9,331.56,341.5,351.45,,Financial Services,Lagging,room under 6%,7,Not bought,,,,,,,,,,,,Not bought (entry never reached),2026-12-01
 2026-11-26,10,BOROLTD,Cash (non-F&O),Retest,300.0,309.0,318.27,327.54,,Unknown,No data,retest,7,Full win (T2),2026-11-27,309.0,2026-11-30,2026-12-08,2026-12-08,327.54,6.0,,-2.07,9.97,11.0,T2 hit (+6%),2026-12-08

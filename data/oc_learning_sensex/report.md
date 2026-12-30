@@ -1,134 +1,129 @@
 # Sensex option chain pattern log
-Updated 2026-12-30 11:56 IST. Learns only from live snapshots since 14 Oct 2026. Analysis only, not trading advice.
+Updated 2026-12-30 15:56 IST. Learns only from live snapshots since 14 Oct 2026. Analysis only, not trading advice.
 
 ## Data
-- 383 snapshots over 29 trading days
-- 758 patterns logged; 197 different patterns so far
+- 391 snapshots over 29 trading days
+- 774 patterns logged; 199 different patterns so far
 
-## Latest read (2026-12-30 11:46:00)
+## Latest read (2026-12-30 15:46:00)
 
-Sensex trend: weekly **bullish**, 125-min **down**, 25-min (timing) **sideways**. Each is up when the close is above its fast average and the fast average above the slow one, down when both are the other way, sideways otherwise (weekly 20/50 weeks; 125-min and 25-min 6/15 candles).
+Sensex trend: weekly **bullish**, 125-min **down**, 25-min (timing) **down**. Each is up when the close is above its fast average and the fast average above the slow one, down when both are the other way, sideways otherwise (weekly 20/50 weeks; 125-min and 25-min 6/15 candles).
 
 | Expiry | Days left | Spot | PCR near | Max pain | Put wall | Call wall | Implied move | ATM IV |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-31 (weekly) | 1.2 | 82265 | 0.63 | 82300 | 82000 | 83000 | ±0.67% (81713-82817) | 14.88 |
-| 2027-01-28 (monthly) | 29.2 | 82265 | 0.966 | 82500 | 82000 | 84000 | ±2.84% (79930-84599) | 12.25 |
+| 2026-12-31 (weekly) | 1.0 | 81546 | 0.623 | 82000 | 81000 | 83000 | ±0.63% (81037-82056) | 14.1 |
+| 2027-01-28 (monthly) | 29.0 | 81546 | 1.008 | 82500 | 80000 | 82500 | ±3.0% (79103-83990) | 12.78 |
 
-- **Weekly, last 30 min**: `PCR down · call writing · walls same · near put wall`. Seen 10 times before; Sensex was up after it 70% of the time, average +0.07%. Too few outcomes (10/20) to trade on.
-  - Writers: `call writers stronger · few weak writers`. Seen 55 times before; Sensex was up after it 51% of the time, average -0.06%. No direction and the walls have not held reliably: no structure.
-  - Same, only when the trend was `weekly bullish · 125m down`: Seen 7 times before; Sensex was up after it 100% of the time, average +0.16%. Too few outcomes (7/20) to trade on.
+- **Weekly, last 30 min**: `PCR up · unwinding · walls same · near put wall`. Seen 5 times before; Sensex was up after it 60% of the time, average +0.08%. Too few outcomes (5/20) to trade on.
+  - Writers: `call writers stronger · weak puts`. Seen 65 times before; Sensex was up after it 52% of the time, average +0.08%. No direction and the walls have not held reliably: no structure.
+  - Same, only when the trend was `weekly bullish · 125m down`: Seen 45 times before; Sensex was up after it 61% of the time, average +0.11%. No direction and the walls have not held reliably: no structure.
 - **Weekly, today vs previous day**: `PCR down · put and call writing · walls up · near put wall`. New pattern, never seen before. Logged; nothing to go on yet.
-  - Writers: `call writers stronger · few weak writers`. Seen 2 times before; Sensex was up after it 100% of the time, average +1.04%. Too few outcomes (2/20) to trade on.
-  - Same, only when the trend was `weekly bullish · 125m down`: New pattern, never seen before. Logged; nothing to go on yet.
-- **Monthly, last 30 min**: `PCR up · unwinding · walls same · near put wall`. Seen 1 times before; Sensex was up after it 0% of the time, average -0.10%. Too few outcomes (1/20) to trade on.
-  - Writers: `writers even · few weak writers`. Seen 219 times before; Sensex was up after it 52% of the time, average -0.00%. No direction and the walls have not held reliably: no structure.
-  - Same, only when the trend was `weekly bullish · 125m down`: Seen 13 times before; Sensex was up after it 58% of the time, average -0.08%. Too few outcomes (12/20) to trade on.
-- **Monthly, today vs previous day**: `PCR up · put writing · walls same · near put wall`. New pattern, never seen before. Logged; nothing to go on yet.
-  - Writers: `writers even · few weak writers`. Seen 18 times before; Sensex was up after it 33% of the time, average -0.18%. Too few outcomes (18/20) to trade on.
-  - Same, only when the trend was `weekly bullish · 125m down`: Seen 1 times before; Sensex was up after it 100% of the time, average +0.10%. Too few outcomes (1/20) to trade on.
+  - Writers: `call writers stronger · weak puts`. Seen 2 times before; Sensex was up after it 100% of the time, average +0.66%. Too few outcomes (2/20) to trade on.
+  - Same, only when the trend was `weekly bullish · 125m down`: Seen 1 times before; Sensex was up after it 100% of the time, average +0.41%. Too few outcomes (1/20) to trade on.
+- **Monthly, last 30 min**: `PCR up · call writing · walls down · mid walls`. Seen 1 times before; Sensex was up after it 0% of the time, average -0.05%. Too few outcomes (1/20) to trade on.
+  - Writers: `call writers stronger · weak puts`. Seen 84 times before; Sensex was up after it 67% of the time, average +0.15%. History points to a bull call debit spread, ATM to about the call wall 82500.
+  - Same, only when the trend was `weekly bullish · 125m down`: Seen 46 times before; Sensex was up after it 65% of the time, average +0.14%. History points to a bull call debit spread, ATM to about the call wall 82500.
+- **Monthly, today vs previous day**: `PCR up · put and call writing · walls down · mid walls`. New pattern, never seen before. Logged; nothing to go on yet.
+  - Writers: `call writers stronger · weak puts`. Seen 6 times before; Sensex was up after it 80% of the time, average +0.22%. Too few outcomes (5/20) to trade on.
+  - Same, only when the trend was `weekly bullish · 125m down`: Seen 3 times before; Sensex was up after it 50% of the time, average -0.19%. Too few outcomes (2/20) to trade on.
 
 ## Strong vs weak writers, weekly 2026-12-31
 
-Strongest call writers at 83000, strongest put writers at 81500; weakest call writers at 81900, weakest put writers at 82300. Covers 100% of near-money call OI and 100% of put OI (the rest was open before it was watched, so its selling price is unknown).
+Strongest call writers at 83000, strongest put writers at 81000; weakest call writers at 80600, weakest put writers at 81500. Covers 100% of near-money call OI and 100% of put OI (the rest was open before it was watched, so its selling price is unknown).
 
 | Side | Strike | OI | Of which tracked | Avg sold at | Spot when sold | Now | Break-even | Cushion (pts) | Writer P&L (pts) | Strength |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Call | 81100 | 4540 | 4540 | 1106.6 | 82039 | 1228.8 | 82207 | -58 | -122.2 | weak |
-| Call | 81200 | 12620 | 12620 | 962.4 | 81982 | 1120.0 | 82162 | -102 | -157.6 | weak |
-| Call | 81300 | 6020 | 6020 | 1011.9 | 82142 | 1029.7 | 82312 | +47 | -17.8 | weak |
-| Call | 81400 | 7560 | 7560 | 899.6 | 82091 | 934.5 | 82300 | +35 | -34.9 | weak |
-| Call | 81500 | 74440 | 74386 | 829.9 | 82146 | 846.6 | 82330 | +65 | -16.7 | weak |
-| Call | 81600 | 22680 | 22680 | 731.9 | 82114 | 757.0 | 82332 | +67 | -25.1 | weak |
-| Call | 81700 | 47600 | 47600 | 644.7 | 82140 | 676.8 | 82345 | +80 | -32.1 | weak |
-| Call | 81800 | 112360 | 112360 | 564.8 | 82117 | 600.3 | 82365 | +100 | -35.5 | weak |
-| Call | 81900 | 122440 | 122440 | 537.7 | 82179 | 523.8 | 82438 | +173 | +13.9 | weak |
-| Call | 82000 | 858500 | 858494 | 456.8 | 82164 | 453.9 | 82457 | +192 | +2.8 | medium |
-| Call | 82100 | 513100 | 513091 | 401.8 | 82198 | 387.9 | 82502 | +237 | +13.8 | medium |
-| Call | 82200 | 1708240 | 1708238 | 347.2 | 82243 | 329.8 | 82547 | +283 | +17.4 | medium |
-| Call | 82300 | 1949460 | 1949460 | 289.8 | 82255 | 276.4 | 82590 | +325 | +13.4 | medium |
-| Call | 82400 | 1693940 | 1693940 | 261.4 | 82261 | 229.0 | 82661 | +397 | +32.4 | strong |
-| Call | 82500 | 3551740 | 3551738 | 240.8 | 82260 | 188.7 | 82741 | +476 | +52.1 | strong |
-| Call | 82600 | 2219140 | 2219140 | 227.7 | 82345 | 153.9 | 82828 | +563 | +73.8 | strong |
-| Call | 82700 | 2226140 | 2226127 | 255.3 | 82498 | 124.2 | 82955 | +691 | +131.1 | strong |
-| Call | 82800 | 3035260 | 3035247 | 246.2 | 82576 | 100.2 | 83046 | +782 | +145.9 | strong |
-| Call | 82900 | 2228000 | 2227998 | 228.9 | 82639 | 79.8 | 83129 | +864 | +149.1 | strong |
-| Call | 83000 | 5100340 | 5100333 | 163.6 | 82492 | 63.9 | 83164 | +899 | +99.7 | strong |
-| Call | 83100 | 1679080 | 1679078 | 157.9 | 82628 | 50.3 | 83258 | +993 | +107.6 | strong |
-| Call | 83200 | 1479940 | 1479939 | 131.7 | 82654 | 39.4 | 83332 | +1067 | +92.3 | strong |
-| Call | 83300 | 1406240 | 1406240 | 118.8 | 82711 | 30.9 | 83419 | +1154 | +88.0 | strong |
-| Call | 83400 | 1341100 | 1341100 | 82.5 | 82621 | 24.3 | 83483 | +1218 | +58.2 | strong |
-| Put | 81100 | 660720 | 660720 | 26.4 | 82570 | 17.6 | 81074 | +1191 | +8.8 | strong |
-| Put | 81200 | 578520 | 578520 | 36.0 | 82642 | 22.6 | 81164 | +1101 | +13.3 | strong |
-| Put | 81300 | 774600 | 774600 | 33.6 | 82609 | 28.9 | 81266 | +998 | +4.7 | strong |
-| Put | 81400 | 751400 | 751400 | 41.0 | 82661 | 37.1 | 81359 | +906 | +3.8 | strong |
-| Put | 81500 | 1888980 | 1888940 | 55.3 | 82603 | 47.9 | 81445 | +820 | +7.5 | strong |
-| Put | 81600 | 884440 | 884440 | 53.6 | 82670 | 60.8 | 81546 | +718 | -7.2 | strong |
-| Put | 81700 | 1109860 | 1109860 | 86.1 | 82575 | 78.0 | 81614 | +651 | +8.1 | strong |
-| Put | 81800 | 1213240 | 1213240 | 73.1 | 82699 | 98.2 | 81727 | +538 | -25.1 | strong |
-| Put | 81900 | 1189040 | 1189040 | 136.4 | 82481 | 122.5 | 81764 | +501 | +13.9 | strong |
-| Put | 82000 | 2493280 | 2493263 | 91.8 | 82755 | 152.8 | 81908 | +356 | -61.0 | medium |
-| Put | 82100 | 1366980 | 1366980 | 162.6 | 82508 | 186.5 | 81937 | +327 | -23.9 | medium |
-| Put | 82200 | 1613280 | 1613280 | 135.4 | 82698 | 227.9 | 82065 | +200 | -92.5 | medium |
-| Put | 82300 | 1205960 | 1205960 | 105.2 | 82820 | 275.6 | 82195 | +70 | -170.3 | weak |
-| Put | 82400 | 836800 | 836800 | 114.2 | 82861 | 329.2 | 82286 | -21 | -215.0 | weak |
-| Put | 82500 | 1177160 | 1177159 | 167.9 | 82819 | 386.3 | 82332 | -67 | -218.4 | weak |
-| Put | 82600 | 571180 | 571180 | 154.5 | 82883 | 452.9 | 82445 | -181 | -298.4 | weak |
-| Put | 82700 | 518600 | 518600 | 181.7 | 82884 | 524.1 | 82518 | -254 | -342.5 | weak |
-| Put | 82800 | 459620 | 459620 | 216.6 | 82877 | 597.0 | 82583 | -319 | -380.4 | weak |
-| Put | 82900 | 380760 | 380760 | 264.3 | 82866 | 675.0 | 82636 | -371 | -410.7 | weak |
-| Put | 83000 | 505840 | 505834 | 346.2 | 82844 | 762.5 | 82654 | -389 | -416.4 | weak |
-| Put | 83100 | 104820 | 104820 | 409.2 | 82820 | 850.5 | 82691 | -426 | -441.3 | weak |
-| Put | 83200 | 59740 | 59740 | 472.4 | 82830 | 937.9 | 82728 | -463 | -465.5 | weak |
-| Put | 83300 | 61660 | 61660 | 489.2 | 82887 | 1038.5 | 82811 | -546 | -549.3 | weak |
-| Put | 83400 | 24880 | 24880 | 617.1 | 82828 | 1131.0 | 82783 | -518 | -513.9 | weak |
+| Call | 80400 | 4760 | 4760 | 1474.1 | 81804 | 1327.5 | 81874 | +328 | +146.7 | medium |
+| Call | 80500 | 9420 | 9420 | 1294.2 | 81734 | 1211.0 | 81794 | +248 | +83.1 | medium |
+| Call | 80600 | 4780 | 4780 | 1124.9 | 81674 | 1115.4 | 81725 | +178 | +9.5 | weak |
+| Call | 80700 | 5240 | 5240 | 1104.6 | 81748 | 1011.5 | 81805 | +258 | +93.0 | medium |
+| Call | 80800 | 7460 | 7460 | 1002.4 | 81737 | 921.5 | 81802 | +256 | +80.9 | medium |
+| Call | 80900 | 8340 | 8340 | 907.8 | 81736 | 830.1 | 81808 | +261 | +77.7 | medium |
+| Call | 81000 | 113360 | 113360 | 901.8 | 81807 | 741.5 | 81902 | +355 | +160.3 | medium |
+| Call | 81100 | 16580 | 16580 | 741.3 | 81735 | 656.7 | 81841 | +295 | +84.6 | medium |
+| Call | 81200 | 34320 | 34320 | 708.7 | 81778 | 577.4 | 81909 | +362 | +131.3 | medium |
+| Call | 81300 | 53280 | 53280 | 505.9 | 81662 | 496.6 | 81806 | +259 | +9.3 | medium |
+| Call | 81400 | 79140 | 79140 | 465.1 | 81694 | 424.0 | 81865 | +319 | +41.1 | medium |
+| Call | 81500 | 371620 | 371598 | 414.3 | 81711 | 357.6 | 81914 | +368 | +56.8 | strong |
+| Call | 81600 | 418700 | 418700 | 320.2 | 81667 | 299.8 | 81920 | +374 | +20.4 | strong |
+| Call | 81700 | 651480 | 651480 | 279.1 | 81680 | 245.8 | 81979 | +433 | +33.3 | strong |
+| Call | 81800 | 749860 | 749860 | 266.0 | 81737 | 196.2 | 82066 | +520 | +69.8 | strong |
+| Call | 81900 | 710040 | 710040 | 257.7 | 81811 | 156.9 | 82158 | +611 | +100.8 | strong |
+| Call | 82000 | 2050160 | 2050157 | 248.8 | 81854 | 124.7 | 82249 | +702 | +124.2 | strong |
+| Call | 82100 | 1140620 | 1140615 | 241.6 | 81935 | 100.6 | 82342 | +795 | +141.0 | strong |
+| Call | 82200 | 1366620 | 1366619 | 275.3 | 82105 | 79.0 | 82475 | +929 | +196.3 | strong |
+| Call | 82300 | 1370280 | 1370280 | 242.1 | 82144 | 63.1 | 82542 | +996 | +179.0 | strong |
+| Call | 82400 | 1309840 | 1309840 | 212.1 | 82143 | 51.5 | 82612 | +1066 | +160.7 | strong |
+| Call | 82500 | 2960220 | 2960219 | 196.1 | 82140 | 41.5 | 82696 | +1150 | +154.5 | strong |
+| Call | 82600 | 1844020 | 1844020 | 198.2 | 82260 | 33.9 | 82798 | +1252 | +164.2 | strong |
+| Call | 82700 | 1627640 | 1627632 | 229.0 | 82414 | 30.0 | 82929 | +1383 | +199.0 | strong |
+| Put | 80400 | 438700 | 438700 | 13.3 | 82052 | 6.8 | 80387 | +1160 | +6.6 | strong |
+| Put | 80500 | 1302620 | 1302620 | 14.5 | 82300 | 8.2 | 80486 | +1061 | +6.2 | strong |
+| Put | 80600 | 660440 | 660440 | 19.1 | 82107 | 10.9 | 80581 | +966 | +8.2 | strong |
+| Put | 80700 | 886860 | 886860 | 23.5 | 81940 | 13.4 | 80677 | +870 | +10.1 | strong |
+| Put | 80800 | 1506660 | 1506660 | 22.5 | 82087 | 19.7 | 80777 | +769 | +2.8 | strong |
+| Put | 80900 | 1000800 | 1000800 | 31.4 | 81972 | 27.3 | 80869 | +678 | +4.1 | strong |
+| Put | 81000 | 2264600 | 2264599 | 39.0 | 82201 | 38.8 | 80961 | +585 | +0.2 | strong |
+| Put | 81100 | 694120 | 694120 | 42.3 | 82171 | 52.5 | 81058 | +489 | -10.2 | strong |
+| Put | 81200 | 874440 | 874440 | 53.0 | 82196 | 69.0 | 81147 | +399 | -16.0 | strong |
+| Put | 81300 | 729740 | 729740 | 57.6 | 82311 | 90.0 | 81242 | +304 | -32.5 | medium |
+| Put | 81400 | 924200 | 924200 | 74.4 | 82278 | 118.9 | 81326 | +221 | -44.5 | medium |
+| Put | 81500 | 1291040 | 1291020 | 75.8 | 82413 | 152.3 | 81424 | +122 | -76.5 | weak |
+| Put | 81600 | 694840 | 694840 | 124.0 | 82213 | 190.3 | 81476 | +70 | -66.4 | weak |
+| Put | 81700 | 821100 | 821100 | 131.6 | 82293 | 237.8 | 81568 | -22 | -106.2 | weak |
+| Put | 81800 | 589980 | 589980 | 142.9 | 82338 | 290.1 | 81657 | -111 | -147.2 | weak |
+| Put | 81900 | 361820 | 361820 | 155.5 | 82373 | 352.6 | 81744 | -198 | -197.1 | weak |
+| Put | 82000 | 552120 | 552117 | 111.5 | 82666 | 419.8 | 81888 | -342 | -308.3 | weak |
+| Put | 82100 | 254760 | 254760 | 167.7 | 82485 | 495.1 | 81932 | -386 | -327.3 | weak |
+| Put | 82200 | 296540 | 296540 | 143.8 | 82669 | 575.0 | 82056 | -510 | -431.2 | weak |
+| Put | 82300 | 276360 | 276360 | 105.2 | 82820 | 659.1 | 82195 | -648 | -553.9 | weak |
+| Put | 82400 | 226960 | 226960 | 115.3 | 82859 | 747.0 | 82285 | -738 | -631.6 | weak |
+| Put | 82500 | 387640 | 387640 | 167.9 | 82819 | 824.0 | 82332 | -786 | -656.1 | weak |
+| Put | 82600 | 292720 | 292720 | 154.5 | 82883 | 932.6 | 82445 | -899 | -778.1 | weak |
+| Put | 82700 | 219100 | 219100 | 181.7 | 82884 | 1021.9 | 82518 | -972 | -840.2 | weak |
 
 ## Strong vs weak writers, monthly 2027-01-28
 
-Strongest call writers at 82000, strongest put writers at 82000; weakest call writers at -, weakest put writers at 84000. Covers 74% of near-money call OI and 82% of put OI (the rest was open before it was watched, so its selling price is unknown).
+Strongest call writers at 82000, strongest put writers at 82000; weakest call writers at -, weakest put writers at 83000. Covers 82% of near-money call OI and 87% of put OI (the rest was open before it was watched, so its selling price is unknown).
 
 | Side | Strike | OI | Of which tracked | Avg sold at | Spot when sold | Now | Break-even | Cushion (pts) | Writer P&L (pts) | Strength |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Call | 81500 | 525 | 525 | 2099.9 | 82369 | 1921.0 | 83600 | +1335 | +179.0 | strong |
-| Call | 81800 | 825 | 825 | 1763.3 | 82265 | 1763.3 | 83563 | +1299 | +0.0 | strong |
-| Call | 82000 | 11150 | 11150 | 1810.3 | 82503 | 1650.0 | 83810 | +1546 | +160.3 | strong |
-| Call | 82100 | 300 | 300 | 1534.0 | 82088 | 1534.0 | 83634 | +1369 | +0.0 | strong |
-| Call | 82200 | 1650 | 1650 | 1494.0 | 82210 | 1459.3 | 83694 | +1429 | +34.7 | strong |
-| Call | 82300 | 325 | 275 | 1416.2 | 82088 | 1416.2 | 83716 | +1452 | +0.0 | strong |
-| Call | 82400 | 600 | 586 | 1350.2 | 82062 | 1543.2 | 83750 | +1486 | -193.0 | strong |
-| Call | 82500 | 10775 | 8876 | 1262.3 | 82051 | 1311.8 | 83762 | +1498 | -49.5 | strong |
-| Call | 82600 | 975 | 961 | 1268.8 | 82127 | 1403.8 | 83869 | +1604 | -135.1 | strong |
-| Call | 82700 | 1125 | 847 | 1263.3 | 82213 | 1300.0 | 83963 | +1699 | -36.7 | strong |
-| Call | 82800 | 1250 | 550 | 1165.0 | 82108 | 1112.7 | 83965 | +1700 | +52.3 | strong |
-| Call | 82900 | 1300 | 488 | 1167.5 | 82258 | 1418.0 | 84068 | +1803 | -250.5 | strong |
-| Call | 83000 | 11875 | 6202 | 1097.2 | 82197 | 1061.0 | 84097 | +1833 | +36.2 | strong |
-| Call | 83100 | 1175 | 361 | 1053.8 | 82247 | 1006.7 | 84154 | +1889 | +47.1 | strong |
-| Call | 83200 | 1475 | 777 | 988.6 | 82181 | 1116.5 | 84189 | +1924 | -127.9 | strong |
-| Call | 83300 | 1475 | 450 | 942.6 | 82193 | 883.2 | 84243 | +1978 | +59.4 | strong |
-| Call | 83400 | 1000 | 375 | 875.0 | 82135 | 847.0 | 84275 | +2010 | +27.9 | strong |
-| Put | 81100 | 1625 | 1625 | 517.8 | 82272 | 528.2 | 80582 | +1682 | -10.4 | strong |
-| Put | 81200 | 1300 | 1300 | 532.2 | 82280 | 521.5 | 80668 | +1597 | +10.6 | strong |
-| Put | 81300 | 475 | 475 | 531.2 | 82379 | 551.6 | 80769 | +1496 | -20.4 | strong |
-| Put | 81400 | 275 | 275 | 526.6 | 82459 | 466.9 | 80873 | +1391 | +59.7 | strong |
-| Put | 81500 | 2050 | 2050 | 671.5 | 82146 | 624.0 | 80829 | +1436 | +47.5 | strong |
-| Put | 81600 | 1125 | 1125 | 767.6 | 81924 | 588.8 | 80832 | +1432 | +178.9 | strong |
-| Put | 81700 | 750 | 750 | 767.5 | 81999 | 700.0 | 80932 | +1332 | +67.5 | strong |
-| Put | 81800 | 1975 | 1975 | 795.7 | 82280 | 716.5 | 81004 | +1260 | +79.2 | strong |
-| Put | 81900 | 2150 | 2150 | 795.5 | 82341 | 740.6 | 81105 | +1160 | +54.9 | strong |
-| Put | 82000 | 10175 | 9520 | 708.7 | 82543 | 777.6 | 81291 | +973 | -69.0 | strong |
-| Put | 82100 | 1400 | 1400 | 823.7 | 82415 | 954.5 | 81276 | +988 | -130.9 | strong |
-| Put | 82200 | 1075 | 1055 | 873.5 | 82427 | 856.6 | 81326 | +938 | +16.9 | strong |
-| Put | 82300 | 825 | 825 | 933.6 | 82314 | 918.2 | 81366 | +898 | +15.4 | strong |
-| Put | 82400 | 1950 | 1672 | 1070.6 | 82107 | 725.0 | 81329 | +935 | +345.6 | strong |
-| Put | 82500 | 10775 | 9437 | 1106.6 | 82026 | 978.6 | 81393 | +871 | +128.0 | strong |
-| Put | 82600 | 700 | 654 | 912.4 | 82300 | 860.0 | 81688 | +577 | +52.4 | strong |
-| Put | 82700 | 900 | 866 | 1094.8 | 82315 | 1075.8 | 81605 | +659 | +18.9 | strong |
-| Put | 82800 | 525 | 486 | 1181.2 | 82273 | 1120.0 | 81619 | +646 | +61.1 | strong |
-| Put | 82900 | 850 | 824 | 1203.5 | 82301 | 958.4 | 81697 | +568 | +245.1 | strong |
-| Put | 83000 | 12350 | 8963 | 1222.5 | 82381 | 1205.5 | 81778 | +487 | +17.0 | strong |
-| Put | 83100 | 1425 | 1385 | 1226.4 | 82451 | 994.2 | 81874 | +391 | +232.2 | strong |
-| Put | 83200 | 450 | 431 | 1200.8 | 82530 | 1024.0 | 81999 | +265 | +176.8 | medium |
-| Put | 83300 | 225 | 142 | 1314.2 | 82393 | 1214.9 | 81986 | +279 | +99.3 | medium |
-| Put | 83400 | 550 | 500 | 1403.9 | 82386 | 1462.2 | 81996 | +268 | -58.4 | medium |
+| Call | 81000 | 900 | 900 | 2009.4 | 81767 | 1890.3 | 83009 | +1463 | +119.1 | strong |
+| Call | 81500 | 1150 | 1150 | 1820.8 | 81975 | 1594.8 | 83321 | +1774 | +226.0 | strong |
+| Call | 81800 | 1100 | 1100 | 1693.8 | 82133 | 1402.0 | 83494 | +1947 | +291.8 | strong |
+| Call | 81900 | 550 | 550 | 1373.8 | 81717 | 1373.8 | 83274 | +1727 | +0.0 | strong |
+| Call | 82000 | 17275 | 17275 | 1596.7 | 82159 | 1308.2 | 83597 | +2050 | +288.5 | strong |
+| Call | 82100 | 1175 | 1175 | 1310.9 | 81794 | 1267.8 | 83411 | +1864 | +43.2 | strong |
+| Call | 82200 | 2200 | 2200 | 1410.9 | 82062 | 1178.9 | 83611 | +2064 | +232.0 | strong |
+| Call | 82300 | 1775 | 1726 | 1212.8 | 81781 | 1126.0 | 83513 | +1966 | +86.8 | strong |
+| Call | 82400 | 2000 | 1986 | 1193.7 | 81838 | 1060.5 | 83594 | +2047 | +133.2 | strong |
+| Call | 82500 | 18525 | 16629 | 1169.0 | 81888 | 1061.6 | 83669 | +2123 | +107.4 | strong |
+| Call | 82600 | 1375 | 1362 | 1222.4 | 82084 | 983.0 | 83822 | +2276 | +239.5 | strong |
+| Call | 82700 | 1550 | 1272 | 1210.5 | 82149 | 962.0 | 83910 | +2364 | +248.5 | strong |
+| Put | 80400 | 100 | 75 | 394.6 | 82400 | 546.6 | 80005 | +1541 | -152.0 | strong |
+| Put | 80500 | 3600 | 3600 | 545.8 | 81653 | 542.2 | 79954 | +1592 | +3.6 | strong |
+| Put | 80600 | 50 | 50 | 389.9 | 82501 | 327.1 | 80210 | +1336 | +62.8 | strong |
+| Put | 80700 | 75 | 75 | 410.4 | 82405 | 310.0 | 80290 | +1257 | +100.5 | strong |
+| Put | 80800 | 75 | 75 | 462.6 | 82193 | 560.2 | 80337 | +1209 | -97.7 | strong |
+| Put | 80900 | 100 | 100 | 546.7 | 82159 | 337.4 | 80353 | +1193 | +209.2 | strong |
+| Put | 81000 | 7425 | 4752 | 621.7 | 81922 | 666.5 | 80378 | +1168 | -44.8 | strong |
+| Put | 81100 | 1625 | 1625 | 521.8 | 82256 | 650.5 | 80578 | +968 | -128.6 | strong |
+| Put | 81200 | 1625 | 1625 | 577.5 | 82156 | 719.7 | 80622 | +924 | -142.2 | strong |
+| Put | 81300 | 850 | 850 | 653.5 | 82040 | 786.4 | 80647 | +900 | -132.9 | strong |
+| Put | 81400 | 275 | 275 | 526.6 | 82459 | 466.9 | 80873 | +673 | +59.7 | strong |
+| Put | 81500 | 2000 | 2000 | 747.9 | 81955 | 849.1 | 80752 | +794 | -101.2 | strong |
+| Put | 81600 | 1125 | 1125 | 767.6 | 81924 | 588.8 | 80832 | +714 | +178.9 | strong |
+| Put | 81700 | 825 | 825 | 779.9 | 81958 | 903.9 | 80920 | +626 | -124.0 | strong |
+| Put | 81800 | 1750 | 1750 | 795.7 | 82280 | 1014.4 | 81004 | +542 | -218.7 | strong |
+| Put | 81900 | 2100 | 2100 | 795.5 | 82341 | 986.2 | 81105 | +442 | -190.8 | strong |
+| Put | 82000 | 15900 | 15267 | 846.8 | 82199 | 1046.7 | 81153 | +393 | -199.9 | strong |
+| Put | 82100 | 725 | 725 | 831.9 | 82395 | 1158.5 | 81268 | +278 | -326.6 | medium |
+| Put | 82200 | 750 | 738 | 898.7 | 82338 | 1121.5 | 81301 | +245 | -222.7 | medium |
+| Put | 82300 | 850 | 850 | 1030.5 | 82041 | 1169.2 | 81269 | +277 | -138.6 | medium |
+| Put | 82400 | 1950 | 1672 | 1070.6 | 82107 | 725.0 | 81329 | +217 | +345.6 | medium |
+| Put | 82500 | 10400 | 9134 | 1109.8 | 82019 | 1299.3 | 81390 | +156 | -189.5 | weak |
+| Put | 82600 | 350 | 332 | 975.0 | 82199 | 1325.8 | 81625 | -79 | -350.9 | weak |
+| Put | 82700 | 825 | 797 | 1125.4 | 82247 | 1390.0 | 81575 | -28 | -264.6 | weak |
 
 ## 30-minute patterns (Nifty move to that day's close)
 
@@ -136,158 +131,160 @@ Strongest call writers at 82000, strongest put writers at 82000; weakest call wr
 |---|---|---|---|---|---|---|---|
 | monthly | PCR flat · quiet OI · walls same · mid walls | 43 | 68% | +0.17% | -0.56 to +0.97% |  | no clear direction |
 | monthly | PCR flat · quiet OI · walls same · near put wall | 32 | 63% | +0.14% | -0.34 to +0.52% |  | no clear direction |
-| monthly | PCR up · put writing · walls same · near put wall | 25 | 54% | +0.04% | -1.29 to +1.17% |  | no clear direction |
+| monthly | PCR up · put writing · walls same · near put wall | 25 | 50% | +0.00% | -1.29 to +1.17% |  | no clear direction |
 | monthly | PCR flat · put and call writing · walls same · near put wall | 23 | 70% | -0.04% | -0.94 to +0.47% |  | no clear direction |
-| weekly | PCR down · call writing · walls same · mid walls | 21 | 38% | -0.11% | -0.70 to +0.77% | 25% of 4 | no clear direction |
+| weekly | PCR down · call writing · walls same · mid walls | 22 | 36% | -0.15% | -1.25 to +0.77% | 25% of 4 | no clear direction |
 | monthly | PCR flat · quiet OI · walls same · near call wall | 18 | 44% | -0.07% | -0.69 to +1.20% |  | no clear direction |
 | weekly | PCR flat · quiet OI · walls same · near call wall | 16 | 67% | -0.01% | -0.32 to +0.24% | 67% of 3 | too few (3/10) |
 | weekly | PCR flat · quiet OI · walls same · mid walls | 15 | 0% | -0.16% | -0.22 to -0.10% | 50% of 2 | too few (2/10) |
-| weekly | PCR up · put writing · walls same · mid walls | 14 | 57% | +0.08% | -0.64 to +0.97% | 60% of 5 | no clear direction |
+| weekly | PCR up · put writing · walls same · mid walls | 15 | 53% | +0.06% | -0.64 to +0.97% | 60% of 5 | no clear direction |
 | weekly | PCR flat · put and call writing · walls same · near call wall | 14 | 85% | +0.11% | -0.40 to +0.65% | 60% of 5 | up |
 | weekly | PCR down · put and call writing · walls same · mid walls | 12 | 50% | -0.08% | -0.63 to +0.24% | 50% of 4 | no clear direction |
 | weekly | PCR up · put writing · walls same · near put wall | 12 | 75% | +0.01% | -0.86 to +0.47% | 0% of 4 | no clear direction |
-| monthly | PCR flat · put and call writing · walls same · near call wall | 11 | 44% | +0.07% | -0.21 to +0.69% |  | too few (9/10) |
+| monthly | PCR flat · put and call writing · walls same · mid walls | 12 | 36% | -0.13% | -0.53 to +0.26% |  | no clear direction |
+| weekly | PCR down · call writing · walls same · near put wall | 12 | 50% | -0.11% | -0.87 to +0.56% | 0% of 3 | no clear direction |
 | weekly | PCR up · put and call writing · walls same · mid walls | 11 | 40% | -0.15% | -1.15 to +0.66% | 67% of 3 | no clear direction |
-| weekly | PCR down · call writing · walls same · near put wall | 11 | 70% | +0.07% | -0.56 to +0.56% | 0% of 3 | no clear direction |
+| monthly | PCR flat · put and call writing · walls same · near call wall | 11 | 44% | +0.07% | -0.21 to +0.69% |  | too few (9/10) |
 | weekly | PCR up · put writing · walls same · near call wall | 10 | 90% | +0.33% | -0.10 to +1.01% | 25% of 4 | up |
-| weekly | PCR down · call writing · walls down · near call wall | 9 | 56% | +0.11% | -1.14 to +1.17% | 67% of 3 | too few (9/10) |
-| weekly | PCR down · unwinding · walls same · near call wall | 9 | 100% | +0.37% | +0.02 to +0.63% | 50% of 4 | too few (5/10) |
+| weekly | PCR up · put and call writing · walls same · near put wall | 10 | 70% | +0.24% | -0.69 to +1.05% | 20% of 5 | no clear direction |
 | weekly | PCR down · call writing · walls same · near call wall | 9 | 44% | -0.05% | -0.52 to +1.23% | 33% of 3 | too few (9/10) |
-| weekly | PCR up · put and call writing · walls same · near put wall | 9 | 78% | +0.35% | -0.41 to +1.05% | 20% of 5 | too few (9/10) |
+| weekly | PCR down · unwinding · walls same · near call wall | 9 | 100% | +0.37% | +0.02 to +0.63% | 50% of 4 | too few (5/10) |
 | weekly | PCR down · put and call writing · walls same · near put wall | 9 | 44% | -0.25% | -0.94 to +0.61% | 0% of 2 | too few (9/10) |
-| monthly | PCR flat · put and call writing · walls same · mid walls | 9 | 50% | -0.11% | -0.53 to +0.26% |  | too few (8/10) |
+| weekly | PCR down · call writing · walls down · near call wall | 9 | 56% | +0.11% | -1.14 to +1.17% | 67% of 3 | too few (9/10) |
 | weekly | PCR flat · put and call writing · walls same · mid walls | 8 | 38% | -0.20% | -0.74 to +0.20% | 50% of 2 | too few (8/10) |
-| monthly | PCR down · put and call writing · walls same · mid walls | 8 | 71% | +0.08% | -0.79 to +0.56% | 100% of 1 | too few (7/10) |
-| monthly | PCR down · call writing · walls same · near put wall | 8 | 62% | -0.08% | -0.70 to +0.25% |  | too few (8/10) |
-| weekly | PCR down · unwinding · walls same · mid walls | 7 | 25% | -0.04% | -0.11 to +0.06% | 67% of 3 | too few (4/10) |
-| monthly | PCR down · put and call writing · walls same · near put wall | 7 | 80% | +0.20% | -0.05 to +0.48% |  | too few (5/10) |
-| monthly | PCR down · put and call writing · walls same · near call wall | 7 | 43% | +0.16% | -0.22 to +0.89% |  | too few (7/10) |
+| monthly | PCR down · put and call writing · walls same · mid walls | 8 | 71% | -0.05% | -1.66 to +0.56% | 100% of 1 | too few (7/10) |
+| monthly | PCR down · call writing · walls same · near put wall | 8 | 62% | -0.19% | -1.25 to +0.25% |  | too few (8/10) |
 | monthly | PCR down · call writing · walls same · near call wall | 7 | 60% | +0.04% | -0.52 to +0.72% |  | too few (5/10) |
-| monthly | PCR flat · call writing · walls same · near put wall | 7 | 57% | +0.12% | -0.12 to +0.54% |  | too few (7/10) |
+| monthly | PCR down · put and call writing · walls same · near put wall | 7 | 80% | +0.20% | -0.05 to +0.48% |  | too few (5/10) |
 | weekly | PCR up · put writing · walls up · near put wall | 7 | 57% | +0.13% | -0.33 to +0.80% | 0% of 4 | too few (7/10) |
+| weekly | PCR flat · unwinding · walls same · near put wall | 7 | 43% | -0.04% | -0.29 to +0.25% | 25% of 4 | too few (7/10) |
 | weekly | PCR up · put writing · walls up · mid walls | 7 | 43% | +0.04% | -0.80 to +1.05% | 100% of 3 | too few (7/10) |
-| weekly | PCR down · put and call writing · walls same · near call wall | 7 | 86% | +0.51% | -0.15 to +1.20% | 33% of 3 | too few (7/10) |
+| monthly | PCR flat · call writing · walls same · near put wall | 7 | 57% | +0.12% | -0.12 to +0.54% |  | too few (7/10) |
+| monthly | PCR down · put and call writing · walls same · near call wall | 7 | 43% | +0.16% | -0.22 to +0.89% |  | too few (7/10) |
 | monthly | PCR up · put and call writing · walls same · near put wall | 7 | 33% | -0.18% | -0.50 to +0.34% |  | too few (6/10) |
+| weekly | PCR down · unwinding · walls same · mid walls | 7 | 25% | -0.04% | -0.11 to +0.06% | 67% of 3 | too few (4/10) |
+| weekly | PCR down · put and call writing · walls same · near call wall | 7 | 86% | +0.51% | -0.15 to +1.20% | 33% of 3 | too few (7/10) |
+| weekly | PCR up · unwinding · walls same · near put wall | 6 | 60% | +0.08% | -0.44 to +0.58% | 50% of 4 | too few (5/10) |
+| weekly | PCR up · put and call writing · walls same · near call wall | 6 | 67% | +0.27% | -0.28 to +1.00% | 0% of 3 | too few (6/10) |
+| weekly | PCR flat · put and call writing · walls same · near put wall | 6 | 100% | +0.59% | +0.11 to +0.97% | 0% of 2 | too few (6/10) |
+| weekly | PCR down · call writing · walls down · mid walls | 6 | 33% | -0.23% | -0.95 to +0.44% | 67% of 3 | too few (6/10) |
 | weekly | PCR up · put and call writing · walls down · mid walls | 6 | 25% | -0.31% | -1.30 to +0.86% | 67% of 3 | too few (4/10) |
 | weekly | PCR down · unwinding · walls same · near put wall | 6 | 60% | +0.05% | -0.34 to +0.41% | 0% of 2 | too few (5/10) |
-| weekly | PCR up · put and call writing · walls same · near call wall | 6 | 67% | +0.27% | -0.28 to +1.00% | 0% of 3 | too few (6/10) |
-| weekly | PCR down · call writing · walls down · mid walls | 6 | 33% | -0.23% | -0.95 to +0.44% | 67% of 3 | too few (6/10) |
-| weekly | PCR flat · put and call writing · walls same · near put wall | 6 | 100% | +0.59% | +0.11 to +0.97% | 0% of 2 | too few (6/10) |
-| weekly | PCR flat · unwinding · walls same · near put wall | 6 | 50% | -0.03% | -0.29 to +0.25% | 25% of 4 | too few (6/10) |
 | weekly | PCR up · unwinding · walls same · near call wall | 5 | 75% | +0.09% | -0.25 to +0.32% | 50% of 2 | too few (4/10) |
-| weekly | PCR down · unwinding · walls down · mid walls | 5 | 100% | +0.03% | +0.02 to +0.05% | 100% of 4 | too few (2/10) |
+| weekly | PCR down · put and call writing · walls up · near put wall | 5 | 60% | +0.16% | -0.31 to +1.08% | 33% of 3 | too few (5/10) |
+| monthly | PCR flat · unwinding · walls same · near put wall | 5 | 33% | -0.19% | -0.69 to +0.13% |  | too few (3/10) |
 | monthly | PCR up · put and call writing · walls down · near call wall | 5 | 50% | -0.16% | -0.51 to +0.07% |  | too few (4/10) |
 | monthly | PCR down · put and call writing · walls up · near put wall | 5 | 75% | +0.09% | -1.14 to +0.86% |  | too few (4/10) |
-| weekly | PCR up · unwinding · walls same · near put wall | 5 | 60% | +0.08% | -0.44 to +0.58% | 50% of 4 | too few (5/10) |
-| weekly | PCR down · put and call writing · walls up · near put wall | 5 | 60% | +0.16% | -0.31 to +1.08% | 33% of 3 | too few (5/10) |
+| weekly | PCR down · unwinding · walls down · mid walls | 5 | 100% | +0.03% | +0.02 to +0.05% | 100% of 4 | too few (2/10) |
 | weekly | PCR down · put and call writing · walls down · mid walls | 4 | 50% | -0.03% | -0.51 to +0.54% | 50% of 2 | too few (4/10) |
-| monthly | PCR up · put writing · walls same · mid walls | 4 | 75% | +0.15% | -0.22 to +0.54% |  | too few (4/10) |
-| weekly | PCR up · put and call writing · walls down · near call wall | 4 | 75% | +0.08% | -0.69 to +0.67% | 33% of 3 | too few (4/10) |
-| monthly | PCR down · call writing · walls up · near put wall | 4 | 50% | -0.01% | -0.15 to +0.15% |  | too few (4/10) |
-| monthly | PCR flat · put and call writing · walls down · near call wall | 4 | 25% | -0.03% | -0.21 to +0.26% |  | too few (4/10) |
 | monthly | PCR up · put writing · walls same · near call wall | 4 | 100% | +0.09% | +0.05 to +0.14% |  | too few (4/10) |
-| monthly | PCR flat · put writing · walls same · mid walls | 4 | 100% | +0.28% | +0.05 to +0.59% |  | too few (4/10) |
-| weekly | PCR up · put and call writing · walls up · mid walls | 4 | 33% | -0.30% | -0.79 to +0.27% | 50% of 2 | too few (3/10) |
+| weekly | PCR up · put and call writing · walls down · near call wall | 4 | 75% | +0.08% | -0.69 to +0.67% | 33% of 3 | too few (4/10) |
 | weekly | PCR up · put writing · walls down · mid walls | 4 | 25% | -0.20% | -0.51 to +0.16% | 67% of 3 | too few (4/10) |
-| monthly | PCR flat · unwinding · walls same · near put wall | 4 | 50% | +0.05% | -0.02 to +0.13% |  | too few (2/10) |
+| monthly | PCR flat · put and call writing · walls down · near call wall | 4 | 25% | -0.03% | -0.21 to +0.26% |  | too few (4/10) |
+| monthly | PCR down · call writing · walls up · near put wall | 4 | 50% | -0.01% | -0.15 to +0.15% |  | too few (4/10) |
+| monthly | PCR up · put writing · walls same · mid walls | 4 | 75% | +0.15% | -0.22 to +0.54% |  | too few (4/10) |
+| monthly | PCR flat · put and call writing · walls up · mid walls | 4 | 50% | -0.02% | -0.10 to +0.06% |  | too few (2/10) |
+| monthly | PCR flat · put writing · walls same · mid walls | 4 | 100% | +0.28% | +0.05 to +0.59% |  | too few (4/10) |
+| weekly | PCR up · put and call writing · walls up · mid walls | 4 | 33% | -0.59% | -1.66 to +0.27% | 50% of 2 | too few (3/10) |
+| monthly | PCR down · call writing · walls same · mid walls | 3 | 50% | +0.30% | -0.35 to +0.94% |  | too few (2/10) |
 | monthly | PCR flat · call writing · walls same · near call wall | 3 | 67% | +0.10% | -0.54 to +0.80% |  | too few (3/10) |
 | weekly | PCR up · unwinding · walls up · mid walls | 3 | 50% | +0.10% | -0.01 to +0.20% | 100% of 1 | too few (2/10) |
-| weekly | PCR flat · call writing · walls same · near put wall | 3 | 100% | +0.23% | +0.13 to +0.41% | 0% of 1 | too few (3/10) |
-| weekly | PCR flat · put and call writing · walls up · near put wall | 3 | 33% | -0.29% | -0.62 to +0.28% | 50% of 2 | too few (3/10) |
-| monthly | PCR down · call writing · walls same · mid walls | 3 | 50% | +0.30% | -0.35 to +0.94% |  | too few (2/10) |
-| monthly | PCR flat · call writing · walls same · mid walls | 3 | 33% | -0.18% | -0.55 to +0.17% |  | too few (3/10) |
+| weekly | PCR up · unwinding · walls down · mid walls | 3 | 0% | -0.08% | -0.15 to -0.01% | 100% of 1 | too few (2/10) |
+| monthly | PCR flat · call writing · walls same · mid walls | 3 | 33% | -0.47% | -1.42 to +0.17% |  | too few (3/10) |
 | monthly | PCR down · unwinding · walls same · mid walls | 3 | 100% | +0.17% | +0.04 to +0.41% |  | too few (3/10) |
 | monthly | PCR down · quiet OI · walls same · mid walls | 3 | 0% | -0.11% | -0.12 to -0.09% |  | too few (3/10) |
+| monthly | PCR down · call writing · walls down · near call wall | 3 | 33% | -0.13% | -0.26 to +0.08% |  | too few (3/10) |
 | weekly | PCR flat · unwinding · walls same · near call wall | 3 | 33% | +0.17% | -0.12 to +0.62% | 50% of 2 | too few (3/10) |
-| monthly | PCR flat · put and call writing · walls up · mid walls | 3 | 100% | +0.06% | +0.06 to +0.06% |  | too few (1/10) |
+| weekly | PCR flat · put and call writing · walls up · near put wall | 3 | 33% | -0.29% | -0.62 to +0.28% | 50% of 2 | too few (3/10) |
 | weekly | PCR up · put writing · walls down · near call wall | 3 | 33% | -0.00% | -0.06 to +0.12% | 100% of 1 | too few (3/10) |
-| weekly | PCR up · unwinding · walls down · mid walls | 3 | 0% | -0.08% | -0.15 to -0.01% | 100% of 1 | too few (2/10) |
-| monthly | PCR flat · put and call writing · walls up · near put wall | 3 | 50% | -0.05% | -0.22 to +0.11% |  | too few (2/10) |
-| monthly | PCR up · quiet OI · walls same · mid walls | 3 | 33% | -0.01% | -0.05 to +0.03% |  | too few (3/10) |
-| monthly | PCR flat · quiet OI · walls down · near call wall | 3 | 67% | +0.37% | -0.15 to +1.23% |  | too few (3/10) |
 | monthly | PCR flat · put writing · walls same · near put wall | 3 | 67% | +0.17% | -0.20 to +0.55% |  | too few (3/10) |
+| weekly | PCR flat · call writing · walls same · near put wall | 3 | 100% | +0.23% | +0.13 to +0.41% | 0% of 1 | too few (3/10) |
 | monthly | PCR flat · unwinding · walls same · near call wall | 3 | 50% | +0.16% | -0.69 to +1.00% |  | too few (2/10) |
-| monthly | PCR flat · quiet OI · walls down · mid walls | 2 | 100% | +0.44% | +0.21 to +0.67% |  | too few (2/10) |
-| monthly | PCR flat · put writing · walls up · mid walls | 2 | 0% | -0.03% | -0.03 to -0.03% |  | too few (1/10) |
-| weekly | PCR down · put writing · walls same · mid walls | 2 | 50% | +0.15% | -0.11 to +0.42% | 50% of 2 | too few (2/10) |
+| monthly | PCR up · quiet OI · walls same · mid walls | 3 | 33% | -0.01% | -0.05 to +0.03% |  | too few (3/10) |
+| monthly | PCR flat · put and call writing · walls up · near put wall | 3 | 50% | -0.05% | -0.22 to +0.11% |  | too few (2/10) |
+| monthly | PCR flat · quiet OI · walls down · near call wall | 3 | 67% | +0.37% | -0.15 to +1.23% |  | too few (3/10) |
 | weekly | PCR down · unwinding · walls up · near put wall | 2 | 50% | -0.03% | -0.07 to +0.02% | 0% of 1 | too few (2/10) |
+| monthly | PCR flat · unwinding · walls same · mid walls | 2 | 50% | +0.02% | -0.21 to +0.24% |  | too few (2/10) |
+| weekly | PCR flat · unwinding · walls down · mid walls | 2 | 100% | +0.39% | +0.24 to +0.53% | 100% of 1 | too few (2/10) |
+| weekly | PCR flat · put writing · walls same · mid walls | 2 | 50% | -0.01% | -0.20 to +0.17% | 0% of 2 | too few (2/10) |
+| weekly | PCR flat · call writing · walls same · near call wall | 2 | 50% | +0.10% | -0.26 to +0.46% | 50% of 2 | too few (2/10) |
 | weekly | PCR flat · put and call writing · walls up · mid walls | 2 | 50% | -0.02% | -0.13 to +0.09% | 50% of 2 | too few (2/10) |
 | monthly | PCR down · put writing · walls up · near put wall | 2 | 50% | +0.24% | -0.01 to +0.49% |  | too few (2/10) |
-| monthly | PCR down · unwinding · walls up · near put wall | 2 | 50% | +0.01% | -0.18 to +0.20% |  | too few (2/10) |
 | monthly | PCR flat · put and call writing · walls down · mid walls | 2 | 50% | +0.04% | -0.14 to +0.21% |  | too few (2/10) |
-| monthly | PCR down · put and call writing · walls down · mid walls | 2 | 50% | +0.07% | -0.52 to +0.66% |  | too few (2/10) |
 | monthly | PCR down · put and call writing · walls up · mid walls | 2 | 100% | +0.54% | +0.47 to +0.62% |  | too few (2/10) |
-| monthly | PCR down · call writing · walls down · near call wall | 2 | 50% | -0.06% | -0.21 to +0.08% |  | too few (2/10) |
+| monthly | PCR down · put and call writing · walls down · mid walls | 2 | 50% | +0.07% | -0.52 to +0.66% |  | too few (2/10) |
+| monthly | PCR down · unwinding · walls up · near put wall | 2 | 50% | +0.01% | -0.18 to +0.20% |  | too few (2/10) |
+| weekly | PCR down · put writing · walls same · mid walls | 2 | 50% | +0.15% | -0.11 to +0.42% | 50% of 2 | too few (2/10) |
 | weekly | PCR up · unwinding · walls same · mid walls | 2 | 100% | +0.01% | +0.01 to +0.01% |  | too few (1/10) |
 | weekly | PCR up · unwinding · walls up · near put wall | 2 | 0% | -0.16% | -0.31 to -0.01% | 0% of 2 | too few (2/10) |
 | weekly | PCR up · put and call writing · walls up · near put wall | 2 | 100% | +0.80% | +0.51 to +1.09% | 0% of 1 | too few (2/10) |
 | weekly | PCR up · call writing · walls same · mid walls | 2 | 50% | -0.03% | -0.31 to +0.26% | 50% of 2 | too few (2/10) |
 | weekly | PCR up · unwinding · walls down · near call wall | 2 | 0% | -0.03% | -0.03 to -0.03% | 100% of 1 | too few (1/10) |
 | weekly | PCR up · unwinding · walls down · near put wall | 2 |  |  |  | 0% of 1 | too few (0/10) |
-| weekly | PCR flat · unwinding · walls down · mid walls | 2 | 100% | +0.39% | +0.24 to +0.53% | 100% of 1 | too few (2/10) |
-| weekly | PCR flat · call writing · walls same · near call wall | 2 | 50% | +0.10% | -0.26 to +0.46% | 50% of 2 | too few (2/10) |
-| monthly | PCR flat · unwinding · walls same · mid walls | 2 | 50% | +0.02% | -0.21 to +0.24% |  | too few (2/10) |
-| monthly | PCR up · call writing · walls down · near call wall | 2 | 100% | +0.01% | +0.01 to +0.01% |  | too few (1/10) |
-| monthly | PCR flat · quiet OI · walls down · near put wall | 2 | 50% | +0.09% | -0.36 to +0.54% |  | too few (2/10) |
+| monthly | PCR up · call writing · walls down · mid walls | 2 | 0% | -0.05% | -0.05 to -0.05% |  | too few (1/10) |
 | monthly | PCR flat · unwinding · walls up · mid walls | 2 | 100% | +0.38% | +0.34 to +0.42% |  | too few (2/10) |
+| monthly | PCR up · call writing · walls down · near call wall | 2 | 100% | +0.01% | +0.01 to +0.01% |  | too few (1/10) |
+| monthly | PCR flat · put writing · walls up · mid walls | 2 | 0% | -0.03% | -0.03 to -0.03% |  | too few (1/10) |
+| monthly | PCR flat · quiet OI · walls down · mid walls | 2 | 100% | +0.44% | +0.21 to +0.67% |  | too few (2/10) |
+| monthly | PCR flat · quiet OI · walls down · near put wall | 2 | 50% | +0.09% | -0.36 to +0.54% |  | too few (2/10) |
 | monthly | PCR flat · quiet OI · walls up · near put wall | 2 | 50% | +0.16% | -0.23 to +0.54% |  | too few (2/10) |
-| monthly | PCR up · put and call writing · walls down · near put wall | 2 | 50% | +0.09% | -0.07 to +0.24% |  | too few (2/10) |
-| monthly | PCR up · put and call writing · walls same · mid walls | 2 | 100% | +0.57% | +0.54 to +0.61% |  | too few (2/10) |
 | monthly | PCR up · put and call writing · walls up · near put wall | 2 | 100% | +0.93% | +0.89 to +0.97% |  | too few (2/10) |
+| monthly | PCR up · put and call writing · walls same · mid walls | 2 | 100% | +0.57% | +0.54 to +0.61% |  | too few (2/10) |
+| monthly | PCR up · put and call writing · walls down · near put wall | 2 | 50% | +0.09% | -0.07 to +0.24% |  | too few (2/10) |
+| monthly | PCR up · unwinding · walls down · near call wall | 2 | 0% | -0.68% | -0.78 to -0.57% |  | too few (2/10) |
+| monthly | PCR up · unwinding · walls same · near put wall | 2 | 0% | -0.49% | -0.87 to -0.10% |  | too few (2/10) |
+| weekly | PCR down · call writing · walls up · mid walls | 2 | 0% | -0.35% | -0.35 to -0.35% | 100% of 2 | too few (1/10) |
 | monthly | PCR up · quiet OI · walls down · near call wall | 2 | 100% | +0.19% | +0.12 to +0.26% |  | too few (2/10) |
 | monthly | PCR up · unwinding · walls down · near put wall | 2 | 100% | +0.24% | +0.23 to +0.25% |  | too few (2/10) |
-| monthly | PCR up · unwinding · walls same · near put wall | 2 | 0% | -0.10% | -0.10 to -0.10% |  | too few (1/10) |
-| weekly | PCR down · call writing · walls up · mid walls | 2 | 0% | -0.35% | -0.35 to -0.35% | 100% of 2 | too few (1/10) |
-| monthly | PCR up · unwinding · walls down · near call wall | 2 | 0% | -0.68% | -0.78 to -0.57% |  | too few (2/10) |
-| weekly | PCR flat · put writing · walls same · mid walls | 2 | 50% | -0.01% | -0.20 to +0.17% | 0% of 2 | too few (2/10) |
+| weekly | PCR down · call writing · walls down · near put wall | 2 | 50% | -0.05% | -0.42 to +0.32% |  | too few (2/10) |
 | weekly | PCR flat · put writing · walls up · near put wall | 2 | 100% | +0.51% | +0.48 to +0.54% | 50% of 2 | too few (2/10) |
-| monthly | PCR down · call writing · walls up · mid walls | 1 | 0% | -0.01% | -0.01 to -0.01% |  | too few (1/10) |
-| monthly | PCR down · call writing · walls up · near call wall | 1 | 100% | +0.16% | +0.16 to +0.16% |  | too few (1/10) |
-| monthly | PCR down · put and call writing · walls up · near call wall | 1 | 0% | -0.32% | -0.32 to -0.32% |  | too few (1/10) |
 | monthly | PCR down · put and call writing · walls down · near call wall | 1 | 100% | +0.05% | +0.05 to +0.05% |  | too few (1/10) |
+| monthly | PCR down · call writing · walls up · near call wall | 1 | 100% | +0.16% | +0.16 to +0.16% |  | too few (1/10) |
 | monthly | PCR down · call writing · walls down · near put wall | 1 | 0% | -0.64% | -0.64 to -0.64% |  | too few (1/10) |
-| monthly | PCR down · put writing · walls same · near call wall | 1 | 100% | +0.34% | +0.34 to +0.34% |  | too few (1/10) |
+| monthly | PCR down · put and call writing · walls up · near call wall | 1 | 0% | -0.32% | -0.32 to -0.32% |  | too few (1/10) |
+| monthly | PCR down · call writing · walls up · mid walls | 1 | 0% | -0.01% | -0.01 to -0.01% |  | too few (1/10) |
+| monthly | PCR down · put writing · walls same · near put wall | 1 | 0% | -0.54% | -0.54 to -0.54% |  | too few (1/10) |
 | monthly | PCR flat · put and call writing · walls down · near put wall | 1 | 0% | -0.69% | -0.69 to -0.69% |  | too few (1/10) |
 | monthly | PCR flat · call writing · walls up · near put wall | 1 | 100% | +0.05% | +0.05 to +0.05% |  | too few (1/10) |
-| monthly | PCR down · unwinding · walls same · near put wall | 1 | 0% | -0.64% | -0.64 to -0.64% |  | too few (1/10) |
-| monthly | PCR down · put writing · walls same · near put wall | 1 | 0% | -0.54% | -0.54 to -0.54% |  | too few (1/10) |
-| monthly | PCR down · quiet OI · walls up · mid walls | 1 | 0% | -0.14% | -0.14 to -0.14% |  | too few (1/10) |
-| monthly | PCR down · quiet OI · walls up · near put wall | 1 | 0% | -0.62% | -0.62 to -0.62% |  | too few (1/10) |
 | monthly | PCR down · unwinding · walls up · mid walls | 1 | 0% | -0.07% | -0.07 to -0.07% |  | too few (1/10) |
+| monthly | PCR down · unwinding · walls same · near put wall | 1 | 0% | -0.64% | -0.64 to -0.64% |  | too few (1/10) |
+| monthly | PCR down · quiet OI · walls up · near put wall | 1 | 0% | -0.62% | -0.62 to -0.62% |  | too few (1/10) |
+| monthly | PCR down · quiet OI · walls up · mid walls | 1 | 0% | -0.14% | -0.14 to -0.14% |  | too few (1/10) |
+| monthly | PCR down · put writing · walls same · near call wall | 1 | 100% | +0.34% | +0.34 to +0.34% |  | too few (1/10) |
 | monthly | PCR flat · put writing · walls down · near call wall | 1 | 0% | -0.03% | -0.03 to -0.03% |  | too few (1/10) |
 | monthly | PCR flat · put writing · walls up · near put wall | 1 | 0% | -0.81% | -0.81 to -0.81% |  | too few (1/10) |
+| monthly | PCR flat · unwinding · walls down · mid walls | 1 | 0% | -0.42% | -0.42 to -0.42% |  | too few (1/10) |
 | monthly | PCR flat · quiet OI · walls up · mid walls | 1 | 100% | +0.17% | +0.17 to +0.17% |  | too few (1/10) |
-| monthly | PCR flat · quiet OI · walls up · near call wall | 1 | 100% | +0.98% | +0.98 to +0.98% |  | too few (1/10) |
-| monthly | PCR flat · unwinding · walls up · near put wall | 1 | 0% | -0.03% | -0.03 to -0.03% |  | too few (1/10) |
-| monthly | PCR flat · put and call writing · walls up · near call wall | 1 | 0% | -0.08% | -0.08 to -0.08% |  | too few (1/10) |
 | monthly | PCR flat · put writing · walls same · near call wall | 1 | 100% | +0.24% | +0.24 to +0.24% |  | too few (1/10) |
+| monthly | PCR flat · put and call writing · walls up · near call wall | 1 | 0% | -0.08% | -0.08 to -0.08% |  | too few (1/10) |
 | monthly | PCR flat · put writing · walls down · mid walls | 1 | 100% | +0.04% | +0.04 to +0.04% |  | too few (1/10) |
+| monthly | PCR up · call writing · walls same · near call wall | 1 | 100% | +0.51% | +0.51 to +0.51% |  | too few (1/10) |
 | monthly | PCR up · call writing · walls same · near put wall | 1 | 100% | +0.22% | +0.22 to +0.22% |  | too few (1/10) |
 | weekly | PCR down · put and call writing · walls down · near call wall | 1 | 100% | +0.89% | +0.89 to +0.89% | 0% of 1 | too few (1/10) |
-| weekly | PCR down · call writing · walls down · near put wall | 1 | 100% | +0.32% | +0.32 to +0.32% |  | too few (1/10) |
-| monthly | PCR up · unwinding · walls same · near call wall | 1 | 0% | -0.42% | -0.42 to -0.42% |  | too few (1/10) |
-| monthly | PCR up · unwinding · walls same · mid walls | 1 | 0% | -0.04% | -0.04 to -0.04% |  | too few (1/10) |
-| monthly | PCR up · quiet OI · walls same · near call wall | 1 | 0% | -0.74% | -0.74 to -0.74% |  | too few (1/10) |
 | monthly | PCR up · unwinding · walls down · mid walls | 1 | 0% | -0.32% | -0.32 to -0.32% |  | too few (1/10) |
+| monthly | PCR up · unwinding · walls same · mid walls | 1 | 0% | -0.04% | -0.04 to -0.04% |  | too few (1/10) |
+| monthly | PCR up · unwinding · walls same · near call wall | 1 | 0% | -0.42% | -0.42 to -0.42% |  | too few (1/10) |
+| monthly | PCR up · put writing · walls down · near put wall | 1 | 0% | -1.15% | -1.15 to -1.15% |  | too few (1/10) |
 | monthly | PCR up · put writing · walls up · near put wall | 1 | 100% | +0.06% | +0.06 to +0.06% |  | too few (1/10) |
 | monthly | PCR up · quiet OI · walls down · near put wall | 1 | 100% | +0.86% | +0.86 to +0.86% |  | too few (1/10) |
-| monthly | PCR up · put writing · walls down · near call wall | 1 | 100% | +0.11% | +0.11 to +0.11% |  | too few (1/10) |
-| monthly | PCR up · put writing · walls down · near put wall | 1 | 0% | -1.15% | -1.15 to -1.15% |  | too few (1/10) |
-| monthly | PCR up · put and call writing · walls same · near call wall | 1 | 100% | +1.09% | +1.09 to +1.09% |  | too few (1/10) |
+| monthly | PCR up · quiet OI · walls same · near call wall | 1 | 0% | -0.74% | -0.74 to -0.74% |  | too few (1/10) |
 | monthly | PCR up · put and call writing · walls up · near call wall | 1 | 100% | +1.08% | +1.08 to +1.08% |  | too few (1/10) |
-| monthly | PCR up · call writing · walls down · mid walls | 1 | 0% | -0.05% | -0.05 to -0.05% |  | too few (1/10) |
+| monthly | PCR up · put writing · walls down · near call wall | 1 | 100% | +0.11% | +0.11 to +0.11% |  | too few (1/10) |
+| monthly | PCR up · put and call writing · walls same · near call wall | 1 | 100% | +1.09% | +1.09 to +1.09% |  | too few (1/10) |
+| monthly | PCR flat · quiet OI · walls up · near call wall | 1 | 100% | +0.98% | +0.98 to +0.98% |  | too few (1/10) |
+| monthly | PCR flat · unwinding · walls up · near put wall | 1 | 0% | -0.03% | -0.03 to -0.03% |  | too few (1/10) |
 | monthly | PCR up · call writing · walls down · near put wall | 1 | 100% | +0.02% | +0.02 to +0.02% |  | too few (1/10) |
-| monthly | PCR up · call writing · walls same · near call wall | 1 | 100% | +0.51% | +0.51 to +0.51% |  | too few (1/10) |
-| weekly | PCR down · put and call writing · walls up · mid walls | 1 | 0% | -0.01% | -0.01 to -0.01% | 0% of 1 | too few (1/10) |
+| weekly | PCR down · put writing · walls up · near put wall | 1 | 100% | +0.49% | +0.49 to +0.49% | 0% of 1 | too few (1/10) |
+| weekly | PCR down · unwinding · walls down · near put wall | 1 | 100% | +0.16% | +0.16 to +0.16% | 0% of 1 | too few (1/10) |
 | weekly | PCR flat · put and call writing · walls up · near call wall | 1 | 100% | +0.44% | +0.44 to +0.44% | 100% of 1 | too few (1/10) |
 | weekly | PCR flat · call writing · walls up · mid walls | 1 | 100% | +0.11% | +0.11 to +0.11% | 0% of 1 | too few (1/10) |
 | weekly | PCR flat · put and call writing · walls down · mid walls | 1 | 0% | -0.28% | -0.28 to -0.28% | 100% of 1 | too few (1/10) |
-| weekly | PCR flat · put and call writing · walls down · near call wall | 1 | 0% | -0.55% | -0.55 to -0.55% |  | too few (1/10) |
-| weekly | PCR down · unwinding · walls down · near put wall | 1 | 100% | +0.16% | +0.16 to +0.16% | 0% of 1 | too few (1/10) |
+| weekly | PCR flat · put and call writing · walls down · near call wall | 1 | 0% | -1.42% | -1.42 to -1.42% |  | too few (1/10) |
 | weekly | PCR down · unwinding · walls up · mid walls | 1 | 100% | +0.09% | +0.09 to +0.09% | 0% of 1 | too few (1/10) |
 | weekly | PCR flat · call writing · walls down · near call wall | 1 | 100% | +0.38% | +0.38 to +0.38% |  | too few (1/10) |
+| weekly | PCR flat · call writing · walls down · near put wall | 1 | 0% | -0.10% | -0.10 to -0.10% |  | too few (1/10) |
 | weekly | PCR flat · call writing · walls same · mid walls | 1 | 100% | +0.14% | +0.14 to +0.14% | 0% of 1 | too few (1/10) |
-| weekly | PCR down · put writing · walls up · near put wall | 1 | 100% | +0.49% | +0.49 to +0.49% | 0% of 1 | too few (1/10) |
+| weekly | PCR down · put and call writing · walls up · mid walls | 1 | 0% | -0.01% | -0.01 to -0.01% | 0% of 1 | too few (1/10) |
 | weekly | PCR flat · unwinding · walls up · near put wall | 1 |  |  |  |  | too few (0/10) |
 | weekly | PCR up · call writing · walls same · near call wall | 1 | 100% | +0.51% | +0.51 to +0.51% | 100% of 1 | too few (1/10) |
 | weekly | PCR flat · unwinding · walls up · mid walls | 1 |  |  |  |  | too few (0/10) |
@@ -300,7 +297,7 @@ Strongest call writers at 82000, strongest put writers at 82000; weakest call wr
 
 | Expiry | Pattern | Seen | Up after | Avg move next day | Range | Walls held to expiry | Lean |
 |---|---|---|---|---|---|---|---|
-| weekly | PCR down · put and call writing · walls down · near call wall | 3 | 33% | -0.20% | -0.54 to +0.10% | 100% of 2 | too few (3/10) |
+| weekly | PCR down · put and call writing · walls down · near call wall | 3 | 0% | -0.49% | -0.77 to -0.17% | 100% of 2 | too few (3/10) |
 | weekly | PCR up · put and call writing · walls same · mid walls | 3 | 33% | -0.26% | -1.17 to +1.33% | 100% of 1 | too few (3/10) |
 | monthly | PCR up · put and call writing · walls down · near put wall | 3 | 100% | +1.68% | +1.33 to +2.02% |  | too few (2/10) |
 | monthly | PCR down · put and call writing · walls down · near call wall | 2 | 100% | +0.08% | +0.08 to +0.08% |  | too few (1/10) |
@@ -320,10 +317,10 @@ Strongest call writers at 82000, strongest put writers at 82000; weakest call wr
 | monthly | PCR flat · put and call writing · walls down · near call wall | 1 | 100% | +0.91% | +0.91 to +0.91% |  | too few (1/10) |
 | monthly | PCR down · put writing · walls up · mid walls | 1 | 0% | -0.00% | -0.00 to -0.00% |  | too few (1/10) |
 | monthly | PCR down · unwinding · walls up · near call wall | 1 | 0% | -0.08% | -0.08 to -0.08% |  | too few (1/10) |
-| monthly | PCR up · put writing · walls same · near put wall | 1 |  |  |  |  | too few (0/10) |
 | monthly | PCR up · put and call writing · walls up · mid walls | 1 | 0% | -0.45% | -0.45 to -0.45% |  | too few (1/10) |
-| monthly | PCR up · put and call writing · walls same · near put wall | 1 | 100% | +0.10% | +0.10 to +0.10% |  | too few (1/10) |
+| monthly | PCR up · put and call writing · walls same · near put wall | 1 | 0% | -0.77% | -0.77 to -0.77% |  | too few (1/10) |
 | monthly | PCR up · put and call writing · walls same · near call wall | 1 | 100% | +0.13% | +0.13 to +0.13% |  | too few (1/10) |
+| monthly | PCR up · put and call writing · walls down · mid walls | 1 |  |  |  |  | too few (0/10) |
 | monthly | PCR flat · put and call writing · walls up · near put wall | 1 | 0% | -0.54% | -0.54 to -0.54% |  | too few (1/10) |
 | monthly | PCR up · call writing · walls same · mid walls | 1 | 0% | -1.09% | -1.09 to -1.09% |  | too few (1/10) |
 | weekly | PCR down · put and call writing · walls same · near call wall | 1 |  |  |  |  | too few (0/10) |
@@ -341,29 +338,29 @@ Strongest call writers at 82000, strongest put writers at 82000; weakest call wr
 
 | Layer | Expiry | Writers | Seen | Up after | Avg move | Lean |
 |---|---|---|---|---|---|---|
-| intraday | monthly | writers even · few weak writers | 220 | 52% | -0.00% | no clear direction |
+| intraday | monthly | writers even · few weak writers | 221 | 51% | -0.03% | no clear direction |
 | intraday | weekly | writers even · few weak writers | 188 | 61% | +0.10% | up |
-| intraday | monthly | call writers stronger · weak puts | 79 | 71% | +0.18% | up |
-| intraday | weekly | call writers stronger · weak puts | 59 | 61% | +0.16% | no clear direction |
-| intraday | weekly | call writers stronger · few weak writers | 56 | 51% | -0.06% | no clear direction |
-| intraday | monthly | writers even · weak puts | 27 | 54% | +0.09% | no clear direction |
+| intraday | monthly | call writers stronger · weak puts | 85 | 67% | +0.15% | up |
+| intraday | weekly | call writers stronger · weak puts | 66 | 52% | +0.08% | no clear direction |
+| intraday | weekly | call writers stronger · few weak writers | 57 | 49% | -0.08% | no clear direction |
+| intraday | monthly | writers even · weak puts | 28 | 52% | +0.07% | no clear direction |
 | intraday | monthly | put writers stronger · weak puts | 18 | 0% | -0.21% | too few (3/10) |
-| intraday | weekly | put writers stronger · few weak writers | 18 | 47% | -0.07% | no clear direction |
-| intraday | weekly | writers even · weak calls | 16 | 53% | -0.21% | no clear direction |
-| intraday | weekly | writers even · weak puts | 14 | 67% | +0.03% | no clear direction |
+| intraday | weekly | put writers stronger · few weak writers | 18 | 47% | -0.13% | no clear direction |
+| intraday | weekly | writers even · weak calls | 16 | 53% | -0.27% | no clear direction |
+| intraday | weekly | writers even · weak puts | 14 | 67% | -0.12% | no clear direction |
 | intraday | monthly | call writers stronger · few weak writers | 13 | 92% | +0.22% | up |
 | intraday | weekly | writers even · weak on both sides | 12 | 64% | +0.10% | no clear direction |
 | intraday | monthly | put writers stronger · few weak writers | 10 | 20% | -0.45% | no clear direction |
 | intraday | weekly | call writers stronger · weak on both sides | 7 | 0% | -0.16% | too few (6/10) |
 | intraday | weekly | put writers stronger · weak calls | 7 | 0% | -0.51% | too few (6/10) |
 | intraday | weekly | call writers stronger · weak calls | 1 | 100% | +0.09% | too few (1/10) |
-| day | monthly | writers even · few weak writers | 19 | 33% | -0.18% | no clear direction |
-| day | weekly | writers even · few weak writers | 15 | 36% | -0.31% | no clear direction |
-| day | monthly | call writers stronger · weak puts | 6 | 80% | +0.22% | too few (5/10) |
-| day | weekly | call writers stronger · few weak writers | 3 | 100% | +1.04% | too few (2/10) |
+| day | monthly | writers even · few weak writers | 18 | 28% | -0.23% | no clear direction |
+| day | weekly | writers even · few weak writers | 15 | 29% | -0.37% | no clear direction |
+| day | monthly | call writers stronger · weak puts | 7 | 80% | +0.22% | too few (5/10) |
+| day | weekly | call writers stronger · weak puts | 3 | 100% | +0.66% | too few (2/10) |
 | day | weekly | put writers stronger · few weak writers | 3 | 0% | -0.18% | too few (3/10) |
 | day | monthly | put writers stronger · weak puts | 2 | 100% | +1.82% | too few (1/10) |
-| day | weekly | call writers stronger · weak puts | 2 | 100% | +0.66% | too few (2/10) |
+| day | weekly | call writers stronger · few weak writers | 2 | 100% | +1.04% | too few (2/10) |
 | day | weekly | writers even · weak puts | 2 | 100% | +1.21% | too few (2/10) |
 | day | monthly | writers even · weak puts | 1 | 0% | -0.95% | too few (1/10) |
 | day | weekly | call writers stronger · weak on both sides | 1 |  |  | too few (0/10) |
@@ -379,14 +376,14 @@ Strongest call writers at 82000, strongest put writers at 82000; weakest call wr
 | intraday | monthly | writers even · few weak writers · weekly sideways · 125m up | 94 | 50% | -0.08% | no clear direction |
 | intraday | weekly | writers even · few weak writers · weekly sideways · 125m sideways | 72 | 72% | +0.27% | up |
 | intraday | weekly | writers even · few weak writers · weekly sideways · 125m up | 71 | 48% | -0.04% | no clear direction |
-| intraday | monthly | call writers stronger · weak puts · weekly bullish · 125m down | 41 | 74% | +0.18% | up |
-| intraday | weekly | call writers stronger · weak puts · weekly bullish · 125m down | 39 | 80% | +0.24% | up |
+| intraday | monthly | call writers stronger · weak puts · weekly bullish · 125m down | 47 | 65% | +0.14% | up |
+| intraday | weekly | call writers stronger · weak puts · weekly bullish · 125m down | 46 | 61% | +0.11% | no clear direction |
 | intraday | weekly | call writers stronger · few weak writers · weekly sideways · 125m sideways | 31 | 50% | +0.03% | no clear direction |
 | intraday | monthly | call writers stronger · weak puts · weekly sideways · 125m down | 23 | 95% | +0.24% | up |
 | intraday | weekly | writers even · few weak writers · weekly bullish · 125m down | 23 | 90% | +0.18% | up |
 | intraday | monthly | put writers stronger · weak puts · weekly sideways · 125m sideways | 18 | 0% | -0.21% | too few (3/10) |
 | intraday | weekly | writers even · few weak writers · weekly bullish · 125m sideways | 16 | 29% | -0.18% | no clear direction |
-| intraday | monthly | writers even · few weak writers · weekly bullish · 125m down | 14 | 58% | -0.08% | no clear direction |
+| intraday | monthly | writers even · few weak writers · weekly bullish · 125m down | 15 | 43% | -0.49% | no clear direction |
 | intraday | monthly | writers even · weak puts · weekly sideways · 125m sideways | 13 | 62% | +0.21% | no clear direction |
 | intraday | monthly | call writers stronger · few weak writers · weekly bullish · 125m down | 11 | 100% | +0.26% | up |
 | intraday | monthly | writers even · few weak writers · weekly sideways · 125m down | 10 | 44% | +0.11% | too few (9/10) |
@@ -394,23 +391,23 @@ Strongest call writers at 82000, strongest put writers at 82000; weakest call wr
 | intraday | weekly | call writers stronger · weak puts · weekly sideways · 125m sideways | 10 | 11% | -0.19% | too few (9/10) |
 | intraday | monthly | call writers stronger · weak puts · weekly bullish · 125m sideways | 9 | 22% | -0.11% | too few (9/10) |
 | intraday | monthly | put writers stronger · few weak writers · weekly sideways · 125m up | 9 | 22% | -0.44% | too few (9/10) |
+| intraday | weekly | call writers stronger · few weak writers · weekly bullish · 125m down | 9 | 78% | +0.01% | too few (9/10) |
 | intraday | weekly | put writers stronger · few weak writers · weekly sideways · 125m sideways | 9 | 38% | -0.12% | too few (8/10) |
 | intraday | weekly | writers even · weak on both sides · weekly sideways · 125m down | 9 | 56% | +0.12% | too few (9/10) |
-| intraday | weekly | call writers stronger · few weak writers · weekly bullish · 125m down | 8 | 100% | +0.16% | too few (7/10) |
 | intraday | weekly | writers even · weak calls · weekly sideways · 125m up | 8 | 62% | -0.19% | too few (8/10) |
 | intraday | monthly | writers even · few weak writers · weekly bullish · 125m sideways | 7 | 0% | -0.36% | too few (5/10) |
 | intraday | monthly | call writers stronger · weak puts · weekly sideways · 125m sideways | 6 | 50% | +0.36% | too few (6/10) |
 | intraday | weekly | call writers stronger · few weak writers · weekly sideways · 125m down | 6 | 40% | -0.10% | too few (5/10) |
 | intraday | weekly | writers even · few weak writers · weekly sideways · 125m down | 6 | 80% | +0.54% | too few (5/10) |
 | intraday | weekly | writers even · weak calls · weekly sideways · 125m down | 6 | 60% | -0.12% | too few (5/10) |
-| intraday | weekly | writers even · weak puts · weekly bullish · 125m down | 6 | 67% | +0.01% | too few (6/10) |
+| intraday | weekly | writers even · weak puts · weekly bullish · 125m down | 6 | 67% | -0.28% | too few (6/10) |
 | intraday | monthly | writers even · weak puts · weekly bullish · 125m sideways | 5 | 75% | -0.11% | too few (4/10) |
 | intraday | monthly | writers even · weak puts · weekly sideways · 125m down | 5 | 0% | -0.05% | too few (5/10) |
 | intraday | weekly | call writers stronger · weak on both sides · weekly bullish · 125m down | 5 | 0% | -0.11% | too few (4/10) |
 | intraday | weekly | call writers stronger · weak puts · weekly sideways · 125m down | 5 | 100% | +0.40% | too few (5/10) |
+| intraday | monthly | writers even · weak puts · weekly bullish · 125m down | 4 | 75% | +0.04% | too few (4/10) |
 | intraday | weekly | put writers stronger · few weak writers · weekly sideways · 125m up | 4 | 67% | +0.09% | too few (3/10) |
 | intraday | weekly | put writers stronger · weak calls · weekly sideways · 125m up | 4 | 0% | -0.76% | too few (3/10) |
-| intraday | monthly | writers even · weak puts · weekly bullish · 125m down | 3 | 100% | +0.20% | too few (3/10) |
 | intraday | weekly | call writers stronger · weak puts · weekly bullish · 125m sideways | 3 | 0% | -0.23% | too few (3/10) |
 | intraday | weekly | put writers stronger · few weak writers · weekly sideways · 125m down | 3 | 67% | +0.14% | too few (3/10) |
 | intraday | weekly | put writers stronger · weak calls · weekly sideways · 125m sideways | 3 | 0% | -0.26% | too few (3/10) |
@@ -426,29 +423,28 @@ Strongest call writers at 82000, strongest put writers at 82000; weakest call wr
 | intraday | monthly | writers even · weak puts · weekly sideways · 125m up | 1 | 0% | -0.21% | too few (1/10) |
 | intraday | weekly | call writers stronger · few weak writers · weekly bullish · 125m sideways | 1 | 0% | -0.51% | too few (1/10) |
 | intraday | weekly | call writers stronger · weak calls · weekly sideways · 125m sideways | 1 | 100% | +0.09% | too few (1/10) |
-| intraday | weekly | put writers stronger · few weak writers · weekly bullish · 125m down | 1 | 0% | -0.79% | too few (1/10) |
+| intraday | weekly | put writers stronger · few weak writers · weekly bullish · 125m down | 1 | 0% | -1.66% | too few (1/10) |
 | intraday | weekly | put writers stronger · few weak writers · weekly bullish · 125m sideways | 1 |  |  | too few (0/10) |
-| intraday | weekly | writers even · weak calls · weekly bullish · 125m down | 1 | 0% | -0.28% | too few (1/10) |
+| intraday | weekly | writers even · weak calls · weekly bullish · 125m down | 1 | 0% | -1.15% | too few (1/10) |
 | intraday | weekly | writers even · weak calls · weekly sideways · 125m sideways | 1 | 0% | -0.69% | too few (1/10) |
 | intraday | weekly | writers even · weak puts · weekly bullish · 125m sideways | 1 | 100% | +0.16% | too few (1/10) |
 | day | monthly | writers even · few weak writers · weekly sideways · 125m up | 8 | 38% | -0.38% | too few (8/10) |
 | day | monthly | writers even · few weak writers · weekly sideways · 125m sideways | 6 | 33% | +0.16% | too few (6/10) |
 | day | weekly | writers even · few weak writers · weekly sideways · 125m sideways | 5 | 25% | -0.04% | too few (4/10) |
+| day | monthly | call writers stronger · weak puts · weekly bullish · 125m down | 4 | 50% | -0.19% | too few (2/10) |
 | day | weekly | writers even · few weak writers · weekly sideways · 125m up | 4 | 50% | -0.57% | too few (4/10) |
-| day | monthly | call writers stronger · weak puts · weekly bullish · 125m down | 3 | 50% | -0.19% | too few (2/10) |
 | day | monthly | call writers stronger · weak puts · weekly sideways · 125m down | 3 | 100% | +0.49% | too few (3/10) |
-| day | weekly | writers even · few weak writers · weekly bullish · 125m down | 3 | 67% | -0.09% | too few (3/10) |
+| day | weekly | writers even · few weak writers · weekly bullish · 125m down | 3 | 33% | -0.38% | too few (3/10) |
 | day | monthly | put writers stronger · weak puts · weekly sideways · 125m sideways | 2 | 100% | +1.82% | too few (1/10) |
-| day | monthly | writers even · few weak writers · weekly bullish · 125m down | 2 | 100% | +0.10% | too few (1/10) |
 | day | monthly | writers even · few weak writers · weekly bullish · 125m sideways | 2 | 0% | -0.43% | too few (2/10) |
+| day | weekly | call writers stronger · weak puts · weekly bullish · 125m down | 2 | 100% | +0.41% | too few (1/10) |
 | day | weekly | writers even · few weak writers · weekly bullish · 125m sideways | 2 | 0% | -0.68% | too few (2/10) |
+| day | monthly | writers even · few weak writers · weekly bullish · 125m down | 1 | 0% | -0.77% | too few (1/10) |
 | day | monthly | writers even · few weak writers · weekly sideways · 125m down | 1 | 0% | -0.31% | too few (1/10) |
 | day | monthly | writers even · weak puts · weekly bullish · 125m sideways | 1 | 0% | -0.95% | too few (1/10) |
-| day | weekly | call writers stronger · few weak writers · weekly bullish · 125m down | 1 |  |  | too few (0/10) |
 | day | weekly | call writers stronger · few weak writers · weekly sideways · 125m down | 1 | 100% | +0.06% | too few (1/10) |
 | day | weekly | call writers stronger · few weak writers · weekly sideways · 125m sideways | 1 | 100% | +2.02% | too few (1/10) |
 | day | weekly | call writers stronger · weak on both sides · weekly bullish · 125m down | 1 |  |  | too few (0/10) |
-| day | weekly | call writers stronger · weak puts · weekly bullish · 125m down | 1 | 100% | +0.41% | too few (1/10) |
 | day | weekly | call writers stronger · weak puts · weekly sideways · 125m sideways | 1 | 100% | +0.91% | too few (1/10) |
 | day | weekly | put writers stronger · few weak writers · weekly bullish · 125m sideways | 1 | 0% | -0.45% | too few (1/10) |
 | day | weekly | put writers stronger · few weak writers · weekly sideways · 125m sideways | 1 | 0% | -0.00% | too few (1/10) |

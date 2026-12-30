@@ -32,3 +32,5 @@ listing_date,name,exchange,trading_symbol,instrument_key,open,high,low,close,vol
 2026-12-30,Supreet Chemicals,NSE,SUPREET,NSE_EQ|INE0LDS01021,153.0,162.0,141.03,143.75,30217055,upstox 30-minute candles,2026-12-30 19:30
 2026-12-30,Krishna Buildspace,NSE,KBUILD,NSE_EQ|INE1L6W01015,138.99,138.99,132.05,132.05,2936268,upstox 30-minute candles,2026-12-30 19:30
 2026-12-30,Maharaja Polyfab,BSE,MAHARAJA,BSE_EQ|INE2KOI01019,84.0,84.0,79.8,83.99,1595200,upstox 30-minute candles,2026-12-30 19:30
+2026-12-30,Sagar Defence Engineering,BSE,SDE,BSE_EQ|INE0H1W01021,104.9,105.0,94.79,96.55,5714060,upstox 30-minute candles,2026-12-30 19:32
+2026-12-30,Sagar Defence,NSE,SDE,NSE_EQ|INE0H1W01021,105.0,105.09,94.75,97.0,100346319,upstox 30-minute candles,2026-12-30 19:32

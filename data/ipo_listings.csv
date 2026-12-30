@@ -29,3 +29,6 @@ listing_date,name,exchange,trading_symbol,instrument_key,open,high,low,close,vol
 2026-12-28,Anjali Labtech,NSE,ANJALILAB,NSE_EQ|INE1L8901028,807.4,853.0,807.4,830.5,23787444,upstox 30-minute candles,2026-12-28 19:29
 2026-12-28,Apar Advertisers,BSE,APARADVT,BSE_EQ|INE24BT01017,80.0,84.0,80.0,80.36,950400,upstox 30-minute candles,2026-12-28 19:29
 2026-12-29,Neptune Holidays,BSE,NEP,BSE_EQ|INE17CN01012,72.0,74.2,72.0,74.0,990400,upstox 30-minute candles,2026-12-29 19:29
+2026-12-30,Supreet Chemicals,NSE,SUPREET,NSE_EQ|INE0LDS01021,153.0,162.0,141.03,143.75,30217055,upstox 30-minute candles,2026-12-30 19:30
+2026-12-30,Krishna Buildspace,NSE,KBUILD,NSE_EQ|INE1L6W01015,138.99,138.99,132.05,132.05,2936268,upstox 30-minute candles,2026-12-30 19:30
+2026-12-30,Maharaja Polyfab,BSE,MAHARAJA,BSE_EQ|INE2KOI01019,84.0,84.0,79.8,83.99,1595200,upstox 30-minute candles,2026-12-30 19:30

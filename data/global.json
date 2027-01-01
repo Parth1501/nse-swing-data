@@ -1,37 +1,37 @@
 {
- "generated_at_ist": "2026-12-31 18:46",
+ "generated_at_ist": "2027-01-01 07:39",
  "items": [
   {
    "name": "S&P 500",
-   "value": 7331.44,
-   "for_date": "2026-12-30",
-   "change_pct": -0.84,
+   "value": 7265.61,
+   "for_date": "2026-12-31",
+   "change_pct": -0.9,
    "source": "Yahoo Finance ^GSPC",
    "source_url": "https://finance.yahoo.com/quote/^GSPC",
    "check_source": "CNBC .SPX",
-   "check_value": 7331.44,
+   "check_value": 7265.61,
    "agree": true,
    "errors": [],
-   "prev_close": 7393.4,
-   "prev_date": "2026-12-29",
+   "prev_close": 7331.44,
+   "prev_date": "2026-12-30",
    "check_url": "https://www.cnbc.com/quotes/.SPX",
-   "check_date": "2026-12-30"
+   "check_date": "2026-12-31T16:30:26.000-0500"
   },
   {
    "name": "Nasdaq Composite",
-   "value": 24729.82,
-   "for_date": "2026-12-30",
-   "change_pct": -0.83,
+   "value": 24493.17,
+   "for_date": "2026-12-31",
+   "change_pct": -0.96,
    "source": "Yahoo Finance ^IXIC",
    "source_url": "https://finance.yahoo.com/quote/^IXIC",
    "check_source": "CNBC .IXIC",
-   "check_value": 24729.819,
+   "check_value": 24493.168,
    "agree": true,
    "errors": [],
-   "prev_close": 24936.33,
-   "prev_date": "2026-12-29",
+   "prev_close": 24729.82,
+   "prev_date": "2026-12-30",
    "check_url": "https://www.cnbc.com/quotes/.IXIC",
-   "check_date": "2026-12-30"
+   "check_date": "2026-12-31T17:15:59.000-0500"
   },
   {
    "name": "Nikkei 225",
@@ -51,42 +51,42 @@
   },
   {
    "name": "Hang Seng",
-   "value": 22773.48,
-   "for_date": "2026-12-31",
-   "change_pct": 0.22,
+   "value": 22723.81,
+   "for_date": "2026-12-30",
+   "change_pct": 1.01,
    "source": "Yahoo Finance ^HSI",
    "source_url": "https://finance.yahoo.com/quote/^HSI",
    "check_source": "CNBC .HSI",
    "check_value": 22773.48,
    "agree": true,
    "errors": [],
-   "prev_close": 22723.81,
-   "prev_date": "2026-12-30",
+   "prev_close": 22496.09,
+   "prev_date": "2026-12-29",
    "check_url": "https://www.cnbc.com/quotes/.HSI",
    "check_date": "2026-12-31T12:08:52.000+0800"
   },
   {
    "name": "Brent crude (front-month future, $/bbl)",
-   "value": 89.03,
+   "value": 90.26,
    "for_date": "2026-12-31",
-   "change_pct": 2.3,
+   "change_pct": 3.71,
    "source": "Yahoo Finance BZ=F",
    "source_url": "https://finance.yahoo.com/quote/BZ=F",
    "check_source": "CNBC @LCO.1",
-   "check_value": 88.97,
+   "check_value": 90.15,
    "agree": true,
    "errors": [],
    "prev_close": 87.03,
    "prev_date": "2026-12-30",
-   "change_1m_pct": -6.08,
+   "change_1m_pct": -4.78,
    "check_url": "https://www.cnbc.com/quotes/@LCO.1",
-   "check_date": "2026-12-31T14:06:28.000+0100"
+   "check_date": "2027-01-01T00:55:04.000+0100"
   },
   {
    "name": "USD/INR",
-   "value": 93.46,
+   "value": 93.6813,
    "for_date": "2026-12-31",
-   "change_pct": -0.12,
+   "change_pct": 0.12,
    "source": "Yahoo Finance INR=X",
    "source_url": "https://finance.yahoo.com/quote/INR=X",
    "check_source": "CNBC INR=",
@@ -96,23 +96,25 @@
    "prev_close": 93.5725,
    "prev_date": "2026-12-30",
    "check_url": "https://www.cnbc.com/quotes/INR=",
-   "check_date": "2026-12-31T05:50:00.000-0500"
+   "check_date": "2026-12-31T21:00:00.000-0500"
   },
   {
    "name": "US 10-yr yield (%)",
-   "value": 5.056,
-   "for_date": "2026-12-30",
-   "change_pct": -0.16,
+   "value": 5.2,
+   "for_date": "2026-12-31",
+   "change_pct": 2.85,
    "source": "Yahoo Finance ^TNX",
    "source_url": "https://finance.yahoo.com/quote/^TNX",
-   "check_source": "US Treasury par yield curve",
-   "check_value": 5.06,
+   "check_source": "CNBC US10Y",
+   "check_value": 5.2,
    "agree": true,
-   "errors": [],
-   "prev_close": 5.064,
-   "prev_date": "2026-12-29",
-   "check_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-   "check_date": "2026-12-30"
+   "errors": [
+    "Treasury: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page&_format=csv"
+   ],
+   "prev_close": 5.056,
+   "prev_date": "2026-12-30",
+   "check_url": "https://www.cnbc.com/quotes/US10Y",
+   "check_date": "2026-12-31T14:30:00.000-0500"
   }
  ],
  "fii_dii": {
@@ -120,16 +122,16 @@
   "source_url": "https://www.nseindia.com/reports/fii-dii",
   "all_exchanges": {
    "DII": {
-    "net_cr": 2479.38,
-    "buy_cr": 43576.54,
-    "sell_cr": 41097.16,
-    "date": "2026-12-30"
+    "net_cr": 1282.5,
+    "buy_cr": 14878.33,
+    "sell_cr": 13595.83,
+    "date": "2026-12-31"
    },
    "FII/FPI": {
-    "net_cr": -369.08,
-    "buy_cr": 13379.39,
-    "sell_cr": 13748.47,
-    "date": "2026-12-30"
+    "net_cr": 1492.62,
+    "buy_cr": 8812.41,
+    "sell_cr": 7319.79,
+    "date": "2026-12-31"
    },
    "api_url": "https://www.nseindia.com/api/fiidiiTradeReact"
   },

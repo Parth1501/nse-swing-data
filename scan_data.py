@@ -519,6 +519,11 @@ def pct(a, b):
     return (a / b - 1) * 100 if b else np.nan
 
 
+def pct_below(high, close):
+    """How far close sits below high, as % of the high (0 at the high, never above 100)."""
+    return (1 - close / high) * 100 if high else np.nan
+
+
 def swing_points(h, l, w=PIVOT_W):
     """Confirmed swing peaks / troughs as lists of (index, price). A swing needs w days on both sides."""
     peaks, troughs = [], []
@@ -963,7 +968,7 @@ def analyse(sym, df, bands, banned, nifty, segment="F&O", surveillance=None, in_
         "choch_level": r2(CH["L"]) if CH else None, "vol_ratio_today": r2(vr_today), "trigger_vol_ratio": r2(trig_vr),
         "candle": candle or "", "ret_1m": r2(ret1), "ret_3m": r2(ret3),
         "rs_3m_vs_nifty": r2(ret3 - nifty["ret_3m"]) if ret3 == ret3 else None,
-        "high52": r2(hi52), "pct_below_high52": r2(pct(hi52, c[-1])),
+        "high52": r2(hi52), "pct_below_high52": r2(pct_below(hi52, c[-1])),
         "retest_level": r2(D["P"]) if D else None,
         "retest_break_date": (dates[np.where((week_of_day == D["bwk"]) & (c > D["P"]))[0][0]].strftime("%Y-%m-%d")
                               if D else None),
@@ -1541,7 +1546,7 @@ def nifty_context(df):
         "uptrend_structure": bool(up),
         "last_swing_peak": r2(last_peak), "last_swing_trough": r2(troughs[-1][1] if troughs else np.nan),
         "above_last_trough": bool(troughs and c[-1] > troughs[-1][1]),
-        "pct_below_high52": r2(pct(h[-252:].max(), c[-1])),
+        "pct_below_high52": r2(pct_below(h[-252:].max(), c[-1])),
     }
 
 

@@ -38,7 +38,7 @@ FEATURE_COLS = [
     "close", "support", "resistance", "room_pct", "pat_A_uptrend", "pat_B_base_breakout",
     "pat_C_pullback", "pat_D_retest", "pat_E_candle", "pat_F_room", "pat_G_rel_strength",
     "vol_ok", "smc_sweep", "smc_order_block", "smc_fvg", "smc_choch", "vol_ratio_today",
-    "trigger_vol_ratio", "candle", "ret_1m", "ret_3m", "rs_3m_vs_nifty", "pct_below_high52",
+    "trigger_vol_ratio", "candle", "ret_1m", "ret_3m", "rs_3m_vs_nifty", "high52", "pct_below_high52",
     "base_days", "base_range_pct", "warning", "n_flags", "price_band", "avg_value20_cr",
     "segment", "in_midcap150", "sector_tag", "support_kind",
     "pat_W_weekly_reversal", "hammer_score", "strong_hammer",
@@ -54,13 +54,32 @@ def r2(x):
     return None if x is None or pd.isna(x) else round(float(x), 2)
 
 
+def fix_below_high52(df):
+    """pct_below_high52 = how far the close sits below the 52W high, (1 - close/high52) * 100.
+    Until 24 Dec 2026 scan_data.py wrote (high52/close - 1) * 100 instead (the rise needed to get
+    back to the high), and the rows here kept no high52. A row without high52 is one of those:
+    its high is rebuilt from the old number, high52 = close * (1 + old/100), and kept, so the row
+    is converted once only. Every row with high52 is recomputed from it, which also corrects old
+    latest.csv files read by --rebuild."""
+    if "pct_below_high52" not in df or "close" not in df or df.empty:
+        return df
+    df = df.copy()
+    close = pd.to_numeric(df["close"], errors="coerce")
+    old = pd.to_numeric(df["pct_below_high52"], errors="coerce")
+    hi = pd.to_numeric(df["high52"], errors="coerce") if "high52" in df else pd.Series(float("nan"), index=df.index)
+    hi = hi.where(hi.notna(), close * (1 + old / 100)).round(2)
+    df["high52"] = hi
+    df["pct_below_high52"] = ((1 - close / hi) * 100).round(2)
+    return df
+
+
 def snapshot(latest, data_date, picks):
     """Listing-day features of the picks listed on data_date, from that day's latest.csv."""
     syms = picks.loc[picks["list_date"] == data_date, "symbol"]
     cols = ["symbol"] + [c for c in FEATURE_COLS if c in latest.columns]
     snap = latest.loc[latest["symbol"].isin(syms), cols].copy()
     snap.insert(0, "list_date", data_date)
-    return snap
+    return fix_below_high52(snap)
 
 
 def backfill(picks):
@@ -90,6 +109,7 @@ def backfill(picks):
 def update_features(picks, latest, data_date, rebuild=False):
     old = pd.read_csv(FEATURES, dtype={"list_date": str}) if os.path.exists(FEATURES) and not rebuild \
         else pd.DataFrame(columns=["list_date", "symbol"])
+    old = fix_below_high52(old)
     new = backfill(picks) if rebuild else snapshot(latest, data_date, picks)
     if not new.empty:                                         # a re-run of the same day replaces it
         key = set(zip(new["list_date"], new["symbol"]))

@@ -19,6 +19,7 @@ FEED_KINDS = {
     "trade_review": "Trade review",
     "value_pick": "Value pick",
     "ipo_review": "IPO review",
+    "market_risk": "Market risk",
     "option_trade": "Option trade",
     "oc_read": "Option chain",
     "trade_event": "Trade update",
